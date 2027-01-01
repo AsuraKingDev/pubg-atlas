@@ -13,6 +13,8 @@ import { Maps } from './pages/Maps'
 import { EntryPage } from './pages/EntryPage'
 import { Drops } from './pages/Drops'
 import { Academy, isTab } from './pages/Academy'
+import { UpdateBadge } from './components/AppUpdate'
+import { checkApp, firstState } from './lib/update'
 import { SCALES } from '../../shared/types'
 import { Encyclopedia } from './pages/Lists'
 import { CollectionPage, Favorites } from './pages/Favorites'
@@ -33,7 +35,7 @@ class Guard extends Component<{ children: ReactNode }, { err: Error | null }> {
 }
 function Shell() {
   const route = useRoute()
-  const { info, user, pending, act } = useStore()
+  const { info, user, pending, act, toast } = useStore()
   const [first, ...rest] = route.split('/')
   const Page = PAGES[first]
   useEffect(() => { document.documentElement.dataset.motion = user.settings.motion ? 'on' : 'off' }, [user.settings.motion])
@@ -45,6 +47,10 @@ function Shell() {
       } }
     addEventListener('keydown', k); return () => removeEventListener('keydown', k)
   }, [user.settings.scale, act])
+  useEffect(() => {
+    firstState().then(() => window.atlas.updateState()).then(s => { if (s.done) { toast(s.done, s.done.includes('não terminou')); window.atlas.updateSeen() } }).catch(() => {})
+    if (user.settings.autoApp) checkApp(true)
+  }, [])
   // Ao trocar de página, o foco que sumiu com a tela antiga vai para o conteúdo novo: Tab continua dali.
   const opened = useRef(false)
   useEffect(() => { if (opened.current && document.activeElement === document.body) document.getElementById('conteudo')?.focus({ preventScroll: true }); opened.current = true }, [route])
@@ -62,7 +68,7 @@ function Shell() {
       <div className="topo">
         <button className="voltar" onClick={back} title="Voltar (Alt + seta esquerda)" disabled={route === 'painel'}><ArrowLeft size={18} /><span className="oculto">Voltar</span></button>
         <Search />
-        <button className="versao" onClick={() => go('atualizacoes')}>Base da atualização {info.latestUpdate}{pending.some(m => compareVersions(m.version, info.latestUpdate) > 0) && <b>Saiu a {pending[0].version}</b>}</button>
+        <UpdateBadge /><button className="versao" onClick={() => go('atualizacoes')}>Base da atualização {info.latestUpdate}{pending.some(m => compareVersions(m.version, info.latestUpdate) > 0) && <b>Saiu a {pending[0].version}</b>}</button>
       </div>
       <main id="conteudo" tabIndex={-1}><Guard key={route}>
         {info.recovered && first === 'painel' && <p className="aviso">{info.recovered}</p>}

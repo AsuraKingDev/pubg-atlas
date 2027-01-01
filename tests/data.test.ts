@@ -11,6 +11,7 @@ import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { ContentDb } from '../src/main/db/content'
+import { compareApp, FILES, readRelease } from '../src/shared/release'
 import { cleanSettings, MIGRATIONS, UserDb } from '../src/main/db/user'
 import { validatePack } from '../src/main/db/validate'
 import { bestFlights, FLIGHTS, planJump, reachable, routeEnds } from '../src/shared/drop'
@@ -581,4 +582,15 @@ describe('coleções', () => {
 
 describe('busca pelo nome exato', () => {
   it.each([['zona azul', 'guia/zona-azul'], ['Zona Azul', 'guia/zona-azul'], ['flanco', 'guia/flanco'], ['m416', 'arma/m416'], ['erangel', 'mapa/erangel']])('%s abre a própria ficha', (q, id) => { expect(content().search(q)[0].id).toBe(id) })
+})
+
+describe('atualização do Atlas', () => {
+  const sha = 'a'.repeat(64), rel = (p: any = {}, a: any = {}) => ({ tag_name: 'v1.2.0', draft: false, prerelease: false, published_at: '2027-01-02T00:00:00Z', body: 'Oi\n\n- **Um** `x`\n- Dois\n\n### Limites conhecidos\n- Não entra', assets: [{ name: 'outro.zip' }, { name: 'PUBG-Atlas-Setup-1.2.0.exe', size: 10, digest: 'sha256:' + sha, browser_download_url: FILES + 'v1.2.0/PUBG-Atlas-Setup-1.2.0.exe', ...a }], ...p })
+  it.each([['1.1.0', '1.0.0'], ['1.10.0', '1.9.9'], ['2.0.0', '1.99.0'], ['1.0.0', '1.0.0-beta.2'], ['1.0.0-beta.10', '1.0.0-beta.2'], ['v1.0.1', '1.0.0']])('%s é mais nova que %s', (a, b) => { expect(compareApp(a, b)).toBeGreaterThan(0); expect(compareApp(b, a)).toBeLessThan(0) })
+  it('igual ou ilegível não é mais nova', () => { expect(compareApp('1.0.0', 'v1.0.0')).toBe(0); expect(compareApp('lixo', '1.0.0')).toBe(0) })
+  it('lê a versão, o arquivo e as novidades', () => { expect(readRelease(rel())).toEqual({ version: '1.2.0', at: '2027-01-02T00:00:00Z', notes: ['Um x', 'Dois'], url: FILES + 'v1.2.0/PUBG-Atlas-Setup-1.2.0.exe', size: 10, sha256: sha }) })
+  it('recusa o que não dá para conferir', () => {
+    for (const a of [{ digest: null }, { digest: 'sha256:abc' }, { size: 0 }, { size: 5e9 }, { name: 'virus.exe' }, { browser_download_url: 'https://exemplo.com/PUBG-Atlas-Setup-1.2.0.exe' }, { browser_download_url: 'https://github.com/outra/pessoa/releases/download/a.exe' }]) expect(() => readRelease(rel({}, a))).toThrow()
+    for (const p of [{ tag_name: 'nova' }, { draft: true }, { prerelease: true }, { assets: null }]) expect(() => readRelease(rel(p))).toThrow(); expect(() => readRelease(null)).toThrow()
+  })
 })

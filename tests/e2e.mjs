@@ -1,9 +1,10 @@
 // Teste do aplicativo real: navegação, busca, persistência, backup e desempenho.
 // Uso: node tests/e2e.mjs [caminho do .exe empacotado]
-// Roda dez partes independentes, cinco por vez, cada uma com seus próprios dados: 1 leitura, 2 dados do jogador e mapas, 3 treino, 4 competitivo, 5 ferramentas, 6 assistente e atualizações, 7 coleções, teclado e janela, 8 a 10 revisão de todas as telas em três tamanhos.
+// Roda onze partes independentes, cinco por vez, cada uma com seus próprios dados: 1 leitura, 2 dados do jogador e mapas, 3 treino, 4 competitivo, 5 ferramentas, 6 assistente e atualizações, 7 coleções, teclado e janela, 8 a 10 revisão de todas as telas em três tamanhos, 11 atualização do Atlas.
 import assert from 'node:assert/strict'
-import { spawn } from 'node:child_process'
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { execFileSync, spawn } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { DatabaseSync } from 'node:sqlite'
 import { tmpdir } from 'node:os'
@@ -14,7 +15,7 @@ import electronPath from 'electron'
 const exe = process.argv[2], part = +(process.env.ATLAS_PART ?? 0)
 if (!part) {
   const run = n => new Promise(ok => { let out = ''; const c = spawn(process.execPath, process.argv.slice(1), { env: { ...process.env, ATLAS_PART: String(n) } }); for (const o of [c.stdout, c.stderr]) o.on('data', d => { out += d }); c.on('close', code => { console.log(`parte ${n}\n${out}`); ok(code) }) })
-  const queue = [7, 2, 3, 4, 5, 6, 8, 9, 10, 1]; let bad = 0
+  const queue = [7, 11, 2, 3, 4, 5, 6, 8, 9, 10, 1]; let bad = 0
   // Cinco janelas por vez: mais que isso disputa o processador e atrapalha as medidas de tempo.
   await Promise.all(Array.from({ length: 5 }, async () => { while (queue.length) if (await run(queue.shift()) !== 0) bad = 1 })); process.exit(bad)
 }
@@ -35,8 +36,20 @@ const web = { mode: 'nova', hits: 0 }, server = part === 6 && createServer((q, r
 })
 if (server) await new Promise(ok => server.listen(0, '127.0.0.1', ok))
 const at = server && `http://127.0.0.1:${server.address().port}`
+// Parte 11: o mesmo para o GitHub. O instalador é um programa de teste que só anota com quais opções foi aberto.
+const gh = { mode: 'nova', hits: 0 }, ran = join(data, 'instalador-abriu.txt'); let fake, hub
+if (part === 11) {
+  const src = join(data, 'f.cs'), out = join(data, 'f.exe'); writeFileSync(src, `class F { static void Main(string[] a) { System.IO.File.WriteAllText(@"${ran}", string.Join(" ", a)); } }`)
+  execFileSync(join(process.env.SystemRoot, 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'), ['/nologo', '/target:winexe', '/out:' + out, src]); fake = Buffer.concat([readFileSync(out), Buffer.alloc(3_000_000)])
+  hub = createServer((q, r) => {
+    const me = `http://127.0.0.1:${hub.address().port}/`, v = gh.mode === 'igual' ? '0.0.1' : '9.9.9', name = `PUBG-Atlas-Setup-${v}.exe`
+    if (q.url === '/latest') { gh.hits++; if (gh.mode === 'fora') { r.statusCode = 503; return r.end() } return r.end(JSON.stringify({ tag_name: 'v' + v, draft: false, prerelease: false, published_at: '2027-02-01T00:00:00Z', body: '- Mapa novo de teste\r\n- Correções', assets: [{ name, size: fake.length, digest: 'sha256:' + createHash('sha256').update(fake).digest('hex'), browser_download_url: me + name }] })) }
+    r.setHeader('Content-Length', fake.length); if (gh.mode === 'trocado') { const b = Buffer.from(fake); b[500] ^= 1; return r.end(b) } if (gh.mode === 'cai') { r.write(fake.subarray(0, 900_000)); return setTimeout(() => r.destroy(), 200) }
+    if (gh.mode !== 'lento') return r.end(fake); let at = 0; const t = setInterval(() => { r.write(fake.subarray(at, at += 100_000)); if (at >= fake.length) { clearInterval(t); r.end() } }, 200); r.on('close', () => clearInterval(t))
+  }); await new Promise(ok => hub.listen(0, '127.0.0.1', ok))
+}
 async function open() {
-  const env = { ...process.env, ATLAS_USER_DATA: data, ...(at && { ATLAS_CHECK_SITE: at + '/lista', ATLAS_CHECK_STEAM: at + '/steam' }) }; delete env.ELECTRON_RUN_AS_NODE
+  const env = { ...process.env, ATLAS_USER_DATA: data, ATLAS_UPDATE_API: hub ? `http://127.0.0.1:${hub.address().port}/latest` : 'http://127.0.0.1:9/', ...(at && { ATLAS_CHECK_SITE: at + '/lista', ATLAS_CHECK_STEAM: at + '/steam' }) }; delete env.ELECTRON_RUN_AS_NODE
   const app = await _electron.launch({ executablePath: exe ?? electronPath, args: exe ? [] : ['.'], env })
   const page = await app.firstWindow()
   page.setDefaultTimeout(8000)
@@ -468,7 +481,30 @@ try {
   await step('todas as telas na janela pequena', async () => { await size(960, 640); await audit('pequena') })
   group = 10
   await step('todas as telas na janela pequena com a interface em 125%', async () => { await size(960, 640); await page.keyboard.press('Control+='); await page.waitForTimeout(150); await page.keyboard.press('Control+='); await page.waitForTimeout(200); assert.equal((await page.evaluate(() => window.atlas.user())).settings.scale, 125); await audit('ampliada') })
+  group = 11
+  const config = async () => { await page.evaluate(() => { location.hash = '#/painel' }); await page.waitForTimeout(300); await page.evaluate(() => { location.hash = '#/configuracoes' }); await page.waitForTimeout(400) }, phase = () => page.evaluate(() => window.atlas.updateState().then(s => s.phase))
+  await step('atualização: avisa ao abrir, mostra o que muda e deixa cancelar', async () => {
+    await page.getByRole('button', { name: 'Atualizar para 9.9.9' }).click(); await page.getByText('Saiu a versão 9.9.9').waitFor(); await page.getByText('Mapa novo de teste').waitFor(); await shot(page, 'versao-nova')
+    gh.mode = 'lento'; await page.getByRole('button', { name: 'Atualizar agora' }).click(); await page.getByText('Baixando. Você pode continuar').waitFor(); await page.waitForTimeout(900); await shot(page, 'versao-baixando'); await page.evaluate(() => { location.hash = '#/armas' }); await page.getByRole('button', { name: /^Baixando \d+%$/ }).click()
+    await page.getByRole('button', { name: 'Cancelar' }).click(); await page.getByRole('button', { name: 'Atualizar agora' }).waitFor(); assert.ok(!existsSync(join(data, 'atualizacao', 'PUBG-Atlas-Setup-9.9.9.exe.part')))
+  })
+  await step('atualização: arquivo trocado, queda no meio e site fora não instalam nada', async () => {
+    gh.mode = 'trocado'; await page.getByRole('button', { name: 'Atualizar agora' }).click(); await page.getByText('chegou diferente do publicado').waitFor(); await shot(page, 'versao-erro'); assert.deepEqual(readdirSync(join(data, 'atualizacao')), [])
+    gh.mode = 'cai'; await page.getByRole('button', { name: 'Tentar de novo' }).click(); await page.getByText('O download parou no meio').waitFor(); assert.deepEqual(readdirSync(join(data, 'atualizacao')), []); assert.equal(existsSync(ran), false)
+    const back = async m => { gh.mode = m; await app.close(); ({ app, page } = await open()); await page.waitForSelector('main h1'); await page.waitForSelector('.boot', { state: 'detached' }); await page.waitForTimeout(500) }
+    await back('fora'); assert.equal(await page.locator('.nova-versao').count(), 0); await config(); await page.getByText('Procura no GitHub se saiu').waitFor(); await page.getByRole('button', { name: 'Procurar versão nova' }).click(); await page.getByText('O GitHub respondeu com erro 503').waitFor()
+    gh.mode = 'igual'; await page.getByRole('button', { name: 'Procurar versão nova' }).click(); await page.getByText('Você está com a versão mais nova.').waitFor(); await shot(page, 'versao-em-dia')
+    await page.getByLabel('Procurar versão nova ao abrir').uncheck(); await page.waitForTimeout(150); const n = gh.hits; await back('nova'); assert.equal(gh.hits, n, 'consultou com a busca desligada')
+  })
+  await step('atualização: um clique baixa, confere, guarda backup, abre o instalador e fecha o Atlas', async () => {
+    await page.evaluate(() => { location.hash = '#/armas/arma/m416' }); await page.waitForTimeout(400); await page.evaluate(() => window.atlas.setFavorite('arma/m416', true)); await config(); await page.getByRole('button', { name: 'Procurar versão nova' }).click(); await page.getByRole('button', { name: 'Atualizar agora' }).waitFor()
+    const closed = new Promise(ok => app.once('close', ok)); await page.getByRole('button', { name: 'Atualizar agora' }).click(); await closed
+    for (let i = 0; i < 40 && !existsSync(ran); i++) await new Promise(r => setTimeout(r, 100)); assert.equal(readFileSync(ran, 'utf8').trim(), '--updated /S --force-run'); assert.ok(readdirSync(join(data, 'backups')).some(f => f.endsWith('antes-de-instalar.db')))
+    // O instalador falso não trocou o aplicativo: a próxima abertura precisa dizer isso, uma vez só.
+    ;({ app, page } = await open()); await page.waitForSelector('main h1'); await page.getByText('A instalação da versão 9.9.9 não terminou').waitFor(); const u = await page.evaluate(() => window.atlas.user()); assert.equal(u.favorites.length, 1); assert.equal(await phase(), 'parado')
+    await app.close(); ({ app, page } = await open()); await page.waitForSelector('main h1'); await page.waitForTimeout(600); assert.equal(await page.getByText('não terminou').count(), 0)
+  })
   assert.deepEqual(errors, [], 'erros no console')
   console.log('Tudo certo. Telas em', shots)
 } catch (e) { await shot(page, 'falha-' + part).catch(() => {}); console.error('FALHOU', e, errors, shots); process.exitCode = 1 }
-finally { await app.close().catch(() => {}); if (server) server.close() }
+finally { await app.close().catch(() => {}); if (server) server.close(); if (hub) { hub.closeAllConnections(); hub.close() } }

@@ -10,7 +10,7 @@ import electronPath from 'electron'
 const exe = process.argv[2], LIMIT = { abrir: 2500, trocar: 160, salvar: 60, buscar: 25, memoria: 700 }
 const mid = l => [...l].sort((a, b) => a - b)[l.length >> 1], at = i => new Date(Date.UTC(2026, 0, 1) + i * 3.6e6).toISOString()
 async function open(data) {
-  const env = { ...process.env, ATLAS_USER_DATA: data }; delete env.ELECTRON_RUN_AS_NODE
+  const env = { ...process.env, ATLAS_USER_DATA: data, ATLAS_UPDATE_API: 'http://127.0.0.1:9/' }; delete env.ELECTRON_RUN_AS_NODE
   const t = Date.now(), app = await _electron.launch({ executablePath: exe ?? electronPath, args: exe ? [] : ['.'], env }), page = await app.firstWindow(); await page.waitForSelector('main h1'); return { app, page, ms: Date.now() - t }
 }
 /** Conta de quem usa há anos: muitas notas, marcas, treinos e partidas. */

@@ -30,7 +30,7 @@ ações do jogador ─> main/db/user.ts ───> user.db ──────┘
 - `src/preload`: única ponte entre interface e sistema.
 - `src/renderer`: telas. Não acessa disco nem banco diretamente.
 
-A janela roda com `sandbox` e `contextIsolation`, sem acesso à rede. Só o processo principal consulta a internet, e só em `main/check.ts`.
+A janela roda com `sandbox` e `contextIsolation`, sem acesso à rede. Só o processo principal consulta a internet, e só em `main/check.ts` (notas do jogo) e `main/update.ts` (versão do Atlas).
 
 ## Assistente
 
@@ -49,6 +49,16 @@ Cada trecho guarda a ficha de origem (`from`) e a natureza (`nature`). O campo `
 - Falta uma nota quando a versão é maior que a mais antiga da base e não está cadastrada.
 - Se nenhuma fonte responder, vale o último resultado bom, com aviso na tela.
 - Nos testes, `ATLAS_CHECK_SITE` e `ATLAS_CHECK_STEAM` trocam os endereços por um servidor local.
+
+## Atualização do Atlas
+
+`shared/release.ts` lê a resposta do GitHub e `main/update.ts` baixa e instala. Para publicar uma versão que os usuários recebam:
+
+1. Mude a versão em `package.json` e rode `npm run dist`.
+2. Crie no GitHub uma release com a marca `vX.Y.Z` e anexe `PUBG-Atlas-Setup-X.Y.Z.exe`, com esse nome exato. Rascunho e pré-lançamento são ignorados.
+3. Os itens com `-` do texto da release aparecem em "O que muda", até o título Limites.
+
+O arquivo precisa vir do repositório oficial e bater com o tamanho e a soma SHA-256 que o GitHub informa. Isso pega arquivo trocado ou incompleto no caminho, mas não protege se a conta do GitHub for invadida: para isso é preciso assinatura digital. O instalador roda com `--updated /S --force-run`. `instalando.txt` guarda a versão pedida, para a próxima abertura dizer se deu certo. `ATLAS_UPDATE_API` troca o endereço só nos testes e só aceita `127.0.0.1`.
 
 ## Modelo de uma informação
 
@@ -115,7 +125,7 @@ Uma coleção é um registro do tipo `collection` na tabela `builds`, então nã
 ## Testes
 
 - `npm test`: dados, contas, busca e persistência.
-- `npm run e2e`: o aplicativo real em dez partes, cinco por vez. As partes 8 a 10 abrem todas as telas em três tamanhos e recusam conteúdo cortado, controle sem nome e contraste abaixo de 4,5 (3 em texto grande).
+- `npm run e2e`: o aplicativo real em onze partes, cinco por vez. As partes 8 a 10 abrem todas as telas em três tamanhos e recusam conteúdo cortado, controle sem nome e contraste abaixo de 4,5 (3 em texto grande).
 - `npm run perf`: abertura, troca de tela, salvar, busca e memória, com uma conta nova e uma cheia (400 marcas, 600 partidas, 250 anotações). Falha se passar dos limites do arquivo.
 
 O último argumento pode ser o caminho do `.exe` empacotado.

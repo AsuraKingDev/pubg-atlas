@@ -5,6 +5,7 @@ import { ContentDb } from './db/content'
 import { UserDb } from './db/user'
 import { registerIpc } from './ipc'
 import { initLog, log } from './log'
+import { Updater } from './update'
 import { registerScheme, serveTiles } from './tiles'
 
 registerScheme()
@@ -57,7 +58,8 @@ else {
       try { user.dailyBackup() } catch (e) { log('erro', 'Backup diário falhou', e) }
       log('info', `Bancos prontos em ${Math.round(performance.now() - t)} ms, ${content.count()} entradas`)
       content.errors.forEach(e => log('erro', `Pacote: ${e}`))
-      registerIpc({ content, user, dataDir, packDir })
+      const updater = new Updater(join(dataDir, 'atualizacao'), () => user.backup('antes-de-instalar'))
+      registerIpc({ content, user, dataDir, packDir, updater })
       session.defaultSession.setPermissionRequestHandler((_w, p, cb) => cb(p === 'fullscreen'))
       app.on('will-quit', () => { user.close(); content.close() })
       createWindow(dataDir, user.state().settings.scale)

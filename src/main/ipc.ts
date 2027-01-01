@@ -8,8 +8,10 @@ import { validatePack } from './db/validate'
 import { log } from './log'
 import { checkUpdates } from './check'
 import { isOfficial } from '../shared/updates'
+import { RELEASE_PAGE } from '../shared/release'
+import type { Updater } from './update'
 
-export interface Context { content: ContentDb; user: UserDb; dataDir: string; packDir: string }
+export interface Context { content: ContentDb; user: UserDb; dataDir: string; packDir: string; updater: Updater }
 
 const str = (x: unknown, max = 200) => { if (typeof x !== 'string' || !x || x.length > max) throw new Error('Parâmetro inválido'); return x }
 
@@ -65,6 +67,15 @@ export function registerIpc(c: Context) {
     return { result, user: c.user.state() }
   })
   on('openNote', url => { if (isOfficial(url)) return shell.openExternal(url) })
+
+  const up = c.updater
+  on('updateState', () => up.state())
+  on('updateSeen', () => up.seen())
+  on('updateCheck', () => up.check())
+  on('updateDownload', () => up.download())
+  on('updateCancel', () => up.cancel())
+  on('updateInstall', () => up.install())
+  on('openRelease', () => shell.openExternal(RELEASE_PAGE))
 
   on('backups', () => c.user.backups())
   action('backupNow', () => { c.user.backup(); return 'Backup criado.' })

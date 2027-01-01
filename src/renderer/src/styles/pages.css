@@ -550,3 +550,7 @@ td i { display: block; height: 3px; background: var(--campo); margin-top: 2px; m
 @media (max-width: 1000px) { .colecao-corpo { grid-template-columns: 1fr; gap: 30px; } }
 .recomendado { margin-top: 48px; } .recomendado header { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 12px; } .recomendado label { color: var(--nevoa); } .recomendado select { margin-left: 6px; } .recomendado ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 6px 26px; margin-left: -10px; } .recomendado li button { width: 100%; height: 100%; display: grid; align-content: start; gap: 4px; padding: 10px; border-radius: 6px; } .recomendado li button:hover { background: var(--mar-2); } .recomendado li b { font-size: 1.06rem; } .recomendado li span { color: var(--nevoa); font-size: .93rem; }
 .minhas > .btn { margin-top: 12px; }
+
+/* Atualização do Atlas */
+.versao-atlas h3 { font-size: 1rem; margin: 14px 0 8px; } .novas { display: grid; gap: 6px; padding-left: 18px; list-style: disc; max-width: 76ch; margin-bottom: 12px; } .novas li::marker { color: var(--caixa); }
+.andamento { display: flex; align-items: center; gap: 16px; margin: 14px 0; } .andamento progress { flex: 1; height: 8px; appearance: none; border: 0; } .andamento progress::-webkit-progress-bar { background: var(--mar-3); border-radius: 4px; } .andamento progress::-webkit-progress-value { background: var(--caixa); border-radius: 4px; transition: inline-size .3s; } .andamento span { color: var(--nevoa); font-variant-numeric: tabular-nums; }

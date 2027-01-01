@@ -217,6 +217,7 @@ export function cleanSettings(s: any): Partial<Settings> {
   if (kit) o.kit = kit
   if (typeof s?.autoCheck === 'boolean') o.autoCheck = s.autoCheck
   if (SCALES.includes(s?.scale)) o.scale = s.scale
+  if (typeof s?.autoApp === 'boolean') o.autoApp = s.autoApp
   if (typeof s?.motion === 'boolean') o.motion = s.motion
   return o
 }

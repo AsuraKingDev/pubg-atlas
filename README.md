@@ -10,7 +10,9 @@ Sistema de conhecimento tático de PUBG: BATTLEGROUNDS para Windows, em portugu�
 2. Abra o arquivo e siga o instalador.
 3. Se o Windows disser que protegeu o computador, clique em **Mais informações** e depois em **Executar assim mesmo**. Isso aparece porque o instalador não tem assinatura digital.
 
-O aplicativo avisa quando sai nota nova do jogo, mas não se atualiza sozinho. Para trocar de versão, instale a nova por cima: seus dados continuam no lugar.
+## Atualizar
+
+A partir da 1.1.0, o Atlas avisa quando sai versão nova. Clique em **Atualizar agora** e ele faz o resto. Da 1.0.0 para a 1.1.0, baixe e instale por cima uma vez. Seus dados continuam no lugar.
 
 ## Comandos
 
@@ -29,7 +31,7 @@ Edite ou crie arquivos em `content/`. Toda entrada precisa de `evidence` com fon
 
 Ao cadastrar uma atualização do jogo em `50-updates.json`, liste em `affects` as fichas que ela altera. O Atlas marca essas fichas para revisão. Os mapas da semana ficam em `40-rotation.json`.
 
-Planejamento técnico: [docs/ARQUITETURA.md](docs/ARQUITETURA.md). Mudanças: [docs/MUDANCAS.md](docs/MUDANCAS.md).
+Planejamento técnico: [docs/ARQUITETURA.md](docs/ARQUITETURA.md). Mudanças: [docs/MUDANCAS.md](docs/MUDANCAS.md). Ideias em análise: [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Créditos
 

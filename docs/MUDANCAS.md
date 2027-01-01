@@ -1,5 +1,18 @@
 # Mudanças
 
+## 1.1.0 (1º de janeiro de 2027): atualização pelo próprio Atlas
+
+- Botão para atualizar: o Atlas procura a versão nova no GitHub, baixa, instala e abre de novo com os seus dados no lugar.
+- Aviso no topo quando sai versão nova, com a lista do que muda. Dá para continuar usando o Atlas durante o download e para cancelar.
+- O arquivo baixado só é instalado se for idêntico ao publicado. Antes de instalar, o Atlas faz um backup dos seus dados.
+- A busca ao abrir consulta só o GitHub e pode ser desligada em Configurações.
+- Leitores de tela passam a dizer o nome das caixas de ligar e desligar em Configurações.
+
+### Limites conhecidos
+
+- Quem está na 1.0.0 ou em versão anterior precisa baixar a 1.1.0 pela página do GitHub uma única vez.
+- O instalador ainda não tem assinatura digital. O Windows ou o antivírus podem mostrar um aviso.
+
 ## 1.0.0 (31 de dezembro de 2026): Fase 9, Coleções, desempenho e polimento
 
 - Coleções: junte fichas, marcas, rotas, montagens e squads em listas com nome, ordem e observações. O botão Coleção fica em cada ficha, na lista de marcas do mapa e nas montagens.

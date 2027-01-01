@@ -1,3 +1,4 @@
+import type { UpdateState } from './release'
 import type { Build, BuildKind, Collection, Loadout, Sample, Squad } from './builds'
 import type { SimData } from './zonesim'
 import type { KitChoice, KitData } from './kit'
@@ -96,9 +97,9 @@ export interface Pack {
 
 export interface SearchHit { id: string; kind: EntryType | 'topic' | 'collection'; area: string; title: string; subtitle: string; summary: string }
 
-export interface Settings { region: string; intro: 'completa' | 'curta' | 'desligada'; motion: boolean; level: 'iniciante' | 'intermediario' | 'avancado' | 'competitivo'; kit: KitChoice | null; /** Procurar notas novas ao abrir, no máximo uma vez por dia. */ autoCheck: boolean; /** Tamanho da interface, em porcentagem. */ scale: number }
+export interface Settings { region: string; intro: 'completa' | 'curta' | 'desligada'; motion: boolean; level: 'iniciante' | 'intermediario' | 'avancado' | 'competitivo'; kit: KitChoice | null; /** Procurar notas novas ao abrir, no máximo uma vez por dia. */ autoCheck: boolean; /** Procurar versão nova do Atlas ao abrir. */ autoApp: boolean; /** Tamanho da interface, em porcentagem. */ scale: number }
 export const SCALES = [90, 100, 110, 125]
-export const DEFAULT_SETTINGS: Settings = { region: 'SA', intro: 'completa', motion: true, level: 'iniciante', kit: null, autoCheck: false, scale: 100 }
+export const DEFAULT_SETTINGS: Settings = { region: 'SA', intro: 'completa', motion: true, level: 'iniciante', kit: null, autoCheck: false, autoApp: true, scale: 100 }
 
 export interface MapMark { id: string; map: string; kind: MarkKind; x: number; y: number; name: string; note: string; at: string }
 export interface MapRoute { id: string; map: string; kind: RouteKind; points: { x: number; y: number }[]; name: string; note: string; at: string }
@@ -158,6 +159,14 @@ export interface AtlasApi {
   /** Consulta as notas oficiais na internet. Não altera o conteúdo. */
   checkUpdates(): Promise<{ result: CheckResult; user: UserState }>
   openNote(url: string): Promise<void>
+  /** Atualização do próprio Atlas pelo GitHub. */
+  updateState(): Promise<UpdateState>
+  updateSeen(): Promise<void>
+  updateCheck(): Promise<UpdateState>
+  updateDownload(): Promise<UpdateState>
+  updateCancel(): Promise<UpdateState>
+  updateInstall(): Promise<UpdateState>
+  openRelease(): Promise<void>
   backups(): Promise<BackupInfo[]>
   backupNow(): Promise<ActionResult>
   restore(name: string): Promise<ActionResult>
