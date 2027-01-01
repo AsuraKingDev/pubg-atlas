@@ -1,0 +1,55 @@
+:root {
+  --mar: #0f222c; --mar-2: #17313d; --mar-3: #214351; --linha: #2c4d5b;
+  --giz: #ece9dd; --nevoa: #a6bac0; --caixa: #f2b33d; --zona: #5b9dff; --fumaca: #ff8a70; --campo: #a5c585;
+  --lado-nav: 212px; --topo: 60px; --ease: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: dark; font-family: 'Archivo Variable', 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.5; color: var(--giz); background: var(--mar);
+}
+* { box-sizing: border-box; margin: 0; }
+body { overflow: hidden; background: var(--mar); }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+h1 { font-size: 2.35rem; font-weight: 750; font-stretch: 118%; letter-spacing: -.015em; }
+h2 { font-size: 1.2rem; font-weight: 680; font-stretch: 108%; }
+h3 { font-size: 1rem; font-weight: 650; }
+small { font-size: .84rem; color: var(--nevoa); }
+ul, ol { padding: 0; list-style: none; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; text-align: left; cursor: pointer; }
+button:disabled { cursor: default; opacity: .45; }
+:focus-visible { outline: 2px solid var(--caixa); outline-offset: 2px; border-radius: 3px; }
+main:focus-visible { outline: none; }
+::selection { background: var(--caixa); color: var(--mar); }
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-thumb { background: var(--mar-3); border: 3px solid var(--mar); border-radius: 8px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.link { text-decoration: underline; text-decoration-color: var(--linha); text-underline-offset: 3px; }
+.link:hover { text-decoration-color: currentColor; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--linha); border-radius: 6px; font-weight: 550; }
+.btn:hover:not(:disabled) { background: var(--mar-3); }
+.btn.forte { background: var(--caixa); border-color: var(--caixa); color: #241a04; }
+.btn.forte:hover:not(:disabled) { background: #ffc558; }
+.chip { padding: 4px 11px; background: var(--mar-2); border-radius: 99px; }
+.chip:hover { background: var(--mar-3); }
+select { background: var(--mar-2); border: 1px solid var(--linha); border-radius: 6px; padding: 7px 10px; }
+.vazio, .legenda { color: var(--nevoa); max-width: 68ch; }
+.legenda { font-size: .87rem; max-width: 100ch; }
+.aviso { padding: 11px 15px; border-left: 3px solid var(--fumaca); background: color-mix(in srgb, var(--fumaca) 11%, transparent); margin-bottom: 22px; max-width: 85ch; }
+.aviso.neutro { border-color: var(--zona); background: color-mix(in srgb, var(--zona) 11%, transparent); }
+.fatal { padding: 80px 40px; display: grid; gap: 14px; justify-items: start; }
+.toast-area { position: fixed; bottom: 22px; left: 50%; translate: -50%; z-index: 30; }
+.toast { background: var(--giz); color: var(--mar); padding: 11px 18px; border-radius: 6px; font-weight: 550; animation: toast .25s var(--ease); max-width: 70vw; }
+.toast.ruim { background: var(--fumaca); }
+@keyframes toast { from { opacity: 0; transform: translateY(10px); } }
+
+/* Troca de tela: a navegação fica parada, só o conteúdo se move. */
+::view-transition-group(*) { animation-duration: .3s; animation-timing-function: var(--ease); }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+::view-transition-old(root) { display: none; }
+::view-transition-old(conteudo) { animation: sai .12s ease-in both; }
+::view-transition-new(conteudo) { animation: entra .28s .06s var(--ease) both; }
+@keyframes sai { to { opacity: 0; } }
+@keyframes entra { from { opacity: 0; transform: var(--de, none); } }
+[data-dir=dentro] { --de: scale(.985); }
+[data-dir=fora] { --de: scale(1.012); }
+[data-dir=lado] { --de: translateY(10px); }
+[data-motion=off] *, [data-motion=off] *::before { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { *, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition: none !important; } }

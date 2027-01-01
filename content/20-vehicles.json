@@ -1,0 +1,1280 @@
+{
+ "id": "veiculos",
+ "version": 1,
+ "entries": [
+  {
+   "id": "veiculo/buggy",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Buggy",
+   "subtitle": "Veículo de terra",
+   "summary": "141 km/h em terra, 2 lugares. Aparece em todos os mapas.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "todos",
+    "os",
+    "mapas"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 750,
+    "speedLand": 141,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [],
+    "allMaps": true
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/uaz",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "UAZ",
+   "subtitle": "Veículo de terra",
+   "summary": "107 km/h em terra, 4 lugares. Aparece em Erangel, Taego.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Erangel,",
+    "Taego"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1200,
+    "speedLand": 107,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "taego"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/dacia",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Dacia",
+   "subtitle": "Veículo de terra",
+   "summary": "130 km/h em terra, 4 lugares. Aparece em Erangel, Vikendi, Taego, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Erangel,",
+    "Vikendi,",
+    "Taego,",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 900,
+    "speedLand": 130,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "vikendi",
+     "taego",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/coupe-rb",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Coupe RB",
+   "subtitle": "Veículo de terra",
+   "summary": "150 km/h em terra, 2 lugares. Aparece em Erangel, Miramar, Sanhok, Vikendi, Taego, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Erangel,",
+    "Miramar,",
+    "Sanhok,",
+    "Vikendi,",
+    "Taego,",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 900,
+    "speedLand": 150,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "miramar",
+     "sanhok",
+     "vikendi",
+     "taego",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2025-02-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/motorbike",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Motorbike",
+   "subtitle": "Veículo de terra",
+   "summary": "141 km/h em terra, 2 lugares. Aparece em todos os mapas.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "moto",
+    "todos",
+    "os",
+    "mapas"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 500,
+    "speedLand": 141,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [],
+    "allMaps": true
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/dirt-bike",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Dirt Bike",
+   "subtitle": "Veículo de terra",
+   "summary": "128 km/h em terra, 1 lugar. Aparece em todos os mapas.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "moto",
+    "trilha",
+    "todos",
+    "os",
+    "mapas"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 1,
+    "health": 500,
+    "speedLand": 128,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [],
+    "allMaps": true
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/pickup",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Pickup",
+   "subtitle": "Veículo de terra",
+   "summary": "112 km/h em terra, 4 lugares. Aparece em Miramar, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "caminhonete",
+    "Miramar,",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1200,
+    "speedLand": 112,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "miramar",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/quad",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Quad",
+   "subtitle": "Veículo de terra",
+   "summary": "110 km/h em terra, 2 lugares. Aparece em Miramar, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "quadriciclo",
+    "Miramar,",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 750,
+    "speedLand": 110,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "miramar",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/mirado",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Mirado",
+   "subtitle": "Veículo de terra",
+   "summary": "150 km/h em terra, 4 lugares. Aparece em Miramar.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Miramar"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 900,
+    "speedLand": 150,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "miramar"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/van",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Van",
+   "subtitle": "Veículo de terra",
+   "summary": "105 km/h em terra, 6 lugares. Aparece em Miramar.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "minibus",
+    "Miramar"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 6,
+    "health": 2500,
+    "speedLand": 105,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "miramar"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2025-02-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/rony",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Rony",
+   "subtitle": "Veículo de terra",
+   "summary": "111 km/h em terra, 4 lugares. Aparece em Sanhok.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Sanhok"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1200,
+    "speedLand": 111,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "sanhok"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/scooter",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Scooter",
+   "subtitle": "Veículo de terra",
+   "summary": "106 km/h em terra, 2 lugares. Aparece em Sanhok.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Sanhok"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 500,
+    "speedLand": 106,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "sanhok"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/tukshai",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Tukshai",
+   "subtitle": "Veículo de terra",
+   "summary": "85 km/h em terra, 3 lugares. Aparece em Sanhok.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Sanhok"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 3,
+    "health": 1000,
+    "speedLand": 85,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "sanhok"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/zima",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Zima",
+   "subtitle": "Veículo de terra",
+   "summary": "118 km/h em terra, 4 lugares. Aparece em Vikendi.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Vikendi"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1200,
+    "speedLand": 118,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "vikendi"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/snowmobile",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Snowmobile",
+   "subtitle": "Veículo de terra",
+   "summary": "120 km/h em terra, 2 lugares. Aparece em Vikendi.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "moto",
+    "neve",
+    "Vikendi"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 2,
+    "health": 500,
+    "speedLand": 120,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "vikendi"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/pony-coupe",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Pony Coupe",
+   "subtitle": "Veículo de terra",
+   "summary": "136 km/h em terra, 4 lugares. Aparece em Taego.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Taego"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1000,
+    "speedLand": 136,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "taego"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/porter",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Porter",
+   "subtitle": "Veículo de terra",
+   "summary": "120 km/h em terra, 4 lugares. Aparece em Taego.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Taego"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1500,
+    "speedLand": 120,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "taego"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/mountain-bike",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Mountain Bike",
+   "subtitle": "Veículo de terra",
+   "summary": "62 km/h em terra, 1 lugar. Aparece em todos os mapas.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "bicicleta",
+    "todos",
+    "os",
+    "mapas"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 1,
+    "health": null,
+    "speedLand": 62,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [],
+    "allMaps": true
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2025-02-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/pillar",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Pillar Security Car",
+   "subtitle": "Veículo de terra",
+   "summary": "180 km/h em terra, 4 lugares. Aparece em Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1500,
+    "speedLand": 180,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/food-truck",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Food Truck",
+   "subtitle": "Veículo de terra",
+   "summary": "120 km/h em terra, 4 lugares. Aparece em Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 2500,
+    "speedLand": 120,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/airboat",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Airboat",
+   "subtitle": "Veículo de terra e água",
+   "summary": "76 km/h em terra e 125 km/h na água, 5 lugares. Aparece em Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "e",
+    "água",
+    "aerobarco",
+    "Deston"
+   ],
+   "data": {
+    "env": "terra e água",
+    "seats": 5,
+    "health": 1200,
+    "speedLand": 76,
+    "speedWater": 125,
+    "speedAir": null,
+    "maps": [
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/brdm-2",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "BRDM-2",
+   "subtitle": "Veículo de terra e água",
+   "summary": "102 km/h em terra e 22 km/h na água, 4 lugares. Aparece em todos os mapas.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "e",
+    "água",
+    "blindado",
+    "anfíbio",
+    "todos",
+    "os",
+    "mapas"
+   ],
+   "data": {
+    "env": "terra e água",
+    "seats": 4,
+    "health": 2500,
+    "speedLand": 102,
+    "speedWater": 22,
+    "speedAir": null,
+    "maps": [],
+    "allMaps": true
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/blanc",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Blanc",
+   "subtitle": "Veículo de terra",
+   "summary": "115 km/h em terra, 4 lugares. Aparece em Rondo.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "Rondo"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 4,
+    "health": 1200,
+    "speedLand": 115,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "rondo"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2025-02-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/pico-bus",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Pico Bus",
+   "subtitle": "Veículo de terra",
+   "summary": "127 km/h em terra, 6 lugares. Aparece em Rondo.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "terra",
+    "ônibus",
+    "Rondo"
+   ],
+   "data": {
+    "env": "terra",
+    "seats": 6,
+    "health": 1800,
+    "speedLand": 127,
+    "speedWater": null,
+    "speedAir": null,
+    "maps": [
+     "rondo"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-02-26",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/boat",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Boat",
+   "subtitle": "Veículo de água",
+   "summary": "92 km/h na água, 5 lugares. Aparece em Erangel, Miramar, Sanhok, Vikendi, Taego, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "água",
+    "barco",
+    "lancha",
+    "Erangel,",
+    "Miramar,",
+    "Sanhok,",
+    "Vikendi,",
+    "Taego,",
+    "Deston"
+   ],
+   "data": {
+    "env": "água",
+    "seats": 5,
+    "health": 750,
+    "speedLand": null,
+    "speedWater": 92,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "miramar",
+     "sanhok",
+     "vikendi",
+     "taego",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/aquarail",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Aquarail",
+   "subtitle": "Veículo de água",
+   "summary": "84 km/h na água, 2 lugares. Aparece em Erangel, Miramar, Sanhok, Taego, Deston.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "água",
+    "jet",
+    "ski",
+    "Erangel,",
+    "Miramar,",
+    "Sanhok,",
+    "Taego,",
+    "Deston"
+   ],
+   "data": {
+    "env": "água",
+    "seats": 2,
+    "health": 500,
+    "speedLand": null,
+    "speedWater": 84,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "miramar",
+     "sanhok",
+     "taego",
+     "deston"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/inflatable-boat",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Inflatable Boat",
+   "subtitle": "Veículo de água",
+   "summary": "50 km/h na água, 4 lugares. Aparece em Erangel, Miramar, Sanhok, Karakin, Taego, Deston, Vikendi, Rondo.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "água",
+    "bote",
+    "inflável",
+    "Erangel,",
+    "Miramar,",
+    "Sanhok,",
+    "Karakin,",
+    "Taego,",
+    "Deston,",
+    "Vikendi,",
+    "Rondo"
+   ],
+   "data": {
+    "env": "água",
+    "seats": 4,
+    "health": 500,
+    "speedLand": null,
+    "speedWater": 50,
+    "speedAir": null,
+    "maps": [
+     "erangel",
+     "miramar",
+     "sanhok",
+     "karakin",
+     "taego",
+     "deston",
+     "vikendi",
+     "rondo"
+    ],
+    "allMaps": false
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-11-06",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  },
+  {
+   "id": "veiculo/motor-glider",
+   "type": "vehicle",
+   "area": "veiculos",
+   "title": "Motor Glider",
+   "subtitle": "Veículo de ar",
+   "summary": "106 km/h no ar, 2 lugares. Aparece em Erangel, Miramar, Deston, Taego, Vikendi, Rondo.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "transporte",
+    "ar",
+    "planador",
+    "avião",
+    "voar",
+    "Erangel,",
+    "Miramar,",
+    "Deston,",
+    "Taego,",
+    "Vikendi,",
+    "Rondo"
+   ],
+   "data": {
+    "env": "ar",
+    "seats": 2,
+    "health": 500,
+    "speedLand": null,
+    "speedWater": null,
+    "speedAir": 106,
+    "maps": [
+     "erangel",
+     "miramar",
+     "deston",
+     "taego",
+     "vikendi",
+     "rondo"
+    ],
+    "allMaps": false,
+    "related": [
+     "planadores/erangel",
+     "planadores/miramar",
+     "planadores/taego",
+     "planadores/rondo",
+     "planadores/vikendi",
+     "planadores/deston"
+    ]
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial informa em quais mapas o veículo aparece, mas não publica pontos exatos nem consumo de combustível."
+   }
+  }
+ ]
+}

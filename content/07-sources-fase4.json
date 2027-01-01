@@ -1,0 +1,126 @@
+{
+ "id": "fontes-fase4",
+ "version": 1,
+ "sources": [
+  {
+   "id": "my-ammo-types",
+   "title": "Tipos de munição (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-ammo-types-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-blue-zone-rotation",
+   "title": "Zona azul e rotação (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-blue-zone-rotation-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-zone-prediction",
+   "title": "Previsão de zona (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-zone-prediction-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-mid-game",
+   "title": "Meio de partida (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-mid-game-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-third-party",
+   "title": "Third party (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-third-party-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-bridge-crossing",
+   "title": "Travessia de pontes (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-bridge-crossing-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-compound-clearing",
+   "title": "Limpar complexos (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-compound-clearing-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-clutch-1vx",
+   "title": "Clutch em desvantagem (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-clutch-1vx-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-flanking",
+   "title": "Flanco (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-flanking-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-vehicle-combat",
+   "title": "Combate com veículos (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-vehicle-combat-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-cover-concealment",
+   "title": "Cobertura e esconderijo (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-cover-concealment-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-hot-drop",
+   "title": "Pouso disputado (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-hot-drop-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-endgame-circle",
+   "title": "Últimos círculos (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-endgame-circle-strategy",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-squad",
+   "title": "Estratégia de squad (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-squad-strategy",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "n8170",
+   "title": "Patch Notes: Update 34.1",
+   "url": "https://pubg.com/en/news/8170",
+   "publisher": "KRAFTON / pubg.com"
+  },
+  {
+   "id": "n7988",
+   "title": "Patch Notes: Update 33.1",
+   "url": "https://pubg.com/en/news/7988",
+   "publisher": "KRAFTON / pubg.com"
+  },
+  {
+   "id": "n7083",
+   "title": "Patch Notes: Update 28.2",
+   "url": "https://pubg.com/en/news/7083",
+   "publisher": "KRAFTON / pubg.com"
+  },
+  {
+   "id": "psu-6-2",
+   "title": "Notas da atualização 6.2 (peso da granada)",
+   "url": "https://www.psu.com/news/pubg-console-update-6-2-patch-notes-detailed/",
+   "publisher": "PlayStation Universe"
+  },
+  {
+   "id": "namu-itens",
+   "title": "PUBG: BATTLEGROUNDS/Items",
+   "url": "https://en.namu.wiki/w/PUBG:%20BATTLEGROUNDS/%EC%95%84%EC%9D%B4%ED%85%9C",
+   "publisher": "NamuWiki, comunidade"
+  },
+  {
+   "id": "wiki-municao",
+   "title": "Ammunition",
+   "url": "https://pubg.fandom.com/wiki/Ammunition",
+   "publisher": "PUBG Wiki, comunidade"
+  }
+ ]
+}

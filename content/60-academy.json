@@ -1,0 +1,696 @@
+{
+ "id": "academia",
+ "version": 2,
+ "entries": [
+  {
+   "id": "aula/como-funciona-uma-partida",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Como funciona uma partida",
+   "subtitle": "Aula de 5 minutos",
+   "summary": "O ciclo completo: avião, pouso, loot, zona azul e vitória.",
+   "keywords": [
+    "fundamentos",
+    "partida",
+    "zona",
+    "azul",
+    "blue",
+    "zone",
+    "objetivo",
+    "iniciante",
+    "começar",
+    "vencer",
+    "pouso",
+    "loot",
+    "supply",
+    "drop",
+    "caixa"
+   ],
+   "data": {
+    "minutes": 5,
+    "level": 1
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Até 100 jogadores se reúnem em uma ilha inicial e embarcam no mesmo avião. A partir daí todos seguem o mesmo ciclo, e vence quem ficar vivo por último."
+    },
+    {
+     "t": "steps",
+     "title": "O ciclo",
+     "items": [
+      "Pouso: abra o mapa antes de saltar e escolha o destino. Quando o avião entra no mapa, você salta onde quiser.",
+      "Loot: armas, proteção e itens aparecem espalhados pelo mapa. Você começa sem nada.",
+      "Zona azul: a área segura encolhe ao longo da partida. Ficar fora dela tira vida.",
+      "Final: os poucos sobreviventes disputam um espaço cada vez menor."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Caixa de suprimentos",
+     "text": "Uma caixa com itens de nível alto cai de paraquedas. A fumaça vermelha mostra o local também para os inimigos próximos."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Entre no Camp Jackal, a área de treino oficial.",
+      "Salte de paraquedas e escolha um ponto antes de abrir.",
+      "Pegue uma arma, equipe um acessório e atire em alvos de distâncias diferentes.",
+      "Dirija um veículo por alguns minutos."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "O que acontece com quem fica fora da área segura?",
+     "options": [
+      "Perde vida",
+      "É eliminado na hora",
+      "Só fica mais lento"
+     ],
+     "answer": 0,
+     "why": "A zona azul diminui a sua vida enquanto você estiver nela."
+    },
+    {
+     "t": "quiz",
+     "q": "Por que se aproximar de uma caixa de suprimentos é arriscado?",
+     "options": [
+      "Ela explode",
+      "A fumaça avisa os inimigos próximos",
+      "Ela tira munição"
+     ],
+     "answer": 1,
+     "why": "A fumaça vermelha denuncia a posição da caixa para todos por perto."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-overview"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/modos-de-jogo",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Modos de jogo",
+   "subtitle": "Aula de 4 minutos",
+   "summary": "Solo, duo, squad, normal, ranqueada e Arcade: o que muda em cada um.",
+   "keywords": [
+    "modos",
+    "solo",
+    "duo",
+    "squad",
+    "ranqueada",
+    "ranked",
+    "normal",
+    "casual",
+    "arcade",
+    "demolition",
+    "fpp",
+    "tpp"
+   ],
+   "data": {
+    "minutes": 4,
+    "level": 1
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Tamanho da equipe",
+     "items": [
+      "Solo: você contra todos.",
+      "Duo: você e um parceiro.",
+      "Squad: você e mais três jogadores."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Tipos de partida",
+     "items": [
+      "Normal: o Battle Royale padrão, com mapas que mudam toda semana.",
+      "Ranqueada: usa pontos de classificação (RP) e um conjunto de mapas próprio, definido por temporada.",
+      "Casual e Rumble: também são modos Battle Royale citados nas notas oficiais.",
+      "Arcade: modos alternativos. O Demolition, 5v5 em primeira pessoa, chegou na 44.2 e é permanente."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Demolition tem outro balanceamento",
+     "text": "Dano, recuo, velocidade dos projéteis e movimento são ajustados só para esse modo. O que você aprende lá sobre armas não vale direto para o Battle Royale."
+    },
+    {
+     "t": "quiz",
+     "q": "Quantos jogadores tem um squad completo?",
+     "options": [
+      "Três",
+      "Quatro",
+      "Cinco"
+     ],
+     "answer": 1,
+     "why": "Você e mais três jogadores."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-overview"
+     },
+     {
+      "id": "patch-44-2"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/escala-dos-mapas",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Escala e coordenadas dos mapas",
+   "subtitle": "Aula de 5 minutos",
+   "summary": "Como o tamanho real de cada mapa muda o tempo que você tem para andar.",
+   "keywords": [
+    "escala",
+    "tamanho",
+    "coordenadas",
+    "distância",
+    "mapa",
+    "rotação",
+    "quilômetros"
+   ],
+   "data": {
+    "minutes": 5,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Os mapas oficiais vão de cerca de 2 a 8 km de lado. A API do jogo mede posições em centímetros, com o zero no canto superior esquerdo: X cresce para a direita e Y cresce para baixo."
+    },
+    {
+     "t": "list",
+     "title": "Extensão por lado",
+     "items": [
+      "8,16 km: Erangel, Miramar, Taego, Vikendi, Deston.",
+      "4,08 km: Sanhok.",
+      "3,06 km: Paramo.",
+      "2,04 km: Karakin e Camp Jackal."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Área cresce mais rápido que o lado",
+     "text": "Sanhok tem metade do lado de Erangel, mas só um quarto da área. Por isso os encontros acontecem muito mais cedo."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Abra Mapas no Atlas e compare Erangel com Sanhok na mesma escala.",
+      "Na próxima partida, estime a distância até a borda da zona antes de olhar o marcador.",
+      "Confira e repita até errar pouco."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Quantas vezes Sanhok cabe na área de Erangel?",
+     "options": [
+      "Duas",
+      "Quatro",
+      "Oito"
+     ],
+     "answer": 1,
+     "why": "Metade do lado significa um quarto da área."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "pubg-maps"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/rotacao-de-mapas",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Quais mapas você vai jogar",
+   "subtitle": "Aula de 4 minutos",
+   "summary": "Como funciona a rotação semanal e o conjunto de mapas da ranqueada.",
+   "keywords": [
+    "rotação",
+    "semanal",
+    "mapas",
+    "ranqueada",
+    "ranked",
+    "servidor",
+    "região",
+    "américa",
+    "do",
+    "sul",
+    "competitivo",
+    "treinar"
+   ],
+   "data": {
+    "minutes": 4,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Em partidas normais no PC, o conjunto de mapas troca toda quarta-feira às 02:00 UTC, que é terça-feira às 23:00 em Brasília. Erangel está sempre disponível."
+    },
+    {
+     "t": "list",
+     "title": "América do Sul, atualização 44.2",
+     "items": [
+      "Três mapas por semana: Erangel, um mapa grande e um mapa pequeno.",
+      "O calendário muda por região. O painel do Atlas mostra a semana atual da região que você escolher."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ranqueada, atualização 44.2",
+     "items": [
+      "Erangel: 25%.",
+      "Miramar: 25%.",
+      "Taego: 25%.",
+      "Rondo: 25%."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Recomendação do Atlas",
+     "text": "Se a sua meta é a ranqueada, concentre o estudo nesses quatro mapas primeiro. Isto é uma sugestão de estudo, não um dado oficial."
+    },
+    {
+     "t": "quiz",
+     "q": "Qual destes mapas está na ranqueada da 44.2?",
+     "options": [
+      "Sanhok",
+      "Rondo",
+      "Karakin"
+     ],
+     "answer": 1,
+     "why": "O conjunto é Erangel, Miramar, Taego e Rondo, com 25% cada."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/ler-ficha-de-arma",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Como ler a ficha de uma arma",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "O que os índices oficiais dizem e o que eles não dizem.",
+   "keywords": [
+    "ficha",
+    "arma",
+    "dano",
+    "dps",
+    "cadência",
+    "estabilidade",
+    "recuo",
+    "recoil",
+    "alcance",
+    "índice",
+    "comparar",
+    "m416",
+    "beryl"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "O site oficial compara armas com índices de 0 a 100. Eles mostram qual arma tem mais ou menos de cada coisa, mas não são metros, segundos nem disparos por minuto."
+    },
+    {
+     "t": "list",
+     "title": "O que cada índice compara",
+     "items": [
+      "Dano por projétil: quanto cada acerto tira.",
+      "DPS: dano sustentado, combinando dano e cadência.",
+      "Cadência: ritmo de disparo.",
+      "Velocidade do projétil: quanto maior, menos você precisa antecipar o alvo.",
+      "Estabilidade: quanto maior, mais fácil manter a mira durante os disparos.",
+      "Alcance efetivo: até onde a arma rende bem."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Exemplo: M416 e Beryl M762",
+     "text": "A Beryl tem mais dano (44 contra 40) e mais DPS (73 contra 67). A M416 é mais estável (43 contra 33) e o projétil é mais rápido (68 contra 55). Por isso a Beryl cobra mais controle de recuo."
+    },
+    {
+     "t": "note",
+     "title": "O que o site não publica",
+     "text": "Padrão de recuo, tempo de recarga, queda do projétil e multiplicadores por região do corpo. O Atlas só vai mostrar esses dados quando houver fonte verificável."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Em Armas, ordene os fuzis por estabilidade e escolha um dos três primeiros.",
+      "No Camp Jackal, dispare um carregador inteiro em uma parede a curta distância.",
+      "Repita com a Beryl e compare o espalhamento."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Um índice de alcance 54 significa 54 metros?",
+     "options": [
+      "Sim",
+      "Não, serve só para comparar armas"
+     ],
+     "answer": 1,
+     "why": "Os índices são uma escala relativa de 0 a 100."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/escolher-veiculo",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Escolher um veículo",
+   "subtitle": "Aula de 4 minutos",
+   "summary": "Velocidade, resistência e lugares: o que priorizar.",
+   "keywords": [
+    "veículo",
+    "carro",
+    "escolher",
+    "velocidade",
+    "resistência",
+    "lugares",
+    "squad",
+    "rotação"
+   ],
+   "data": {
+    "minutes": 4,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "A ficha oficial traz três números que decidem a escolha: velocidade máxima, resistência e lugares."
+    },
+    {
+     "t": "list",
+     "title": "Extremos nas fichas oficiais",
+     "items": [
+      "Mais rápido: Pillar Security Car, 180 km/h, em Deston.",
+      "Mais resistentes: BRDM-2, Van e Food Truck, com 2.500 de resistência.",
+      "Frágeis: motos, com 500."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Recomendação do Atlas",
+     "text": "Em squad, confira os lugares antes da velocidade: Buggy e Coupe RB levam só dois. Depois, prefira resistência se a rota passa por área disputada, e velocidade se a zona está fechando."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Em Veículos, filtre pelo mapa que você mais joga.",
+      "Anote o melhor veículo de quatro lugares.",
+      "Use-o em três partidas e registre uma observação em cada."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Qual destes leva um squad completo?",
+     "options": [
+      "Coupe RB",
+      "Buggy",
+      "Dacia"
+     ],
+     "answer": 2,
+     "why": "A Dacia tem quatro lugares; os outros dois têm dois."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-vehicles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As datas das fichas variam por veículo; confira cada uma."
+   }
+  }
+ ],
+ "documents": {
+  "tracks": [
+   {
+    "id": "dominio",
+    "title": "Domínio do PUBG",
+    "goal": "Do primeiro pouso ao domínio completo do jogo no PC.",
+    "modules": [
+     {
+      "title": "Como funciona uma partida",
+      "level": 1,
+      "entryId": "aula/como-funciona-uma-partida"
+     },
+     {
+      "title": "Modos de jogo",
+      "level": 1,
+      "entryId": "aula/modos-de-jogo"
+     },
+     {
+      "title": "Interface e inventário",
+      "level": 1,
+      "entryId": "aula/interface-e-inventario"
+     },
+     {
+      "title": "Como usar o modo de treino",
+      "level": 1,
+      "entryId": "aula/usar-o-treino"
+     },
+     {
+      "title": "Cura, proteção e recursos",
+      "level": 1,
+      "entryId": "aula/cura-e-protecao"
+     },
+     {
+      "title": "Escala e coordenadas dos mapas",
+      "level": 2,
+      "entryId": "aula/escala-dos-mapas"
+     },
+     {
+      "title": "Quais mapas você vai jogar",
+      "level": 2,
+      "entryId": "aula/rotacao-de-mapas"
+     },
+     {
+      "title": "Como ler a ficha de uma arma",
+      "level": 2,
+      "entryId": "aula/ler-ficha-de-arma"
+     },
+     {
+      "title": "Escolher um veículo",
+      "level": 2,
+      "entryId": "aula/escolher-veiculo"
+     },
+     {
+      "title": "Cair mais rápido",
+      "level": 2,
+      "entryId": "aula/cair-mais-rapido"
+     },
+     {
+      "title": "Pulos estratégicos",
+      "level": 2,
+      "entryId": "aula/pulos-estrategicos"
+     },
+     {
+      "title": "Acessórios e configurações",
+      "level": 2,
+      "entryId": "aula/acessorios"
+     },
+     {
+      "title": "Granadas e utilitários",
+      "level": 2,
+      "entryId": "aula/granadas"
+     },
+     {
+      "title": "Tiro de longa distância",
+      "level": 2,
+      "entryId": "aula/tiro-longo"
+     },
+     {
+      "title": "Ouvir antes de ver",
+      "level": 2,
+      "entryId": "aula/ouvir-antes"
+     },
+     {
+      "title": "Ler a zona e sair na hora",
+      "level": 3,
+      "entryId": "aula/zona-segura"
+     },
+     {
+      "title": "Rotações",
+      "level": 3,
+      "entryId": "aula/rotacoes"
+     },
+     {
+      "title": "Locais de pouso e loot",
+      "level": 3,
+      "entryId": "aula/pouso-e-loot"
+     },
+     {
+      "title": "Fim de partida",
+      "level": 3,
+      "entryId": "aula/fim-de-partida"
+     },
+     {
+      "title": "Decidir sob pressão",
+      "level": 3,
+      "entryId": "aula/decidir"
+     }
+    ]
+   },
+   {
+    "id": "competitivo",
+    "title": "Rumo ao competitivo",
+    "goal": "Treino progressivo de mecânica, decisão e jogo em equipe.",
+    "modules": [
+     {
+      "title": "Conheça os mapas da ranqueada",
+      "level": 2,
+      "entryId": "aula/rotacao-de-mapas"
+     },
+     {
+      "title": "Escolha a arma pelos dados",
+      "level": 2,
+      "entryId": "aula/ler-ficha-de-arma"
+     },
+     {
+      "title": "Cair mais rápido",
+      "level": 2,
+      "entryId": "aula/cair-mais-rapido"
+     },
+     {
+      "title": "Pulos estratégicos",
+      "level": 2,
+      "entryId": "aula/pulos-estrategicos"
+     },
+     {
+      "title": "Controle de recoil",
+      "level": 2,
+      "entryId": "aula/controle-de-recoil"
+     },
+     {
+      "title": "Mira: tracking, flick e pre-aim",
+      "level": 2,
+      "entryId": "aula/mira"
+     },
+     {
+      "title": "Tiro de longa distância",
+      "level": 2,
+      "entryId": "aula/tiro-longo"
+     },
+     {
+      "title": "Movimentação e peek",
+      "level": 3,
+      "entryId": "aula/movimentacao-e-peek"
+     },
+     {
+      "title": "Posicionamento e ângulos",
+      "level": 3,
+      "entryId": "aula/posicionamento-e-angulos"
+     },
+     {
+      "title": "Ler a zona e sair na hora",
+      "level": 3,
+      "entryId": "aula/zona-segura"
+     },
+     {
+      "title": "Rever a própria partida",
+      "level": 3,
+      "entryId": "aula/rever-partidas"
+     },
+     {
+      "title": "Decidir sob pressão",
+      "level": 3,
+      "entryId": "aula/decidir"
+     },
+     {
+      "title": "Comunicação e funções da equipe",
+      "level": 4,
+      "entryId": "aula/comunicacao-e-funcoes"
+     },
+     {
+      "title": "Rotação e controle de compound",
+      "level": 4,
+      "entryId": "aula/controle-de-complexo"
+     },
+     {
+      "title": "Scrims e análise de partidas",
+      "level": 4,
+      "entryId": "aula/scrims-e-analise"
+     }
+    ]
+   }
+  ]
+ }
+}

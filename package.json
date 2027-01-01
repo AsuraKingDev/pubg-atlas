@@ -1,0 +1,81 @@
+{
+  "name": "pubg-atlas",
+  "productName": "PUBG Atlas",
+  "version": "1.0.0",
+  "description": "Universal Tactical Knowledge System",
+  "author": "PUBG Atlas",
+  "private": true,
+  "type": "module",
+  "main": "./out/main/index.js",
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "check": "tsc -p .",
+    "test": "vitest run",
+    "e2e": "node tests/e2e.mjs",
+    "perf": "node tests/perf.mjs",
+    "dist": "electron-vite build && electron-builder --win nsis --publish never"
+  },
+  "build": {
+    "appId": "app.pubgatlas.desktop",
+    "productName": "PUBG Atlas",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**",
+      "package.json",
+      "!node_modules/**"
+    ],
+    "extraResources": [
+      {
+        "from": "content",
+        "to": "content"
+      },
+      {
+        "from": "maps",
+        "to": "maps"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "PUBG-Atlas-Setup-${version}.${ext}",
+      "differentialPackage": false
+    },
+    "electronLanguages": [
+      "pt-BR",
+      "en-US"
+    ]
+  }
+}

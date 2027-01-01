@@ -1,0 +1,2549 @@
+{
+ "id": "acessorios",
+ "version": 1,
+ "entries": [
+  {
+   "id": "acessorio/compensator",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Compensator",
+   "subtitle": "Boca do cano",
+   "summary": "Compensador. Reduz bastante o recuo.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "compensador",
+    "comp",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "quem vai segurar o gatilho",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, O12, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/s12k",
+       "arma/o12"
+      ]
+     },
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm"
+      ]
+     },
+     {
+      "name": "SMG",
+      "weapons": [
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: quem vai segurar o gatilho. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "A opção mais recomendada pela comunidade para rajada longa. A KRAFTON descreve a redução como significativa, sem publicar a porcentagem."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/flash-hider",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Flash Hider",
+   "subtitle": "Boca do cano",
+   "summary": "Quebra-chamas. Esconde o clarão e reduz um pouco o recuo.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "quebra",
+    "chamas",
+    "clarão",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "esconder o clarão sem achar supressor",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, O12, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/s12k",
+       "arma/o12"
+      ]
+     },
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm"
+      ]
+     },
+     {
+      "name": "SMG",
+      "weapons": [
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: esconder o clarão sem achar supressor. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Meio-termo entre compensador e supressor. Sem porcentagem oficial."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/suppressor",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Suppressor",
+   "subtitle": "Boca do cano",
+   "summary": "Supressor. Elimina o clarão e abaixa o som do tiro.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "supressor",
+    "silenciador",
+    "silencioso"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "não entregar a posição",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, O12, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/s12k",
+       "arma/o12",
+       "arma/groza"
+      ]
+     },
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm"
+      ]
+     },
+     {
+      "name": "Pistola, SMG",
+      "weapons": [
+       "arma/tommy-gun",
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/r1895"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: não entregar a posição. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Também melhora a precisão sem mirar, segundo a ficha oficial.",
+      "Não deixa a arma muda. Na 29.1, o som com supressor ficou um pouco mais alto."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7172"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/muzzle-brake",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Muzzle Brake",
+   "subtitle": "Boca do cano",
+   "summary": "Freio de boca. Reduz o recuo e o tremor da tela.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "freio",
+    "de",
+    "boca",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "quem se perde com a tela tremendo",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 10,
+      "source": "n8725",
+      "update": "36.1"
+     },
+     {
+      "k": "h",
+      "name": "Controle do recuo horizontal",
+      "pct": 8,
+      "source": "n7810",
+      "update": "32.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle do tremor de câmera ao atirar",
+      "pct": 35,
+      "source": "n7810",
+      "update": "32.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "AR, DMR, O12, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/s12k",
+       "arma/o12"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: quem se perde com a tela tremendo. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Entrou na 31.1 com 10% e 10%, caiu para 8% e 8% na 32.1 e voltou a 10% no vertical na 36.1."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n8725"
+     },
+     {
+      "id": "n7810"
+     },
+     {
+      "id": "n7582"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/choke",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Choke",
+   "subtitle": "Boca do cano",
+   "summary": "Estrangulador. Fecha a dispersão dos chumbos da escopeta.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "estrangulador",
+    "escopeta",
+    "chumbo"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "escopeta um pouco mais longe",
+    "effects": [
+     {
+      "k": "x",
+      "name": "Fechamento da dispersão",
+      "pct": 13,
+      "source": "n7038",
+      "update": "28.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "SG",
+      "weapons": [
+       "arma/s1897",
+       "arma/s686",
+       "arma/sawed-off"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: escopeta um pouco mais longe. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Antes da 28.1 o valor era 30%. Guias antigos ainda citam esse número."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7038"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/duckbill",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Duckbill",
+   "subtitle": "Boca do cano",
+   "summary": "Bico de pato. Reduz a dispersão vertical dos chumbos.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "boca",
+    "do",
+    "cano",
+    "bico",
+    "de",
+    "pato",
+    "escopeta"
+   ],
+   "data": {
+    "slot": "muzzle",
+    "best": "alvo que se move para os lados",
+    "effects": [],
+    "variants": [
+     {
+      "name": "S12K, S1897",
+      "weapons": [
+       "arma/s12k",
+       "arma/s1897"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: alvo que se move para os lados. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Achata o padrão: os chumbos se espalham mais na horizontal do que na vertical."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/vertical-foregrip",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Vertical Foregrip",
+   "subtitle": "Empunhadura",
+   "summary": "Empunhadura vertical. A maior redução de recuo vertical entre as empunhaduras.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "empunhadura",
+    "vertical",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "rajada longa com arma que sobe",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 15,
+      "source": "n1730",
+      "update": "20.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/tommy-gun",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/o12",
+       "arma/skorpion"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: rajada longa com arma que sobe. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n1730"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/half-grip",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Half Grip",
+   "subtitle": "Empunhadura",
+   "summary": "Meia empunhadura. Forte contra o recuo horizontal.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "meia",
+    "empunhadura",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "arma que puxa para os lados",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 8,
+      "source": "n1730",
+      "update": "20.1"
+     },
+     {
+      "k": "h",
+      "name": "Controle do recuo horizontal",
+      "pct": 16,
+      "source": "n9926",
+      "update": "41.1"
+     },
+     {
+      "k": "x",
+      "name": "Recuperação do recuo",
+      "pct": 10,
+      "source": "n1730",
+      "update": "20.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle do balanço ao atirar",
+      "pct": -5,
+      "source": "n1730",
+      "update": "20.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle do balanço ao respirar",
+      "pct": -10,
+      "source": "n1730",
+      "update": "20.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/o12",
+       "arma/skorpion"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: arma que puxa para os lados. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Dobrou o controle horizontal na 41.1, quando assumiu o papel da empunhadura angular."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n1730"
+     },
+     {
+      "id": "n9926"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/tilted-grip",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Tilted Grip",
+   "subtitle": "Empunhadura",
+   "summary": "Empunhadura inclinada. Equilibra recuo e tela estável.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "empunhadura",
+    "inclinada",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "manter o alvo visível durante a rajada",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 12,
+      "source": "n9926",
+      "update": "41.1"
+     },
+     {
+      "k": "h",
+      "name": "Controle do recuo horizontal",
+      "pct": 6,
+      "source": "n9926",
+      "update": "41.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle do tremor de câmera ao atirar",
+      "pct": 25,
+      "source": "n9926",
+      "update": "41.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/ump45",
+       "arma/mp5k",
+       "arma/o12"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: manter o alvo visível durante a rajada. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Adicionada na 41.1. Guias anteriores não a mencionam."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n9926"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/thumb-grip",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Thumb Grip",
+   "subtitle": "Empunhadura",
+   "summary": "Empunhadura de polegar. Mira muito mais rápido.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "empunhadura",
+    "polegar",
+    "ads",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "combate perto, onde mirar antes decide",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 10,
+      "source": "n7582",
+      "update": "31.1"
+     },
+     {
+      "k": "ads",
+      "name": "Velocidade para mirar",
+      "pct": 40,
+      "source": "n1730",
+      "update": "20.1"
+     },
+     {
+      "k": "x",
+      "name": "Recuperação após tiro único",
+      "pct": 10,
+      "source": "n7582",
+      "update": "31.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/ump45",
+       "arma/mp5k",
+       "arma/o12"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: combate perto, onde mirar antes decide. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "A nota da 20.1 registra +20% no controle do balanço ao respirar, mas a ficha do site diz que esse controle diminui. Como as duas fontes oficiais divergem, o Atlas não mostra esse valor."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7582"
+     },
+     {
+      "id": "n1730"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/lightweight-grip",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Lightweight Grip",
+   "subtitle": "Empunhadura",
+   "summary": "Empunhadura leve. Doma o primeiro tiro.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "empunhadura",
+    "leve",
+    "light",
+    "grip",
+    "tap"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "DMR e tiro a tiro",
+    "effects": [
+     {
+      "k": "x",
+      "name": "Controle do recuo do primeiro tiro",
+      "pct": 30,
+      "source": "n7582",
+      "update": "31.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle da subida do cano",
+      "pct": 10,
+      "source": "n7582",
+      "update": "31.1"
+     },
+     {
+      "k": "x",
+      "name": "Recuperação após o tiro",
+      "pct": 20,
+      "source": "n1730",
+      "update": "20.1"
+     },
+     {
+      "k": "x",
+      "name": "Controle do balanço ao respirar",
+      "pct": 20,
+      "source": "n1730",
+      "update": "20.1"
+     }
+    ],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/o12",
+       "arma/skorpion"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: DMR e tiro a tiro. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Os efeitos se concentram no primeiro disparo, por isso combina com tiro a tiro."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7582"
+     },
+     {
+      "id": "n1730"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/laser-sight",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Laser Sight",
+   "subtitle": "Empunhadura",
+   "summary": "Laser. Fecha a dispersão do tiro sem mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "empunhadura",
+    "laser",
+    "quadril",
+    "hip",
+    "fire"
+   ],
+   "data": {
+    "slot": "grip",
+    "best": "primeiros minutos, dentro de casa",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/aug-a3",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/mk12",
+       "arma/sks",
+       "arma/ump45",
+       "arma/vector",
+       "arma/o12",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: primeiros minutos, dentro de casa. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Ocupa o lugar da empunhadura: ganhar precisão sem mirar custa o controle de recuo."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/red-dot-sight",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Red Dot Sight",
+   "subtitle": "Mira",
+   "summary": "Ponto vermelho, sem aproximação.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "ponto",
+    "vermelho",
+    "red",
+    "dot",
+    "reflex"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "até uns 50 m",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7",
+       "arma/tommy-gun",
+       "arma/micro-uzi",
+       "arma/mp9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: até uns 50 m. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/holographic-sight",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Holographic Sight",
+   "subtitle": "Mira",
+   "summary": "Holográfica, sem aproximação.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "holográfica",
+    "holo"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "até uns 50 m",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7",
+       "arma/tommy-gun",
+       "arma/micro-uzi",
+       "arma/mp9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: até uns 50 m. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Ficou um pouco mais rápida para mirar na 31.1, que também adicionou três retículos."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7582"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/hybrid-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Hybrid Scope",
+   "subtitle": "Mira",
+   "summary": "Alterna entre 1x e 4x com uma tecla.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "híbrida",
+    "1x",
+    "4x",
+    "canted"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "uma mira só para perto e longe",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: uma mira só para perto e longe. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "A troca usa a tecla \"Sight Change\" das configurações.",
+      "A troca faz barulho, e o som ficou mais alto na 42.3.",
+      "Ocupa o papel da mira lateral (Canted Sight), que saiu do jogo na 37.1."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n9002"
+     },
+     {
+      "id": "n10885"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/2x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "2x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproxima 2 vezes. Atrasa um pouco o tempo de mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "2x",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "curta para média",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: curta para média. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/3x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "3x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproxima 3 vezes. Atrasa um pouco o tempo de mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "3x",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "média, ainda dá para fazer rajada",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: média, ainda dá para fazer rajada. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/4x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "4x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproxima 4 vezes.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "4x",
+    "acog",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "média para longa",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: média para longa. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/6x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "6x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproximação regulável de 3x a 6x. Atrasa bastante o tempo de mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "6x",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "DMR e fuzil em campo aberto",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/ump45",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/js9",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr",
+       "arma/s12k",
+       "arma/dbs",
+       "arma/o12",
+       "arma/m249",
+       "arma/mg3",
+       "arma/rpd",
+       "arma/crossbow",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: DMR e fuzil em campo aberto. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Reduzida para 3x, ela serve também para rajada."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/8x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "8x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproximação regulável de 4x a 8x. Atrasa bastante o tempo de mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "8x",
+    "cqbss",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "DMR e sniper",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/mk47-mutant",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: DMR e sniper. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Não entra em fuzis comuns: entre os de assalto, só M16A4 e Mk47 aceitam."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/15x-scope",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "15x Scope",
+   "subtitle": "Mira",
+   "summary": "Aproximação regulável de 8x a 15x. Atrasa bastante o tempo de mirar.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "mira",
+    "15x",
+    "pm2",
+    "luneta"
+   ],
+   "data": {
+    "slot": "sight",
+    "best": "sniper a distâncias muito longas",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Todas",
+      "weapons": [
+       "arma/m16a4",
+       "arma/mk47-mutant",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm",
+       "arma/lynx-amr"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: sniper a distâncias muito longas. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/extended-mag",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Extended Mag",
+   "subtitle": "Carregador",
+   "summary": "Aumenta a capacidade do carregador.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "carregador",
+    "carregador",
+    "estendido",
+    "pente",
+    "munição"
+   ],
+   "data": {
+    "slot": "magazine",
+    "best": "acertar mais sem recarregar",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, LMG, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/vss",
+       "arma/s12k",
+       "arma/m249",
+       "arma/rpd"
+      ]
+     },
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/vss",
+       "arma/m24",
+       "arma/awm"
+      ]
+     },
+     {
+      "name": "Pistola, SMG",
+      "weapons": [
+       "arma/tommy-gun",
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/mp9",
+       "arma/js9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: acertar mais sem recarregar. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/quickdraw-mag",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "QuickDraw Mag",
+   "subtitle": "Carregador",
+   "summary": "Recarrega mais rápido.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "carregador",
+    "carregador",
+    "rápido",
+    "pente",
+    "recarga"
+   ],
+   "data": {
+    "slot": "magazine",
+    "best": "quando não achar o estendido",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, LMG, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/vss",
+       "arma/s12k",
+       "arma/m249",
+       "arma/rpd"
+      ]
+     },
+     {
+      "name": "Pistola, SMG",
+      "weapons": [
+       "arma/tommy-gun",
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/mp9",
+       "arma/js9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: quando não achar o estendido. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/ext-quickdraw-mag",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Ext.QuickDraw Mag",
+   "subtitle": "Carregador",
+   "summary": "Mais munição e recarga mais rápida.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "carregador",
+    "carregador",
+    "estendido",
+    "rápido",
+    "pente"
+   ],
+   "data": {
+    "slot": "magazine",
+    "best": "qualquer situação",
+    "effects": [],
+    "variants": [
+     {
+      "name": "AR, DMR, LMG, S12K",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/scar-l",
+       "arma/g36c",
+       "arma/qbz95",
+       "arma/k2",
+       "arma/aug-a3",
+       "arma/famas-g2",
+       "arma/akm",
+       "arma/beryl-m762",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/groza",
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/vss",
+       "arma/s12k",
+       "arma/m249",
+       "arma/rpd"
+      ]
+     },
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/mini14",
+       "arma/mk12",
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/dragunov",
+       "arma/vss",
+       "arma/m24",
+       "arma/awm"
+      ]
+     },
+     {
+      "name": "Pistola, SMG",
+      "weapons": [
+       "arma/tommy-gun",
+       "arma/ump45",
+       "arma/micro-uzi",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/mp9",
+       "arma/js9",
+       "arma/p18c",
+       "arma/p92",
+       "arma/skorpion",
+       "arma/deagle"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: qualquer situação. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Junta os efeitos dos outros dois. É sempre uma troca vantajosa."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/tactical-stock",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Tactical Stock",
+   "subtitle": "Coronha",
+   "summary": "Coronha tática. Reduz o recuo e acelera a mira.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "coronha",
+    "coronha",
+    "tática",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "stock",
+    "best": "perto e média distância",
+    "effects": [],
+    "variants": [
+     {
+      "name": "SMG, AR, LMG, X-Bow",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/m249",
+       "arma/rpd",
+       "arma/revo7"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: perto e média distância. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Também ajuda a mira a voltar depois de um tiro único. Sem porcentagem oficial."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/heavy-stock",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Heavy Stock",
+   "subtitle": "Coronha",
+   "summary": "Coronha pesada. Mais controle, mira mais lenta.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "coronha",
+    "coronha",
+    "pesada",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "stock",
+    "best": "rajada longa a média distância",
+    "effects": [
+     {
+      "k": "v",
+      "name": "Controle do recuo vertical",
+      "pct": 10,
+      "source": "n7582",
+      "update": "31.1"
+     },
+     {
+      "k": "h",
+      "name": "Controle do recuo horizontal",
+      "pct": 10,
+      "source": "n7582",
+      "update": "31.1"
+     },
+     {
+      "k": "ads",
+      "name": "Velocidade para mirar",
+      "pct": -10,
+      "source": "n1734",
+      "update": "19.2"
+     },
+     {
+      "k": "x",
+      "name": "Recuperação do recuo",
+      "pct": 5,
+      "source": "n1734",
+      "update": "19.2"
+     },
+     {
+      "k": "x",
+      "name": "Precisão sem mirar",
+      "pct": -10,
+      "source": "n1734",
+      "update": "19.2"
+     }
+    ],
+    "variants": [
+     {
+      "name": "SMG, AR, LMG",
+      "weapons": [
+       "arma/m16a4",
+       "arma/m416",
+       "arma/mk47-mutant",
+       "arma/ace32",
+       "arma/vector",
+       "arma/mp5k",
+       "arma/m249",
+       "arma/rpd"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: rajada longa a média distância. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "O recuo passou de 5% para 10% na 31.1."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n7582"
+     },
+     {
+      "id": "n1734"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Cada porcentagem traz a atualização em que foi publicada. O Atlas conferiu as notas oficiais seguintes, até a 44.2, e não achou mudança posterior."
+   }
+  },
+  {
+   "id": "acessorio/cheek-pad",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Sniper Rifle Cheek Pad",
+   "subtitle": "Coronha",
+   "summary": "Apoio de bochecha. Reduz recuo vertical e balanço.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "coronha",
+    "apoio",
+    "bochecha",
+    "coronha",
+    "dmr",
+    "sniper",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "stock",
+    "best": "qualquer DMR ou sniper que aceite",
+    "effects": [],
+    "variants": [
+     {
+      "name": "DMR, SR",
+      "weapons": [
+       "arma/sks",
+       "arma/slr",
+       "arma/mk14",
+       "arma/vss",
+       "arma/dragunov",
+       "arma/kar98k",
+       "arma/m24",
+       "arma/awm"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: qualquer DMR ou sniper que aceite. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/bullet-loops",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Bullet Loops",
+   "subtitle": "Coronha",
+   "summary": "Porta-munição. Acelera a recarga bala a bala.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "coronha",
+    "porta",
+    "munição",
+    "cartucheira",
+    "recarga"
+   ],
+   "data": {
+    "slot": "stock",
+    "best": "arma que recarrega cartucho por cartucho",
+    "effects": [],
+    "variants": [
+     {
+      "name": "SG, SR, Win94",
+      "weapons": [
+       "arma/kar98k",
+       "arma/win94",
+       "arma/s1897",
+       "arma/s686"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: arma que recarrega cartucho por cartucho. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    },
+    {
+     "t": "list",
+     "title": "Bom saber",
+     "items": [
+      "Na Kar98k disputa espaço com o Cheek Pad."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  },
+  {
+   "id": "acessorio/folding-stock",
+   "type": "attachment",
+   "area": "acessorios",
+   "title": "Folding Stock",
+   "subtitle": "Coronha",
+   "summary": "Coronha dobrável das armas pequenas. Reduz o recuo vertical.",
+   "keywords": [
+    "acessório",
+    "attachment",
+    "encaixe",
+    "coronha",
+    "coronha",
+    "dobrável",
+    "uzi",
+    "recoil",
+    "recuo"
+   ],
+   "data": {
+    "slot": "stock",
+    "best": "sempre que usar uma das três",
+    "effects": [],
+    "variants": [
+     {
+      "name": "Skorpion, Micro UZI, MP9",
+      "weapons": [
+       "arma/micro-uzi",
+       "arma/mp9",
+       "arma/skorpion"
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Combina com: sempre que usar uma das três. Esta indicação é leitura do Atlas a partir dos efeitos, não um dado oficial."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON descreve o efeito, mas o Atlas não encontrou porcentagem oficial. Números que circulam em outros sites não foram copiados."
+   }
+  }
+ ]
+}

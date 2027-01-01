@@ -1,0 +1,627 @@
+{
+ "id": "atualizacoes",
+ "version": 3,
+ "entries": [
+  {
+   "id": "atualizacao/44-2",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 44.2",
+   "subtitle": "PC em 2 de dezembro de 2026",
+   "summary": "Besta de repetição, besta clássica mais rápida, modo Demolition 5v5 e execuções sem precisar segurar a arma branca.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "balanceamento",
+    "demolition",
+    "besta",
+    "crossbow",
+    "execução",
+    "dezembro"
+   ],
+   "data": {
+    "version": "44.2",
+    "releasedAt": "2026-12-02",
+    "releasedConsole": "2026-12-10",
+    "affects": [
+     "arma/crossbow",
+     "arma/revo7",
+     "arma/crowbar",
+     "arma/machete",
+     "arma/pan",
+     "arma/sickle",
+     "arma/pickaxe"
+    ],
+    "affectsWhy": {
+     "arma/crossbow": "Velocidade, recarga e queda de dano mudaram.",
+     "arma/revo7": "Arma adicionada nesta atualização.",
+     "arma/crowbar": "As regras e a duração das execuções mudaram.",
+     "arma/machete": "As regras e a duração das execuções mudaram.",
+     "arma/pan": "As regras e a duração das execuções mudaram.",
+     "arma/sickle": "As regras e a duração das execuções mudaram.",
+     "arma/pickaxe": "As regras e a duração das execuções mudaram."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Armas",
+     "items": [
+      "Nova arma: besta de repetição, com 7 virotes e 80 disparos por minuto, em todos os mapas.",
+      "Besta clássica: projétil inicial de 160 para 180 m/s e recarga cerca de 23% mais rápida.",
+      "A aljava saiu do loot de chão."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mecânicas",
+     "items": [
+      "A execução não exige mais estar com a arma branca na mão; basta tê-la no espaço de corpo a corpo.",
+      "Execuções com armas brancas comuns ficaram cerca de 20% mais curtas, em média.",
+      "A picareta ganhou uma execução própria."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ranqueada e modos",
+     "items": [
+      "Demolition: modo 5v5 permanente, só em primeira pessoa, no Arcade. Vence quem ganhar 7 rodadas.",
+      "O balanceamento de armas e movimento do Demolition é diferente do Battle Royale.",
+      "A restrição de diferença de RP no grupo agora vale também nas partidas de classificação."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "patch-44-2"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Todos"
+   }
+  },
+  {
+   "id": "atualizacao/44-1",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 44.1",
+   "subtitle": "PC em 4 de novembro de 2026",
+   "summary": "Veículos mais resistentes e fim da fase das metralhadoras leves.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "veículos",
+    "vida",
+    "lmg",
+    "metralhadora",
+    "novembro",
+    "porta-malas"
+   ],
+   "data": {
+    "version": "44.1",
+    "releasedAt": "2026-11-04",
+    "releasedConsole": "2026-11-12",
+    "affects": [
+     "veiculo/motorbike",
+     "veiculo/scooter",
+     "veiculo/dirt-bike",
+     "veiculo/snowmobile",
+     "veiculo/motor-glider",
+     "veiculo/aquarail",
+     "veiculo/boat",
+     "veiculo/buggy",
+     "veiculo/quad",
+     "veiculo/pillar",
+     "veiculo/dacia",
+     "veiculo/mirado",
+     "veiculo/coupe-rb",
+     "veiculo/pony-coupe",
+     "veiculo/tukshai",
+     "veiculo/zima",
+     "veiculo/uaz",
+     "veiculo/pickup",
+     "veiculo/rony",
+     "veiculo/blanc",
+     "veiculo/porter",
+     "veiculo/pico-bus",
+     "veiculo/van",
+     "veiculo/food-truck",
+     "veiculo/brdm-2",
+     "aula/escolher-veiculo",
+     "arma/m249",
+     "arma/mg3",
+     "arma/rpd"
+    ],
+    "affectsWhy": {
+     "veiculo/motorbike": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/scooter": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/dirt-bike": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/snowmobile": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/motor-glider": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/aquarail": "A vida subiu 8%. Pela conta do Atlas, fica perto de 540; a ficha ainda mostra 500.",
+     "veiculo/boat": "A vida subiu 8%. Pela conta do Atlas, fica perto de 810; a ficha ainda mostra 750.",
+     "veiculo/buggy": "A vida subiu 8%. Pela conta do Atlas, fica perto de 810; a ficha ainda mostra 750. Os pneus ficaram 7,5% mais resistentes. Também escorrega menos.",
+     "veiculo/quad": "A vida subiu 8%. Pela conta do Atlas, fica perto de 810; a ficha ainda mostra 750. Os pneus ficaram 7,5% mais resistentes.",
+     "veiculo/pillar": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.650; a ficha ainda mostra 1.500.",
+     "veiculo/dacia": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.100; a ficha ainda mostra 900.",
+     "veiculo/mirado": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.100; a ficha ainda mostra 900.",
+     "veiculo/coupe-rb": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.100; a ficha ainda mostra 900. O porta-malas foi de 100 para 120.",
+     "veiculo/pony-coupe": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.100; a ficha ainda mostra 1.000.",
+     "veiculo/tukshai": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.100; a ficha ainda mostra 1.000.",
+     "veiculo/zima": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.320; a ficha ainda mostra 1.200. Os pneus ficaram 30% mais resistentes.",
+     "veiculo/uaz": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.320; a ficha ainda mostra 1.200. Os pneus ficaram 30% mais resistentes.",
+     "veiculo/pickup": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.320; a ficha ainda mostra 1.200. Os pneus ficaram 30% mais resistentes.",
+     "veiculo/rony": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.320; a ficha ainda mostra 1.200. Os pneus ficaram 30% mais resistentes.",
+     "veiculo/blanc": "A vida subiu 10%. Pela conta do Atlas, fica perto de 1.320; a ficha ainda mostra 1.200. Os pneus ficaram 30% mais resistentes.",
+     "veiculo/porter": "A vida subiu 15%. Pela conta do Atlas, fica perto de 1.725; a ficha ainda mostra 1.500. Os pneus ficaram 75% mais resistentes.",
+     "veiculo/pico-bus": "A vida subiu 15%. Pela conta do Atlas, fica perto de 2.070; a ficha ainda mostra 1.800. Os pneus ficaram 75% mais resistentes. Ganhou porta-malas de 300.",
+     "veiculo/van": "A vida subiu 15%. Pela conta do Atlas, fica perto de 2.875; a ficha ainda mostra 2.500. Os pneus ficaram 75% mais resistentes. Ganhou porta-malas de 300.",
+     "veiculo/food-truck": "A vida subiu 15%. Pela conta do Atlas, fica perto de 2.875; a ficha ainda mostra 2.500. Os pneus ficaram 75% mais resistentes. Ganhou porta-malas de 300.",
+     "veiculo/brdm-2": "A vida subiu 15%. Pela conta do Atlas, fica perto de 2.875; a ficha ainda mostra 2.500. Também acelera e sobe morro melhor, e a velocidade máxima subiu.",
+     "aula/escolher-veiculo": "A vida de quase todos os veículos subiu entre 8% e 15%. Os números da aula são das fichas anteriores.",
+     "arma/m249": "O balanceamento das metralhadoras leves voltou ao de antes de agosto.",
+     "arma/mg3": "O balanceamento das metralhadoras leves voltou ao de antes de agosto.",
+     "arma/rpd": "O balanceamento das metralhadoras leves voltou ao de antes de agosto."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Armas",
+     "items": [
+      "Recarga, recuo, velocidade de mira, dano em veículo e quantidade no chão das metralhadoras leves voltaram ao que eram antes de agosto.",
+      "A RPD, que chegou em agosto, foi igualada às outras metralhadoras leves."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Veículos",
+     "items": [
+      "Vida 8% maior: motos, Buggy, Quad, Snowmobile, Aquarail, Boat e Motor Glider.",
+      "Vida 10% maior: Dacia, Mirado, Coupe RB, Pony Coupe, UAZ, Pickup, Rony, Zima, Blanc, Tukshai e Pillar Security Car.",
+      "Vida 15% maior: Porter, Pico Bus, Van, Food Truck, Pillar UAZ e BRDM-2.",
+      "Pneus de 7,5% a 75% mais resistentes, conforme o veículo.",
+      "Van, Pico Bus e Food Truck ganharam porta-malas de 300.",
+      "BRDM-2 mais rápido e melhor de subida; Buggy escorrega menos."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Itens",
+     "items": [
+      "Itens do mesmo lugar nascem mais separados, sem um esconder o outro."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mapas",
+     "items": [
+      "Em Rondo, o terreno destruído ficou mais escuro e fácil de reconhecer."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ranqueada e modos",
+     "items": [
+      "Começo da temporada 44, com exigência maior da Platina para cima.",
+      "Algumas filas de partida normal passaram a ter horário por região."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "patch-44-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-03",
+    "gameVersion": "44.1",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo do que muda na partida. A nota completa também traz loja, eventos e correções."
+   }
+  },
+  {
+   "id": "atualizacao/43-2",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 43.2",
+   "subtitle": "PC em 14 de outubro de 2026",
+   "summary": "Mesmos veículos na partida normal e na ranqueada, e regra nova para os planadores.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "veículos",
+    "planador",
+    "outubro"
+   ],
+   "data": {
+    "version": "43.2",
+    "releasedAt": "2026-10-14",
+    "releasedConsole": "2026-10-22",
+    "affects": [
+     "carros/erangel",
+     "carros/miramar",
+     "carros/taego",
+     "carros/rondo",
+     "carros/vikendi",
+     "carros/deston"
+    ],
+    "affectsWhy": {
+     "carros/erangel": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores.",
+     "carros/miramar": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores.",
+     "carros/taego": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores.",
+     "carros/rondo": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores.",
+     "carros/vikendi": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores.",
+     "carros/deston": "Os tipos e a quantidade de veículos foram rebalanceados. Os pontos do guia são anteriores."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Veículos",
+     "items": [
+      "Tipos e quantidades iguais na partida normal e na ranqueada, em Erangel, Miramar, Taego, Vikendi, Deston e Rondo.",
+      "Veículos que só apareciam em um dos modos agora aparecem nos dois.",
+      "Planadores: seis por mapa. Dois em pontos fixos, com algum combustível, e quatro sorteados entre 20 pontos, sem combustível."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "patch-43-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-13",
+    "gameVersion": "43.2",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo só da parte de veículos. A nota completa tem outras mudanças."
+   }
+  },
+  {
+   "id": "atualizacao/43-1",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 43.1",
+   "subtitle": "PC em 10 de setembro de 2026",
+   "summary": "Chute, combate na água, itens carregados na mão e uso direto do chão.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "chute",
+    "kick",
+    "água",
+    "nadar",
+    "barco",
+    "lmg",
+    "paraquedas",
+    "setembro"
+   ],
+   "data": {
+    "version": "43.1",
+    "releasedAt": "2026-09-10",
+    "releasedConsole": "2026-09-17",
+    "affects": [
+     "veiculo/boat",
+     "veiculo/aquarail",
+     "veiculo/inflatable-boat",
+     "veiculo/airboat",
+     "arma/m249",
+     "arma/mg3",
+     "arma/rpd",
+     "arma/stun-grenade"
+    ],
+    "affectsWhy": {
+     "veiculo/boat": "A resistência dos barcos subiu, e todos passaram a levar 50% do dano de armas de fogo.",
+     "veiculo/aquarail": "A resistência dos barcos subiu, e todos passaram a levar 50% do dano de armas de fogo.",
+     "veiculo/inflatable-boat": "A resistência dos barcos subiu, e todos passaram a levar 50% do dano de armas de fogo.",
+     "veiculo/airboat": "A resistência dos barcos subiu, e todos passaram a levar 50% do dano de armas de fogo.",
+     "arma/m249": "Mira mais lenta e menos controle agachado e deitado. A 44.1 desfez.",
+     "arma/mg3": "Mira mais lenta e menos controle. A 44.1 desfez.",
+     "arma/rpd": "Mira mais lenta e menos controle. A 44.1 rebalanceou de novo.",
+     "arma/stun-grenade": "O olhar livre (Alt) não protege mais do efeito."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Armas",
+     "items": [
+      "Metralhadoras leves: mirar passou de 0,30 para 0,37 s, e o controle agachado e deitado diminuiu. A 44.1 desfez isso."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mecânicas",
+     "items": [
+      "Chute: botão direito desarmado. Empurra mais que o soco e quebra janela, porta e cerca de madeira.",
+      "Na superfície da água dá para usar pistola e arremessáveis.",
+      "Nadar e mergulhar ficaram 25% mais rápidos.",
+      "O olhar livre não protege mais da granada atordoante.",
+      "Paraquedas de emergência a partir de 9 m, e pousar antes de ele abrir causa dano."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Itens",
+     "items": [
+      "H carrega um item do chão na mão; segurar H usa cura e itens de montar ali mesmo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Veículos",
+     "items": [
+      "Barcos mais resistentes: todos levam 50% do dano de armas de fogo.",
+      "O kit de reparo funciona em barco na superfície."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n11057"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-09-09",
+    "gameVersion": "43.1",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo do que muda na partida. A nota completa também traz loja, eventos e correções."
+   }
+  },
+  {
+   "id": "atualizacao/42-3",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 42.3",
+   "subtitle": "PC em 12 de agosto de 2026",
+   "summary": "RPD, metralhadoras leves mais fortes e tiro de dentro do carro mais difícil.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "rpd",
+    "lmg",
+    "metralhadora",
+    "carro",
+    "mira",
+    "hybrid",
+    "agosto"
+   ],
+   "data": {
+    "version": "42.3",
+    "releasedAt": "2026-08-12",
+    "releasedConsole": "2026-08-20",
+    "affects": [
+     "veiculo/coupe-rb",
+     "veiculo/dacia",
+     "veiculo/mirado"
+    ],
+    "affectsWhy": {
+     "veiculo/coupe-rb": "A vida foi de 900 para 1.000.",
+     "veiculo/dacia": "A vida foi de 900 para 1.000.",
+     "veiculo/mirado": "A vida foi de 900 para 1.000."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Armas",
+     "items": [
+      "Nova arma: RPD, metralhadora leve de 7.62 mm.",
+      "Metralhadoras leves com recarga cerca de 25% mais rápida e menos recuo. A 44.1 desfez.",
+      "Hybrid Scope com retícula menor na mira de pouca aproximação."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Veículos",
+     "items": [
+      "Só dá para atirar depois de sair todo pela janela.",
+      "Atirando do carro, o recuo aumenta de 20% a 30% e a dispersão de 10% a 20%, conforme a velocidade.",
+      "Coupe RB, Dacia e Mirado: vida de 900 para 1.000."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mecânicas",
+     "items": [
+      "Os lugares onde o centro da zona pode cair foram revistos em todos os mapas.",
+      "Mira personalizável por tipo de arma."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n10885"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-11",
+    "gameVersion": "42.3",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo do que muda na partida. A nota completa também traz loja, eventos e correções."
+   }
+  },
+  {
+   "id": "atualizacao/42-2",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 42.2",
+   "subtitle": "PC em 15 de julho de 2026",
+   "summary": "Reforma de Rondo e mudanças nas salas secretas de Taego e Rondo.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "rondo",
+    "taego",
+    "sala",
+    "secreta",
+    "mapa",
+    "julho"
+   ],
+   "data": {
+    "version": "42.2",
+    "releasedAt": "2026-07-15",
+    "releasedConsole": "2026-07-23",
+    "affects": [
+     "mapa/rondo",
+     "construcoes/rondo",
+     "mapa/taego",
+     "salas/taego",
+     "salas/rondo"
+    ],
+    "affectsWhy": {
+     "mapa/rondo": "O mapa foi reformado: estradas novas, prédios mudados e água mais rasa em alguns pontos.",
+     "construcoes/rondo": "Prédios foram tirados e outros criados em Rondo.",
+     "mapa/taego": "Parte de Go Dok mudou.",
+     "salas/taego": "As estantes e a lista de armas da sala secreta mudaram.",
+     "salas/rondo": "A lista de armas da sala secreta mudou."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Mapas",
+     "items": [
+      "Rondo: estradas novas, travessias mais rasas, prédios pouco usados retirados e outros criados.",
+      "Taego: parte de Go Dok foi refeita.",
+      "Taego e Rondo: mudou a lista de armas das salas secretas."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mecânicas",
+     "items": [
+      "Mensagens de rádio com ícones, e a roda abre mesmo com a arma apontada.",
+      "Marcar um item não apaga mais a marca do mapa."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n10459"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-07-14",
+    "gameVersion": "42.2",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo do que muda na partida. A nota completa também traz loja, eventos e correções."
+   }
+  },
+  {
+   "id": "atualizacao/42-1",
+   "type": "update",
+   "area": "atualizacoes",
+   "title": "Atualização 42.1",
+   "subtitle": "PC em 17 de junho de 2026",
+   "summary": "Zona azul por tempo, cura mais leve, fumaça que se abre e seis armas a menos.",
+   "keywords": [
+    "patch",
+    "notas",
+    "atualização",
+    "zona",
+    "azul",
+    "cura",
+    "bandagem",
+    "fumaça",
+    "slr",
+    "mosin",
+    "junho",
+    "removida"
+   ],
+   "data": {
+    "version": "42.1",
+    "releasedAt": "2026-06-17",
+    "releasedConsole": "2026-06-25",
+    "affects": [
+     "arma/slr",
+     "arma/smoke-grenade"
+    ],
+    "affectsWhy": {
+     "arma/slr": "Recuo horizontal cerca de 10% menor e velocidade da bala de 840 para 870 m/s.",
+     "arma/smoke-grenade": "Explosões e veículos abrem a fumaça por um tempo."
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Armas",
+     "items": [
+      "SLR: cerca de 10% menos recuo horizontal e bala a 870 m/s, antes 840.",
+      "Saíram do chão: Mosin Nagant, R45, DP-28, PP-19 Bizon, P1911 e QBU."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Mecânicas",
+     "items": [
+      "O dano da zona azul cresce com o tempo que você passa nela, não mais com a distância.",
+      "Tempos novos de zona na partida normal e na ranqueada, nos mapas de 8 × 8 km.",
+      "Explosões e veículos abrem a fumaça por um tempo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Itens",
+     "items": [
+      "Med Kit: peso de 20 para 15 e uso de 8 para 6 s.",
+      "Bandagem: cura de 10 para 12 e uso de 4 para 3 s.",
+      "Analgésico: peso de 10 para 6."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ranqueada e modos",
+     "items": [
+      "Salas secretas passaram a abrir na ranqueada em Erangel, Miramar, Rondo e Taego.",
+      "A colocação final pesa mais nos pontos."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n10179"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-06-16",
+    "gameVersion": "42.1",
+    "platform": "PC e console",
+    "mode": "Todos",
+    "notes": "Resumo do que muda na partida. A nota completa também traz loja, eventos e correções."
+   }
+  }
+ ]
+}

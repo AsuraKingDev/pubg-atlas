@@ -1,0 +1,60 @@
+{
+ "id": "fontes-fase3",
+ "version": 1,
+ "sources": [
+  {
+   "id": "steam-locais",
+   "title": "All Maps: Spawn Points & Secret Room Locations (18/07/2026)",
+   "publisher": "mendozian e iBakhmet, na Comunidade Steam",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3602174806"
+  },
+  {
+   "id": "mapa-planadores",
+   "title": "Motor Glider Spawn Maps, com a regra da 43.2",
+   "publisher": "OGDiddo",
+   "url": "https://www.ogdiddo.com/motor-glider-spawn-maps"
+  },
+  {
+   "id": "patch-43-2",
+   "title": "Patch Notes: Update 43.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/11136"
+  },
+  {
+   "id": "n1735",
+   "title": "PC Patch Notes: Update 14.2, estreia do morteiro",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1735"
+  },
+  {
+   "id": "n9809",
+   "title": "Patch Notes: Update 40.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9809"
+  },
+  {
+   "id": "n10459",
+   "title": "Patch Notes: Update 42.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10459"
+  },
+  {
+   "id": "morteiro-net",
+   "title": "PUBGMortar.NET: método e fórmula",
+   "publisher": "tinymins, no GitHub",
+   "url": "https://github.com/tinymins/PUBGMortar.NET"
+  },
+  {
+   "id": "morteiro-teoria",
+   "title": "MortarAid4PUBG: dedução da fórmula",
+   "publisher": "CurtisYan, no GitHub",
+   "url": "https://github.com/CurtisYan/MortarAid4PUBG"
+  },
+  {
+   "id": "morteiro-calc",
+   "title": "PUBG Mortar Calculator",
+   "publisher": "PUBG Search",
+   "url": "https://www.pubgsearch.com/mortar"
+  }
+ ]
+}

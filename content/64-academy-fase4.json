@@ -1,0 +1,461 @@
+{
+ "id": "academia-fase4",
+ "version": 1,
+ "entries": [
+  {
+   "id": "aula/rotacoes",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Rotações",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Decidir quando sair, por onde ir e onde parar.",
+   "keywords": [
+    "rotação",
+    "rotacionar",
+    "antecipada",
+    "tardia",
+    "caminho"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 3,
+    "related": [
+     "guia/rotacoes",
+     "guia/leitura-de-zona",
+     "guia/pontes-e-gargalos"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Rotacionar é trocar tempo por posição. Quem sai cedo escolhe a cobertura. Quem sai tarde escolhe o caminho dos outros."
+    },
+    {
+     "t": "steps",
+     "title": "Toda vez que um círculo aparecer",
+     "items": [
+      "Diga em voz alta se está dentro ou fora.",
+      "Escolha a cobertura de chegada antes do caminho.",
+      "Trace o caminho com menos campo aberto.",
+      "Decida: sair agora ou ter um bom motivo para esperar.",
+      "Pare antes do trecho final e olhe."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Em Mapas, trace e salve três rotas de um mesmo ponto: uma pela borda, uma pelo centro e uma por construções.",
+      "Jogue três partidas saindo assim que o círculo aparecer. Anote em que círculo você caiu e por quê.",
+      "Jogue outras três esperando até o meio da contagem e compare suas anotações."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Qual destas é uma boa razão para esperar?",
+     "options": [
+      "Ainda falta uma mira",
+      "Você tem cobertura, cura e um caminho curto",
+      "O carro está longe"
+     ],
+     "answer": 1,
+     "why": "Esperar só compensa quando um erro ainda tem conserto."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-blue-zone-rotation"
+     },
+     {
+      "id": "my-mid-game"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/pouso-e-loot",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Pouso e loot",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Escolher o prédio, lotear em ordem e sair com um plano.",
+   "keywords": [
+    "pouso",
+    "loot",
+    "rota",
+    "mochila",
+    "prédio"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "guia/pouso-e-loot",
+     "guia/mochila",
+     "aula/cair-mais-rapido"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Os primeiros minutos servem para uma coisa: sair inteiro, com arma, colete, cura e fumaça."
+    },
+    {
+     "t": "steps",
+     "title": "Plano de pouso",
+     "items": [
+      "Escolha um prédio e um segundo lugar.",
+      "Conte paraquedas na descida.",
+      "Pegue a primeira arma e a munição dela.",
+      "Loteie na direção do círculo.",
+      "Confira a mochila antes de sair."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Em Drops, marque a linha do avião e veja onde saltar para o seu ponto.",
+      "Trace no mapa uma rota de loot de cinco prédios que termine perto de um carro.",
+      "Em Mochila, monte a sua lista e tente chegar perto dela em três partidas."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Quatro paraquedas vão para o mesmo prédio que você. E agora?",
+     "options": [
+      "Disputar",
+      "Ir para o prédio ao lado",
+      "Abrir o paraquedas mais cedo"
+     ],
+     "answer": 1,
+     "why": "O prédio ao lado dá uma arma a você enquanto eles brigam por uma."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-hot-drop"
+     },
+     {
+      "id": "my-looting-inventory"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-09-04",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/fim-de-partida",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Fim de partida",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Jogar os últimos círculos com calma.",
+   "keywords": [
+    "fim",
+    "final",
+    "últimos",
+    "círculos",
+    "endgame",
+    "ganhar",
+    "vencer",
+    "vitória"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "guia/ultimos-circulos",
+     "guia/leitura-de-zona",
+     "guia/terceira-equipe"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "No fim, um lugar bom vale mais que um abate. A pergunta é quantos lados conseguem ver você."
+    },
+    {
+     "t": "steps",
+     "title": "A cada círculo",
+     "items": [
+      "Ache dois pedaços de cobertura dentro do próximo.",
+      "Vá para o melhor com a zona nas costas.",
+      "Localize as equipes antes de atirar.",
+      "Guarde uma fumaça para a última mudança."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Nas próximas cinco partidas em que chegar ao fim, não atire até saber onde estão duas equipes.",
+      "Depois de cada uma, anote de que lado veio o tiro que derrubou você."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você tem cobertura boa, mas viu um ângulo melhor a 40 m de campo aberto. O que fazer?",
+     "options": [
+      "Ir já",
+      "Ficar, a não ser que a zona obrigue"
+     ],
+     "answer": 1,
+     "why": "Trocar uma posição segura por outra um pouco melhor costuma custar a partida."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-endgame-circle"
+     },
+     {
+      "id": "my-zone-prediction"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/posicionamento-e-angulos",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Posicionamento e ângulos",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Escolher onde ficar pelo número de lados abertos.",
+   "keywords": [
+    "posicionamento",
+    "posição",
+    "ângulos",
+    "cobertura",
+    "altura"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 3,
+    "related": [
+     "guia/complexos",
+     "guia/campo-e-montanha",
+     "guia/peek"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Posição forte não é a mais alta nem a mais fechada. É a que mostra você para poucos lados e ainda deixa uma saída."
+    },
+    {
+     "t": "steps",
+     "title": "Avaliar em dez segundos",
+     "items": [
+      "Conte de quantos lados alguém pode atirar.",
+      "Veja o que realmente para bala.",
+      "Ache a próxima cobertura.",
+      "Pergunte se o próximo círculo obriga você a sair."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Entre no treino e escolha dez coberturas. Diga quantos lados cada uma deixa abertos.",
+      "Em uma partida, faça essa conta em voz alta sempre que parar."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Qual posição é mais forte?",
+     "options": [
+      "Casa isolada, quatro lados abertos",
+      "Dobra de terreno com a zona atrás"
+     ],
+     "answer": 1,
+     "why": "Com a zona atrás, sobram poucas direções para vigiar."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-cover-concealment"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/comunicacao-e-funcoes",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Comunicação e funções da equipe",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Falar o necessário e saber o trabalho de cada um.",
+   "keywords": [
+    "comunicação",
+    "funções",
+    "equipe",
+    "squad",
+    "callout"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 4,
+    "related": [
+     "guia/squad",
+     "guia/derrubado",
+     "guia/flanco"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Equipe boa não fala mais. Fala antes, curto e sempre do mesmo jeito."
+    },
+    {
+     "t": "steps",
+     "title": "Montar o combinado",
+     "items": [
+      "Escolham quem decide.",
+      "Dividam: quem entra, quem apoia, quem observa.",
+      "Combinem a frase: direção, distância, estado.",
+      "No avanço, só quem entra fala.",
+      "Caiu? Diga primeiro onde está o inimigo."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Joguem três partidas em que todo aviso tem direção, distância e estado.",
+      "Depois de cada queda, confiram: alguém respondeu a quem atirou?"
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Qual aviso ajuda mais?",
+     "options": [
+      "Tem gente ali, cuidado",
+      "Dois, nordeste, 120 metros, um ferido"
+     ],
+     "answer": 1,
+     "why": "Quem ouve consegue mirar sem perguntar nada."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/controle-de-complexo",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Rotação e controle de complexo",
+   "subtitle": "Aula de 9 minutos",
+   "summary": "Chegar, limpar, segurar e sair em equipe.",
+   "keywords": [
+    "complexo",
+    "compound",
+    "controle",
+    "rotação",
+    "equipe",
+    "invadir"
+   ],
+   "data": {
+    "minutes": 9,
+    "level": 4,
+    "related": [
+     "guia/complexos",
+     "guia/construcoes",
+     "guia/rotacoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Tomar um complexo tem quatro partes. A mais esquecida é a saída."
+    },
+    {
+     "t": "steps",
+     "title": "As quatro partes",
+     "items": [
+      "Chegar: parem fora e escutem.",
+      "Limpar: um olha, outro anda, sem deixar sala para trás.",
+      "Segurar: uma pessoa por ângulo, e um lado para recuar.",
+      "Sair: decidam o caminho antes de o círculo mostrar que precisam."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "No treino ou em partida, limpem um complexo inteiro em que sempre haja uma arma apontada.",
+      "Escolham três complexos de um mapa, marquem em Mapas e escrevam as entradas e a saída de cada um."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "O complexo está limpo e o próximo círculo ficou longe. O que fazer?",
+     "options": [
+      "Segurar mesmo assim",
+      "Preparar a saída agora"
+     ],
+     "answer": 1,
+     "why": "Complexo fora do círculo vira armadilha. Quem sai depois passa pela mira de quem saiu antes."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-compound-clearing"
+     },
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  }
+ ]
+}

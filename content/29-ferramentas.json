@@ -1,0 +1,549 @@
+{
+ "id": "ferramentas",
+ "version": 1,
+ "entries": [
+  {
+   "id": "guia/comparador",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Comparador de armas",
+   "subtitle": "Dano, tiros e tempo para derrubar",
+   "summary": "Compare até quatro armas na mesma distância, no mesmo lugar do corpo e contra o mesmo colete.",
+   "keywords": [
+    "comparar",
+    "comparador",
+    "versus",
+    "ttk",
+    "stk",
+    "dps",
+    "dano",
+    "tiros",
+    "derrubar",
+    "matar",
+    "colete",
+    "capacete",
+    "tempo",
+    "quantos",
+    "distância"
+   ],
+   "data": {
+    "group": "armas",
+    "related": [
+     "guia/recuo-por-arma",
+     "guia/loadout",
+     "guia/distancias",
+     "guia/protecao"
+    ],
+    "tool": "comparador"
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Como a conta é feita",
+     "items": [
+      "Dano por tiro = dano da arma × parte do corpo × perda por distância × o que a proteção deixa passar.",
+      "O colete ou capacete tira 30% no nível 1, 40% no nível 2 e 55% no nível 3. Braços e pernas não têm proteção.",
+      "Os tiros necessários são contados contra 100 de vida.",
+      "O tempo começa no primeiro tiro. Por isso, quem derruba com um tiro aparece com 0 s."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que a conta não vê",
+     "items": [
+      "Todos os tiros acertam o mesmo lugar. Em partida, isso é raro.",
+      "Escopetas contam todos os bagos no alvo.",
+      "A proteção perde força ao apanhar, e a conta usa sempre o nível cheio.",
+      "Tempo para mirar, recuo e o voo da bala ficam fora do tempo para derrubar."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Use para escolher, não para prever",
+     "text": "A diferença entre duas armas é mais confiável do que o número de cada uma. Uma arma que você controla ganha de outra mais rápida no papel."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "pw-comparar"
+     },
+     {
+      "id": "pw-faq"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-02",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site diz ler os valores da versão atual do jogo e não é ligado à KRAFTON. O Atlas refez a conta e conferiu com a calculadora do site. O tempo de voo da bala é cálculo do Atlas sobre a velocidade em cada distância."
+   }
+  },
+  {
+   "id": "guia/recuo-por-arma",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Central de recuo",
+   "subtitle": "Que arma puxa mais e o que ajuda",
+   "summary": "Compare a força do recuo de cada arma, veja as peças que seguram e treine a certa.",
+   "keywords": [
+    "recoil",
+    "recuo",
+    "padrão",
+    "spray",
+    "controle",
+    "vertical",
+    "horizontal",
+    "subir",
+    "peças",
+    "empunhadura"
+   ],
+   "data": {
+    "group": "armas",
+    "related": [
+     "guia/recoil",
+     "aula/controle-de-recoil",
+     "treino/carregador-100",
+     "treino/carregador-762",
+     "treino/rajadas-curtas"
+    ],
+    "tool": "recuo"
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Como ler os números",
+     "items": [
+      "Subida e desvio são parâmetros do jogo, sem unidade publicada. Servem para comparar uma arma com outra.",
+      "Subida: quanto maior, mais rápido a mira sobe. Você compensa puxando o mouse para baixo.",
+      "Desvio: quanto maior, mais rápido a mira anda para os lados. É a parte que não se decora.",
+      "A Estabilidade é o índice oficial da KRAFTON e resume o conjunto. Quando os dois discordarem, teste no treino."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Por onde começar",
+     "items": [
+      "Escolha uma arma e faça o exercício do carregador inteiro a 100 m.",
+      "Se os tiros sobem, trate a subida. Se eles se espalham para os lados, troque a peça antes de culpar a mão.",
+      "Anote o resultado na Academia e repita com outra peça."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O desenho do recuo não está aqui",
+     "text": "Nenhuma fonte atual que dê para conferir publica o caminho tiro a tiro de cada arma. O Atlas não desenha um padrão que não pode provar."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pw-comparar"
+     },
+     {
+      "id": "n8725"
+     },
+     {
+      "id": "n7810"
+     },
+     {
+      "id": "n1730"
+     },
+     {
+      "id": "n9926"
+     },
+     {
+      "id": "n7582"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-02",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Subida e desvio vêm do site da comunidade. As porcentagens das peças são das notas oficiais."
+   }
+  },
+  {
+   "id": "guia/loadout",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Montador de loadout",
+   "subtitle": "Duas armas, peças e comparação",
+   "summary": "Monte as duas armas com as peças que encaixam, salve e compare com outra montagem.",
+   "keywords": [
+    "loadout",
+    "build",
+    "montar",
+    "equipamento",
+    "armas",
+    "peças",
+    "acessórios",
+    "combinação",
+    "conjunto",
+    "kit"
+   ],
+   "data": {
+    "group": "montar",
+    "related": [
+     "guia/mochila",
+     "guia/comparador",
+     "guia/distancias"
+    ],
+    "tool": "loadout"
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Como o Atlas avalia",
+     "items": [
+      "Só aparecem peças que o site oficial lista para aquela arma.",
+      "A tabela por distância usa o tronco contra colete nível 2 e mostra o tempo de cada arma.",
+      "As porcentagens de peças diferentes aparecem separadas. Nenhuma fonte diz como elas se somam."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Uma dupla que se completa",
+     "items": [
+      "Uma arma para perto e outra para longe.",
+      "Munições diferentes, se o squad consegue abastecer as duas.",
+      "Duas automáticas só valem quando falta opção: elas cobrem quase a mesma distância."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "n8725"
+     },
+     {
+      "id": "n1730"
+     },
+     {
+      "id": "n9926"
+     },
+     {
+      "id": "n7582"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-02",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Dano da comunidade, peças e porcentagens oficiais. Os avisos sobre a dupla são orientação do Atlas."
+   }
+  },
+  {
+   "id": "guia/planejador-de-squad",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Planejador de squad",
+   "subtitle": "Quem faz o quê, com que arma",
+   "summary": "Dê uma função e duas armas a cada jogador. O Atlas aponta o que falta e quem disputa a mesma munição.",
+   "keywords": [
+    "squad",
+    "equipe",
+    "time",
+    "composição",
+    "funções",
+    "planejar",
+    "esquadrão",
+    "duo",
+    "quem",
+    "organizar"
+   ],
+   "data": {
+    "group": "montar",
+    "related": [
+     "guia/funcoes",
+     "guia/squad",
+     "guia/loadout"
+    ],
+    "tool": "squad"
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "O que o Atlas confere",
+     "items": [
+      "Se alguém decide e se alguém apoia.",
+      "Se há arma de precisão para longe e arma de perto para entrar.",
+      "Se três ou mais jogadores gastam a mesma munição.",
+      "Se duas pessoas ficaram com a mesma função."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Os avisos são orientação",
+     "text": "Não existe composição obrigatória. Se um aviso não combina com o seu time, ignore e anote o motivo."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "go-roles"
+     },
+     {
+      "id": "gg-roles"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As funções vêm de guias da comunidade. As conferências são organização do Atlas, não regra do jogo."
+   }
+  },
+  {
+   "id": "guia/mapa-de-trabalho",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Rotas e distâncias",
+   "subtitle": "Trace, meça e veja quanto demora",
+   "summary": "Escolha um mapa, trace a rota entre regiões e veja o tempo a pé e de carro.",
+   "keywords": [
+    "rota",
+    "rotação",
+    "rotacionar",
+    "distância",
+    "medir",
+    "metros",
+    "régua",
+    "trajeto",
+    "caminho",
+    "tempo",
+    "correr",
+    "planejar",
+    "morteiro"
+   ],
+   "data": {
+    "group": "mapa",
+    "related": [
+     "guia/rotacoes",
+     "guia/simulador-de-zona",
+     "guia/morteiro"
+    ],
+    "tool": "mapa"
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "De onde sai o tempo",
+     "items": [
+      "A pé: 6,3 m/s, a corrida sem arma na mão, medida pela comunidade em 2017. Com fuzil na mão deu 6,0 m/s.",
+      "De carro: 60 km/h de média, um valor do Atlas. Curva, morro e tiro mudam tudo.",
+      "A distância é em linha reta entre os pontos. Ponha mais pontos para seguir a estrada."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "wiki-velocidade"
+     },
+     {
+      "id": "sg-velocidade"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O mapa e a escala são oficiais. A velocidade a pé vem de teste da comunidade de 2017, e nenhuma nota oficial consultada traz o valor atual."
+   }
+  },
+  {
+   "id": "guia/simulador-de-zona",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Simulador de zona",
+   "subtitle": "Quando sair e para onde",
+   "summary": "Ponha você e o círculo no mapa, sorteie os próximos e veja se dá tempo de chegar.",
+   "keywords": [
+    "simulador",
+    "simulação",
+    "zona",
+    "círculo",
+    "circulo",
+    "próximo",
+    "fase",
+    "chegar",
+    "tempo",
+    "decisão",
+    "rotação",
+    "azul",
+    "previsão"
+   ],
+   "data": {
+    "group": "mapa",
+    "related": [
+     "guia/leitura-de-zona",
+     "guia/rotacoes",
+     "guia/zona-azul",
+     "guia/dano-e-previsao",
+     "guia/ultimos-circulos"
+    ],
+    "tool": "zona",
+    "sim": {
+     "shrink": [
+      0.33,
+      0.55,
+      0.6,
+      0.6,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.001
+     ],
+     "dps": [
+      0.6,
+      0.8,
+      1,
+      3,
+      5,
+      8,
+      10,
+      14,
+      18
+     ],
+     "foot": 6.3,
+     "car": 60
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "O que é oficial",
+     "items": [
+      "Os tempos de cada fase, o dano por fase e quanto o círculo encolhe vêm do regulamento de esports, que vale para mapas de 8 × 8 km.",
+      "Na partida normal os tempos são outros. Use este simulador para ranqueada e competitivo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que é conta do Atlas",
+     "items": [
+      "O próximo círculo é sorteado inteiro dentro do atual, com a mesma chance em qualquer ponto. O jogo pode favorecer alguns lugares e não publica como.",
+      "O encolhimento foi lido como proporção do raio. O regulamento não explica a coluna.",
+      "O tamanho do primeiro círculo em metros não é publicado. Ajuste até ficar igual ao do seu mapa.",
+      "A parede azul anda em linha reta de um círculo ao outro, em velocidade constante. Na fase 1, sem círculo anterior, ela não entra na conta.",
+      "O dano é o mínimo: desde a 42.1 ele cresce com o tempo dentro da zona."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "super-603"
+     },
+     {
+      "id": "n10280"
+     },
+     {
+      "id": "wiki-velocidade"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Ranqueada e esports",
+    "notes": "Tempos, dano e proporções do SUPER 6.0.3. A chance de cair em cada ponto é estimativa do Atlas."
+   }
+  },
+  {
+   "id": "guia/amostra-de-loot",
+   "type": "guide",
+   "area": "ferramentas",
+   "title": "Calculadora de loot",
+   "subtitle": "Sua amostra, com margem de erro",
+   "summary": "Conte onde você achou cada item. O Atlas calcula a chance e diz o quanto dá para confiar.",
+   "keywords": [
+    "loot",
+    "chance",
+    "probabilidade",
+    "amostra",
+    "porcentagem",
+    "taxa",
+    "spawn",
+    "item",
+    "achar",
+    "encontrar",
+    "sorte",
+    "margem",
+    "erro"
+   ],
+   "data": {
+    "group": "mapa",
+    "related": [
+     "guia/pouso-e-loot"
+    ],
+    "tool": "loot"
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "Por que não há taxas prontas",
+     "text": "A KRAFTON não publica a chance de cada item no chão. As notas dizem apenas que um item ficou mais ou menos comum. Aqui, todo número nasce da sua contagem."
+    },
+    {
+     "t": "list",
+     "title": "Como contar direito",
+     "items": [
+      "Escolha a unidade antes de começar: um prédio, uma garagem, uma caixa.",
+      "Conte também quando não achar. Anotar só os acertos infla a chance.",
+      "Não misture mapas, modos nem versões do jogo na mesma amostra.",
+      "Reviste o lugar inteiro e só conte lugares em que ninguém passou antes."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Como ler o resultado",
+     "items": [
+      "A faixa mostra onde a chance real deve estar, com 95% de confiança.",
+      "Com 10 lugares, a faixa é larga e quase não ajuda. Com 100, ela já serve para decidir.",
+      "A conta para vários lugares supõe que um não influencia o outro."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "nist-wilson"
+     },
+     {
+      "id": "n10459"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A faixa usa o método de Wilson, descrito pelo NIST. Os dados são seus e ficam só neste computador."
+   }
+  }
+ ]
+}

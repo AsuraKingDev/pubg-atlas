@@ -1,0 +1,36 @@
+{
+ "id": "fontes-fase7",
+ "version": 1,
+ "sources": [
+  {
+   "id": "pw-dano",
+   "title": "Calculadora de dano por parte do corpo (em inglês)",
+   "url": "https://pubg-weapons.com/calculator/",
+   "publisher": "pubg-weapons.com, comunidade"
+  },
+  {
+   "id": "pw-comparar",
+   "title": "Dano por distância e recuo por arma (em inglês)",
+   "url": "https://pubg-weapons.com/compare/",
+   "publisher": "pubg-weapons.com, comunidade"
+  },
+  {
+   "id": "wiki-velocidade",
+   "title": "Velocidade de movimento (em inglês)",
+   "url": "https://pubg.wiki.gg/wiki/Movement_Speed",
+   "publisher": "PUBG Wiki, comunidade"
+  },
+  {
+   "id": "sg-velocidade",
+   "title": "Teste de velocidade de corrida, 2017 (em inglês)",
+   "url": "https://samurai-gamers.com/playerunknowns-battlegrounds-pubg/movement-speed/",
+   "publisher": "Samurai Gamers, comunidade"
+  },
+  {
+   "id": "nist-wilson",
+   "title": "Margem de erro de uma proporção (em inglês)",
+   "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+   "publisher": "NIST, instituto de medidas dos EUA"
+  }
+ ]
+}

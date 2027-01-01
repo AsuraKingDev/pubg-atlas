@@ -1,0 +1,318 @@
+{
+ "id": "fontes-fase2",
+ "version": 1,
+ "sources": [
+  {
+   "id": "n1733",
+   "title": "Console Update 0.12-2: rebalanceamento de granadas",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1733"
+  },
+  {
+   "id": "n1713",
+   "title": "Patch Notes: Update 17.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1713"
+  },
+  {
+   "id": "n1734",
+   "title": "Patch Notes: Update 19.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1734"
+  },
+  {
+   "id": "n1730",
+   "title": "Patch Notes: Update 20.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1730"
+  },
+  {
+   "id": "n4552",
+   "title": "Patch Notes: Update 21.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/4552"
+  },
+  {
+   "id": "n6292",
+   "title": "Patch Notes: Update 23.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6292"
+  },
+  {
+   "id": "n6359",
+   "title": "Patch Notes: Update 24.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6359"
+  },
+  {
+   "id": "n6453",
+   "title": "Patch Notes: Update 24.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6453"
+  },
+  {
+   "id": "n6548",
+   "title": "Patch Notes: Update 25.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6548"
+  },
+  {
+   "id": "n6833",
+   "title": "Patch Notes: Update 26.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6833"
+  },
+  {
+   "id": "n6996",
+   "title": "Patch Notes: Update 27.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6996"
+  },
+  {
+   "id": "n7038",
+   "title": "Patch Notes: Update 28.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/7038"
+  },
+  {
+   "id": "n7172",
+   "title": "Patch Notes: Update 29.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/7172"
+  },
+  {
+   "id": "n7582",
+   "title": "Patch Notes: Update 31.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/7582"
+  },
+  {
+   "id": "n7810",
+   "title": "Patch Notes: Update 32.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/7810"
+  },
+  {
+   "id": "n8476",
+   "title": "Patch Notes: Update 35.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/8476"
+  },
+  {
+   "id": "n8616",
+   "title": "Patch Notes: Update 35.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/8616"
+  },
+  {
+   "id": "n8725",
+   "title": "Patch Notes: Update 36.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/8725"
+  },
+  {
+   "id": "n8871",
+   "title": "Patch Notes: Update 36.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/8871"
+  },
+  {
+   "id": "n9002",
+   "title": "Patch Notes: Update 37.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9002"
+  },
+  {
+   "id": "n9087",
+   "title": "Patch Notes: Update 37.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9087"
+  },
+  {
+   "id": "n9926",
+   "title": "Patch Notes: Update 41.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9926"
+  },
+  {
+   "id": "n10179",
+   "title": "Patch Notes: Update 42.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10179"
+  },
+  {
+   "id": "n10885",
+   "title": "Patch Notes: Update 42.3",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10885"
+  },
+  {
+   "id": "n11057",
+   "title": "Patch Notes: Update 43.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/11057"
+  },
+  {
+   "id": "n10280",
+   "title": "Dev Letter: mudanças na zona azul",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10280"
+  },
+  {
+   "id": "sup-comandos",
+   "title": "What are the basic game commands?",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/360002074913"
+  },
+  {
+   "id": "sup-atalhos",
+   "title": "Atalhos de armas e itens",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004198754"
+  },
+  {
+   "id": "sup-acessorios",
+   "title": "What are attachments? What do they do?",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004202454"
+  },
+  {
+   "id": "sup-dano",
+   "title": "Dano por parte do corpo",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004202294"
+  },
+  {
+   "id": "sup-largar",
+   "title": "How do I drop items?",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004201094"
+  },
+  {
+   "id": "sup-vault",
+   "title": "How do I vault?",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004590433"
+  },
+  {
+   "id": "sup-vermelha",
+   "title": "What is the red zone?",
+   "publisher": "Suporte PUBG",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004198974"
+  },
+  {
+   "id": "pw-cura",
+   "title": "Healing and boost items (44.2)",
+   "publisher": "pubg-weapons.com, comunidade",
+   "url": "https://pubg-weapons.com/healing/"
+  },
+  {
+   "id": "pw-granadas",
+   "title": "Throwables (44.2)",
+   "publisher": "pubg-weapons.com, comunidade",
+   "url": "https://pubg-weapons.com/throwables/"
+  },
+  {
+   "id": "pw-faq",
+   "title": "FAQ: proteção por parte do corpo",
+   "publisher": "pubg-weapons.com, comunidade",
+   "url": "https://pubg-weapons.com/faq/"
+  },
+  {
+   "id": "my-armor-helmets",
+   "title": "Coletes e capacetes (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-armor-helmets-guide"
+  },
+  {
+   "id": "my-recoil-control",
+   "title": "Controle de recoil (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-recoil-control-guide"
+  },
+  {
+   "id": "my-attachments",
+   "title": "Acessórios (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-attachments-guide"
+  },
+  {
+   "id": "my-throwables-utility",
+   "title": "Arremessáveis e utilitários (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-throwables-utility-guide"
+  },
+  {
+   "id": "my-crosshair-placement",
+   "title": "Posição da mira (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-crosshair-placement-guide"
+  },
+  {
+   "id": "my-peeking",
+   "title": "Peek e pre-aim (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-peeking-guide"
+  },
+  {
+   "id": "my-healing-boost",
+   "title": "Cura e energia (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-healing-boost-guide"
+  },
+  {
+   "id": "my-settings-sensitivity",
+   "title": "Sensibilidade e configurações (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-settings-sensitivity-guide"
+  },
+  {
+   "id": "my-movement-positioning",
+   "title": "Movimento e posição (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-movement-positioning-guide"
+  },
+  {
+   "id": "my-audio",
+   "title": "Som (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-audio-guide"
+  },
+  {
+   "id": "my-reviving-dbno",
+   "title": "Derrubado e resgate (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-reviving-dbno-guide"
+  },
+  {
+   "id": "my-looting-inventory",
+   "title": "Loot e inventário (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-looting-inventory-guide"
+  },
+  {
+   "id": "my-training-mode",
+   "title": "Modo de treino (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-training-mode-guide"
+  },
+  {
+   "id": "my-drop-shot-jiggle-peek",
+   "title": "Drop shot e jiggle (guia em inglês)",
+   "publisher": "Mythras, comunidade",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-drop-shot-jiggle-peek-guide"
+  },
+  {
+   "id": "passos-2019",
+   "title": "De que distância se ouvem os passos (teste de WackyJacky101)",
+   "publisher": "Mein-MMO, comunidade",
+   "url": "https://mein-mmo.de/en/enemies-can-hear-your-steps-in-pubg-from-this-distance,307161/"
+  },
+  {
+   "id": "psr-granadas",
+   "title": "PUBG Throwables Guide (valores da 22.2)",
+   "publisher": "PUBG Secret Room, comunidade",
+   "url": "https://www.pubgsecretroom.com/pubg-throwables-guide.html"
+  }
+ ]
+}

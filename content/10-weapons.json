@@ -1,0 +1,3160 @@
+{
+ "id": "armas",
+ "version": 1,
+ "entries": [
+  {
+   "id": "arma/m16a4",
+   "type": "weapon",
+   "area": "armas",
+   "title": "M16A4",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 43,
+     "dps": 82,
+     "rateOfFire": 80,
+     "velocity": 69,
+     "stability": 50,
+     "range": 57
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/m416",
+   "type": "weapon",
+   "area": "armas",
+   "title": "M416",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 40,
+     "dps": 67,
+     "rateOfFire": 70,
+     "velocity": 68,
+     "stability": 43,
+     "range": 51
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/scar-l",
+   "type": "weapon",
+   "area": "armas",
+   "title": "SCAR-L",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 42,
+     "dps": 65,
+     "rateOfFire": 65,
+     "velocity": 67,
+     "stability": 45,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/g36c",
+   "type": "weapon",
+   "area": "armas",
+   "title": "G36C",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 41,
+     "dps": 68,
+     "rateOfFire": 70,
+     "velocity": 67,
+     "stability": 43,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/qbz95",
+   "type": "weapon",
+   "area": "armas",
+   "title": "QBZ",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 42,
+     "dps": 65,
+     "rateOfFire": 65,
+     "velocity": 67,
+     "stability": 40,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/k2",
+   "type": "weapon",
+   "area": "armas",
+   "title": "K2",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 41,
+     "dps": 68,
+     "rateOfFire": 70,
+     "velocity": 68,
+     "stability": 45,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/aug-a3",
+   "type": "weapon",
+   "area": "armas",
+   "title": "AUG",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 41,
+     "dps": 70,
+     "rateOfFire": 72,
+     "velocity": 68,
+     "stability": 37,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/famas-g2",
+   "type": "weapon",
+   "area": "armas",
+   "title": "FAMAS",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 5.56mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 39,
+     "dps": 84,
+     "rateOfFire": 90,
+     "velocity": 71,
+     "stability": 55,
+     "range": 50
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/akm",
+   "type": "weapon",
+   "area": "armas",
+   "title": "AKM",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 7.62mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 48,
+     "dps": 69,
+     "rateOfFire": 60,
+     "velocity": 55,
+     "stability": 30,
+     "range": 54
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/beryl-m762",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Beryl M762",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 7.62mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "beryl",
+    "m762",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 44,
+     "dps": 73,
+     "rateOfFire": 70,
+     "velocity": 55,
+     "stability": 33,
+     "range": 54
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mk47-mutant",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Mk47 Mutant",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 7.62mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 49,
+     "dps": 93,
+     "rateOfFire": 80,
+     "velocity": 60,
+     "stability": 48,
+     "range": 54
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 9,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/groza",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Groza",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 7.62mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 47,
+     "dps": 84,
+     "rateOfFire": 75,
+     "velocity": 55,
+     "stability": 49,
+     "range": 54
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/ace32",
+   "type": "weapon",
+   "area": "armas",
+   "title": "ACE32",
+   "subtitle": "Fuzil de assalto",
+   "summary": "Versátil, com dano e cadência bons para combate em média distância. Munição: 7.62mm.",
+   "keywords": [
+    "ar",
+    "rifle",
+    "assalto",
+    "fuzil",
+    "média",
+    "médio",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "ar",
+    "clsName": "Fuzil de assalto",
+    "clsShort": "AR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 43,
+     "dps": 70,
+     "rateOfFire": 68,
+     "velocity": 55,
+     "stability": 33,
+     "range": 57
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mini14",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Mini14",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 5.56mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 42,
+     "dps": 33,
+     "rateOfFire": 33,
+     "velocity": 76,
+     "stability": 25,
+     "range": 57
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mk12",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Mk12",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 5.56mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 43,
+     "dps": 34,
+     "rateOfFire": 33,
+     "velocity": 69,
+     "stability": 12,
+     "range": 57
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 6,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/sks",
+   "type": "weapon",
+   "area": "armas",
+   "title": "SKS",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 7.62mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 47,
+     "dps": 37,
+     "rateOfFire": 33,
+     "velocity": 62,
+     "stability": 15,
+     "range": 57
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 6,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/slr",
+   "type": "weapon",
+   "area": "armas",
+   "title": "SLR",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 7.62mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 49,
+     "dps": 39,
+     "rateOfFire": 33,
+     "velocity": 67,
+     "stability": 19,
+     "range": 71
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mk14",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Mk14",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 7.62mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 54,
+     "dps": 51,
+     "rateOfFire": 40,
+     "velocity": 66,
+     "stability": 15,
+     "range": 71
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/vss",
+   "type": "weapon",
+   "area": "armas",
+   "title": "VSS",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 9mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "distância",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 45,
+     "dps": 75,
+     "rateOfFire": 70,
+     "velocity": 33,
+     "stability": 56,
+     "range": 36
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 5,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2025-11-19",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/dragunov",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Dragunov",
+   "subtitle": "Rifle de atirador designado",
+   "summary": "Feito para alvos em média distância ou mais longe. Munição: 7.62mm.",
+   "keywords": [
+    "dmr",
+    "marksman",
+    "média",
+    "semiautomático",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "dmr",
+    "clsName": "Rifle de atirador designado",
+    "clsShort": "DMR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 53,
+     "dps": 23,
+     "rateOfFire": 18,
+     "velocity": 64,
+     "stability": 0,
+     "range": 71
+    },
+    "slots": {
+     "muzzle": 7,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 5,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/tommy-gun",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Tommy Gun",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "thompson",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 40,
+     "dps": 71,
+     "rateOfFire": 75,
+     "velocity": 22,
+     "stability": 49,
+     "range": 36
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 1,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/ump45",
+   "type": "weapon",
+   "area": "armas",
+   "title": "UMP",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 42,
+     "dps": 67,
+     "rateOfFire": 67,
+     "velocity": 28,
+     "stability": 52,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/micro-uzi",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Micro UZI",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 26,
+     "dps": 77,
+     "rateOfFire": 100,
+     "velocity": 27,
+     "stability": 64,
+     "range": 21
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 0,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-06-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/vector",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Vector",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 31,
+     "dps": 81,
+     "rateOfFire": 100,
+     "velocity": 29,
+     "stability": 58,
+     "range": 21
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 4,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mp5k",
+   "type": "weapon",
+   "area": "armas",
+   "title": "MP5K",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 32,
+     "dps": 69,
+     "rateOfFire": 90,
+     "velocity": 29,
+     "stability": 57,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 5,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mp9",
+   "type": "weapon",
+   "area": "armas",
+   "title": "MP9",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 31,
+     "dps": 74,
+     "rateOfFire": 100,
+     "velocity": 31,
+     "stability": 68,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/p90",
+   "type": "weapon",
+   "area": "armas",
+   "title": "P90",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 5.7mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "5.7mm",
+    "stats": {
+     "damage": 35,
+     "dps": 83,
+     "rateOfFire": 100,
+     "velocity": 55,
+     "stability": 68,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/js9",
+   "type": "weapon",
+   "area": "armas",
+   "title": "JS9",
+   "subtitle": "Submetralhadora",
+   "summary": "Mobilidade e tiro rápido, ideal para perto. Munição: 9mm.",
+   "keywords": [
+    "smg",
+    "submetralhadora",
+    "curta",
+    "perto",
+    "cqb",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "smg",
+    "clsName": "Submetralhadora",
+    "clsShort": "SMG",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 32,
+     "dps": 69,
+     "rateOfFire": 90,
+     "velocity": 31,
+     "stability": 62,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/kar98k",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Kar98k",
+   "subtitle": "Rifle de precisão",
+   "summary": "Alta precisão e dano para longa distância. Munição: 7.62mm.",
+   "keywords": [
+    "sr",
+    "sniper",
+    "precisão",
+    "ferrolho",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "sr",
+    "clsName": "Rifle de precisão",
+    "clsShort": "SR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 79,
+     "dps": 7,
+     "rateOfFire": 4,
+     "velocity": 58,
+     "stability": 33,
+     "range": 71
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 0,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/m24",
+   "type": "weapon",
+   "area": "armas",
+   "title": "M24",
+   "subtitle": "Rifle de precisão",
+   "summary": "Alta precisão e dano para longa distância. Munição: 7.62mm.",
+   "keywords": [
+    "sr",
+    "sniper",
+    "precisão",
+    "ferrolho",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "sr",
+    "clsName": "Rifle de precisão",
+    "clsShort": "SR",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 75,
+     "dps": 8,
+     "rateOfFire": 4,
+     "velocity": 61,
+     "stability": 30,
+     "range": 86
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 2,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/awm",
+   "type": "weapon",
+   "area": "armas",
+   "title": "AWM",
+   "subtitle": "Rifle de precisão",
+   "summary": "Alta precisão e dano para longa distância. Munição: .300 Magnum.",
+   "keywords": [
+    "sr",
+    "sniper",
+    "precisão",
+    "ferrolho",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "sr",
+    "clsName": "Rifle de precisão",
+    "clsShort": "SR",
+    "ammo": ".300 Magnum",
+    "stats": {
+     "damage": 100,
+     "dps": 8,
+     "rateOfFire": 3,
+     "velocity": 73,
+     "stability": 30,
+     "range": 93
+    },
+    "slots": {
+     "muzzle": 3,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 2,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/win94",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Win94",
+   "subtitle": "Rifle de precisão",
+   "summary": "Alta precisão e dano para longa distância. Munição: .45 ACP.",
+   "keywords": [
+    "sr",
+    "sniper",
+    "precisão",
+    "ferrolho",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "sr",
+    "clsName": "Rifle de precisão",
+    "clsShort": "SR",
+    "ammo": ".45 ACP",
+    "stats": {
+     "damage": 66,
+     "dps": 16,
+     "rateOfFire": 10,
+     "velocity": 58,
+     "stability": 25,
+     "range": 71
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/lynx-amr",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Lynx AMR",
+   "subtitle": "Rifle de precisão",
+   "summary": "Alta precisão e dano para longa distância. Munição: .50 Caliber.",
+   "keywords": [
+    "sr",
+    "sniper",
+    "precisão",
+    "ferrolho",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade",
+    "longa",
+    "distância",
+    "longo",
+    "alcance"
+   ],
+   "data": {
+    "cls": "sr",
+    "clsName": "Rifle de precisão",
+    "clsShort": "SR",
+    "ammo": ".50 Caliber",
+    "stats": {
+     "damage": 100,
+     "dps": 24,
+     "rateOfFire": 9,
+     "velocity": 92,
+     "stability": 29,
+     "range": 100
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 9,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/s12k",
+   "type": "weapon",
+   "area": "armas",
+   "title": "S12K",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge",
+    "stats": {
+     "damage": 100,
+     "dps": 100,
+     "rateOfFire": 24,
+     "velocity": 27,
+     "stability": 0,
+     "range": 9
+    },
+    "slots": {
+     "muzzle": 5,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/s1897",
+   "type": "weapon",
+   "area": "armas",
+   "title": "S1897",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge",
+    "stats": {
+     "damage": 100,
+     "dps": 58,
+     "rateOfFire": 10,
+     "velocity": 28,
+     "stability": 45,
+     "range": 9
+    },
+    "slots": {
+     "muzzle": 2,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/s686",
+   "type": "weapon",
+   "area": "armas",
+   "title": "S686",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge",
+    "stats": {
+     "damage": 100,
+     "dps": 100,
+     "rateOfFire": 30,
+     "velocity": 28,
+     "stability": 40,
+     "range": 11
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/dbs",
+   "type": "weapon",
+   "area": "armas",
+   "title": "DBS",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge",
+    "stats": {
+     "damage": 100,
+     "dps": 100,
+     "rateOfFire": 48,
+     "velocity": 28,
+     "stability": 46,
+     "range": 9
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/sawed-off",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Sawed-Off",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "cano",
+    "serrado",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge",
+    "stats": {
+     "damage": 100,
+     "dps": 100,
+     "rateOfFire": 24,
+     "velocity": 25,
+     "stability": 43,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/o12",
+   "type": "weapon",
+   "area": "armas",
+   "title": "O12",
+   "subtitle": "Escopeta",
+   "summary": "Dispara chumbos que se espalham, para encontros de perto. Munição: 12 Gauge Slug.",
+   "keywords": [
+    "escopeta",
+    "shotgun",
+    "doze",
+    "12",
+    "curta",
+    "perto",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "sg",
+    "clsName": "Escopeta",
+    "clsShort": "Escopeta",
+    "ammo": "12 Gauge Slug",
+    "stats": {
+     "damage": 100,
+     "dps": 100,
+     "rateOfFire": 48,
+     "velocity": 48,
+     "stability": 40,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 4,
+     "grip": 6,
+     "sight": 7,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-04-08",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/p18c",
+   "type": "weapon",
+   "area": "armas",
+   "title": "P18C",
+   "subtitle": "Pistola",
+   "summary": "Arma secundária básica. Munição: 9mm.",
+   "keywords": [
+    "pistola",
+    "handgun",
+    "secundária",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "pistol",
+    "clsName": "Pistola",
+    "clsShort": "Pistola",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 23,
+     "dps": 55,
+     "rateOfFire": 100,
+     "velocity": 29,
+     "stability": 65,
+     "range": 11
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 1,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/p92",
+   "type": "weapon",
+   "area": "armas",
+   "title": "P92",
+   "subtitle": "Pistola",
+   "summary": "Arma secundária básica. Munição: 9mm.",
+   "keywords": [
+    "pistola",
+    "handgun",
+    "secundária",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "pistol",
+    "clsName": "Pistola",
+    "clsShort": "Pistola",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 34,
+     "dps": 49,
+     "rateOfFire": 60,
+     "velocity": 29,
+     "stability": 43,
+     "range": 14
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 1,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/skorpion",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Skorpion",
+   "subtitle": "Pistola",
+   "summary": "Arma secundária básica. Munição: 9mm.",
+   "keywords": [
+    "pistola",
+    "handgun",
+    "secundária",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "pistol",
+    "clsName": "Pistola",
+    "clsShort": "Pistola",
+    "ammo": "9mm",
+    "stats": {
+     "damage": 22,
+     "dps": 45,
+     "rateOfFire": 85,
+     "velocity": 27,
+     "stability": 58,
+     "range": 21
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 4,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 1
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/deagle",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Deagle",
+   "subtitle": "Pistola",
+   "summary": "Arma secundária básica. Munição: .45 ACP.",
+   "keywords": [
+    "pistola",
+    "handgun",
+    "secundária",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "pistol",
+    "clsName": "Pistola",
+    "clsShort": "Pistola",
+    "ammo": ".45 ACP",
+    "stats": {
+     "damage": 62,
+     "dps": 44,
+     "rateOfFire": 30,
+     "velocity": 35,
+     "stability": 43,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 1,
+     "sight": 2,
+     "magazine": 3,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/r1895",
+   "type": "weapon",
+   "area": "armas",
+   "title": "R1895",
+   "subtitle": "Pistola",
+   "summary": "Arma secundária básica. Munição: 7.62mm.",
+   "keywords": [
+    "pistola",
+    "handgun",
+    "secundária",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "pistol",
+    "clsName": "Pistola",
+    "clsShort": "Pistola",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 64,
+     "dps": 46,
+     "rateOfFire": 30,
+     "velocity": 25,
+     "stability": 43,
+     "range": 29
+    },
+    "slots": {
+     "muzzle": 1,
+     "grip": 0,
+     "sight": 0,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/crowbar",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Crowbar",
+   "subtitle": "Corpo a corpo",
+   "summary": "Exige contato físico para causar dano.",
+   "keywords": [
+    "melee",
+    "corpo",
+    "a",
+    "corpo",
+    "branca",
+    "execução",
+    "arma",
+    "pé",
+    "de",
+    "cabra"
+   ],
+   "data": {
+    "cls": "melee",
+    "clsName": "Corpo a corpo",
+    "clsShort": "Corpo a corpo",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/machete",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Machete",
+   "subtitle": "Corpo a corpo",
+   "summary": "Exige contato físico para causar dano.",
+   "keywords": [
+    "melee",
+    "corpo",
+    "a",
+    "corpo",
+    "branca",
+    "execução",
+    "arma",
+    "facão"
+   ],
+   "data": {
+    "cls": "melee",
+    "clsName": "Corpo a corpo",
+    "clsShort": "Corpo a corpo",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/pan",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Pan",
+   "subtitle": "Corpo a corpo",
+   "summary": "Exige contato físico para causar dano.",
+   "keywords": [
+    "melee",
+    "corpo",
+    "a",
+    "corpo",
+    "branca",
+    "execução",
+    "arma",
+    "frigideira"
+   ],
+   "data": {
+    "cls": "melee",
+    "clsName": "Corpo a corpo",
+    "clsShort": "Corpo a corpo",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/sickle",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Sickle",
+   "subtitle": "Corpo a corpo",
+   "summary": "Exige contato físico para causar dano.",
+   "keywords": [
+    "melee",
+    "corpo",
+    "a",
+    "corpo",
+    "branca",
+    "execução",
+    "arma",
+    "foice"
+   ],
+   "data": {
+    "cls": "melee",
+    "clsName": "Corpo a corpo",
+    "clsShort": "Corpo a corpo",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/pickaxe",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Pickaxe",
+   "subtitle": "Corpo a corpo",
+   "summary": "Exige contato físico para causar dano.",
+   "keywords": [
+    "melee",
+    "corpo",
+    "a",
+    "corpo",
+    "branca",
+    "execução",
+    "arma",
+    "picareta"
+   ],
+   "data": {
+    "cls": "melee",
+    "clsName": "Corpo a corpo",
+    "clsShort": "Corpo a corpo",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Confirmado nas notas oficiais",
+     "items": [
+      "Tem um movimento de execução exclusivo desde a 44.2."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2024-04-12",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/m249",
+   "type": "weapon",
+   "area": "armas",
+   "title": "M249",
+   "subtitle": "Metralhadora leve",
+   "summary": "Arma automática de grande volume de fogo. Munição: 5.56mm.",
+   "keywords": [
+    "lmg",
+    "metralhadora",
+    "leve",
+    "supressão",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "lmg",
+    "clsName": "Metralhadora leve",
+    "clsShort": "LMG",
+    "ammo": "5.56mm",
+    "stats": {
+     "damage": 41,
+     "dps": 78,
+     "rateOfFire": 80,
+     "velocity": 70,
+     "stability": 50,
+     "range": 64
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mg3",
+   "type": "weapon",
+   "area": "armas",
+   "title": "MG3",
+   "subtitle": "Metralhadora leve",
+   "summary": "Arma automática de grande volume de fogo. Munição: 7.62mm.",
+   "keywords": [
+    "lmg",
+    "metralhadora",
+    "leve",
+    "supressão",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "lmg",
+    "clsName": "Metralhadora leve",
+    "clsShort": "LMG",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 42,
+     "dps": 70,
+     "rateOfFire": 70,
+     "velocity": 63,
+     "stability": 60,
+     "range": 64
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/rpd",
+   "type": "weapon",
+   "area": "armas",
+   "title": "RPD",
+   "subtitle": "Metralhadora leve",
+   "summary": "Arma automática de grande volume de fogo. Munição: 7.62mm.",
+   "keywords": [
+    "lmg",
+    "metralhadora",
+    "leve",
+    "supressão",
+    "arma",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "lmg",
+    "clsName": "Metralhadora leve",
+    "clsShort": "LMG",
+    "ammo": "7.62mm",
+    "stats": {
+     "damage": 43,
+     "dps": 77,
+     "rateOfFire": 75,
+     "velocity": 57,
+     "stability": 46,
+     "range": 64
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 3,
+     "stock": 2
+    }
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-04",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/m79",
+   "type": "weapon",
+   "area": "armas",
+   "title": "M79",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico. Munição: 40mm Smoke Grenade.",
+   "keywords": [
+    "especial",
+    "arma"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": "40mm Smoke Grenade",
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/crossbow",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Crossbow",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico. Munição: Bolt.",
+   "keywords": [
+    "especial",
+    "arma",
+    "besta",
+    "balestra",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": "Bolt",
+    "stats": {
+     "damage": 100,
+     "dps": 6,
+     "rateOfFire": 2,
+     "velocity": 12,
+     "stability": 100,
+     "range": 14
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 0,
+     "stock": 0
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Confirmado nas notas oficiais",
+     "items": [
+      "Velocidade inicial do projétil: 180 m/s (antes, 160 m/s).",
+      "Dano e velocidade agora caem com a distância.",
+      "Recarga cerca de 23% mais rápida, com o bônus da aljava já embutido.",
+      "Cada coleta rende 10 virotes, e o peso de cada um caiu de 2 para 1.",
+      "A aljava saiu do loot de chão."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-02",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  },
+  {
+   "id": "arma/mortar",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Mortar",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico. Munição: 60mm Mortar Shell.",
+   "keywords": [
+    "especial",
+    "arma",
+    "morteiro"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": "60mm Mortar Shell",
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/panzerfaust",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Panzerfaust",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico.",
+   "keywords": [
+    "especial",
+    "arma",
+    "lança",
+    "foguete"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-03-29",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/stun-gun",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Stun Gun",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico.",
+   "keywords": [
+    "especial",
+    "arma",
+    "arma",
+    "de",
+    "choque"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": null,
+    "stats": null,
+    "slots": null
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2023-12-06",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial lista este item sem publicar números."
+   }
+  },
+  {
+   "id": "arma/revo7",
+   "type": "weapon",
+   "area": "armas",
+   "title": "Repeating Crossbow",
+   "subtitle": "Especial",
+   "summary": "Arma de uso específico. Munição: Bolt.",
+   "keywords": [
+    "especial",
+    "arma",
+    "besta",
+    "de",
+    "repetição",
+    "balestra",
+    "recoil",
+    "recuo",
+    "estabilidade"
+   ],
+   "data": {
+    "cls": "special",
+    "clsName": "Especial",
+    "clsShort": "Especial",
+    "ammo": "Bolt",
+    "stats": {
+     "damage": 71,
+     "dps": 14,
+     "rateOfFire": 8,
+     "velocity": 12,
+     "stability": 100,
+     "range": 14
+    },
+    "slots": {
+     "muzzle": 0,
+     "grip": 0,
+     "sight": 7,
+     "magazine": 0,
+     "stock": 1
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Confirmado nas notas oficiais",
+     "items": [
+      "Carrega até 7 virotes.",
+      "Dispara em intervalos de 0,75 segundo (80 disparos por minuto).",
+      "Dano: 71.",
+      "Velocidade inicial do projétil: 160 m/s.",
+      "Dano e velocidade caem com a distância.",
+      "Aceita apenas a coronha tática e miras de até 6x. Não aceita carregadores.",
+      "Aparece no chão, em todos os mapas."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-02",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+   }
+  }
+ ]
+}

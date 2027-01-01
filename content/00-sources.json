@@ -1,0 +1,54 @@
+{
+ "id": "fontes",
+ "version": 1,
+ "sources": [
+  {
+   "id": "pubg-weapons",
+   "title": "Game Info: Weapons",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/game-info/weapons"
+  },
+  {
+   "id": "pubg-vehicles",
+   "title": "Game Info: Vehicles",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/game-info/vehicles"
+  },
+  {
+   "id": "pubg-maps",
+   "title": "Game Info: Maps",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/game-info/maps"
+  },
+  {
+   "id": "pubg-overview",
+   "title": "Game Info: Overview",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/game-info/overview"
+  },
+  {
+   "id": "patch-44-2",
+   "title": "Patch Notes: Update 44.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/11419"
+  },
+  {
+   "id": "mapas-44-2",
+   "title": "Map Service Report: Update 44.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/11421"
+  },
+  {
+   "id": "api-telemetry",
+   "title": "Telemetry Objects",
+   "publisher": "PUBG Developer API",
+   "url": "https://documentation.pubg.com/en/telemetry-objects.html"
+  },
+  {
+   "id": "api-assets",
+   "title": "api-assets: dicionários oficiais",
+   "publisher": "PUBG Developer API",
+   "url": "https://github.com/pubg/api-assets"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "morteiro",
+ "version": 1,
+ "entries": [
+  {
+   "id": "guia/morteiro",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Morteiro",
+   "subtitle": "Medir, alinhar, ajustar e corrigir",
+   "summary": "Dispara de 121 a 700 m, por cima de morros e muros. Acertar depende de medir bem e corrigir depois de cada tiro.",
+   "keywords": [
+    "morteiro",
+    "mortar",
+    "distância",
+    "distâncias",
+    "metros",
+    "medir",
+    "calcular",
+    "calculadora",
+    "alcance",
+    "régua",
+    "grade",
+    "mira",
+    "alinhar",
+    "direção",
+    "explosivo",
+    "121",
+    "700"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "guia/controles",
+     "guia/zonas-especiais",
+     "salas/vikendi",
+     "salas/taego"
+    ],
+    "mortar": true
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Do zero ao tiro",
+     "items": [
+      "Arme em lugar aberto e plano o bastante: selecione o morteiro e clique com o botão esquerdo. Leva 3 segundos.",
+      "Chegue perto e aperte F para assumir. O personagem agacha e não anda até você sair, com F de novo.",
+      "Meça no mapa do jogo a distância entre você e o alvo, pela grade: o quadrado menor tem 100 m.",
+      "Vire o cano para o alvo com o mouse, para a esquerda ou para a direita. Marcar o alvo no mapa ajuda a manter a direção.",
+      "Ajuste os metros: W e S mudam rápido, a roda do mouse muda aos poucos.",
+      "Dispare um tiro só e veja onde caiu. Com Alt você olha em volta sem tirar o cano do lugar.",
+      "Corrija e só então mande o resto. Há 1 segundo entre um tiro e outro."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Medir a distância",
+     "items": [
+      "Conte os quadrados de 100 m entre você e o alvo. Quatro quadrados são 400 m.",
+      "Na diagonal, não conte quadrados: use lado ao quadrado mais lado ao quadrado. 300 m para um lado e 400 m para o outro dão 500 m.",
+      "Aproxime o mapa antes de marcar. A 600 m, um deslize pequeno vira dezenas de metros no chão.",
+      "Prefira um alvo que você reconhece no mapa: uma casa, um cruzamento, um carro parado.",
+      "No Atlas, abra um mapa e use Medir: ele dá os metros, o rumo da bússola e diz se está no alcance."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "table",
+     "title": "Corrigir depois do primeiro tiro",
+     "cols": [
+      "Onde caiu",
+      "O que fazer"
+     ],
+     "rows": [
+      [
+       "Curto",
+       "Aumente os metros pela distância que faltou"
+      ],
+      [
+       "Longo",
+       "Diminua os metros pela distância que passou"
+      ],
+      [
+       "Para o lado",
+       "Mexa só na direção, sem tocar nos metros"
+      ],
+      [
+       "Longe e sem referência",
+       "Erre de propósito para os dois lados, de 50 em 50 m, e vá fechando"
+      ]
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "table",
+     "title": "Quando o alvo está mais alto ou mais baixo",
+     "cols": [
+      "Distância no mapa",
+      "30 m abaixo",
+      "Mesma altura",
+      "30 m acima",
+      "60 m acima"
+     ],
+     "rows": [
+      [
+       "200 m",
+       "196 m",
+       "200 m",
+       "205 m",
+       "210 m"
+      ],
+      [
+       "300 m",
+       "294 m",
+       "300 m",
+       "307 m",
+       "315 m"
+      ],
+      [
+       "400 m",
+       "391 m",
+       "400 m",
+       "410 m",
+       "421 m"
+      ],
+      [
+       "500 m",
+       "488 m",
+       "500 m",
+       "513 m",
+       "529 m"
+      ],
+      [
+       "600 m",
+       "584 m",
+       "600 m",
+       "619 m",
+       "642 m"
+      ]
+     ],
+     "status": "estimativa",
+     "note": "Metros para colocar no morteiro. A conta supõe tiro sem resistência do ar e alcance máximo de 700 m a 45 graus, a mesma fórmula usada por duas ferramentas da comunidade. O Atlas não testou em partida."
+    },
+    {
+     "t": "list",
+     "title": "Onde ele rende",
+     "items": [
+      "Contra quem está parado atrás de um morro ou muro.",
+      "Contra um time preso numa casa ou num compound, para forçar a saída.",
+      "Contra veículo parado que serve de cobertura.",
+      "Com um colega observando e dizendo onde caiu, enquanto você só ajusta.",
+      "Contra quem corre, quase nunca compensa: a granada demora a chegar."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Regras do item",
+     "items": [
+      "Alcance: 121 a 700 m.",
+      "Armar: qualquer terreno desde a 17.2, menos na água ou onde o ângulo não fecha.",
+      "Ocupa espaço na mochila, com peso 50. Cada munição pesa 20.",
+      "O morteiro no chão pode ser armado direto, segurando H, desde a 43.1.",
+      "Também aparece nas salas secretas de Vikendi (40.2) e de Taego (42.2).",
+      "Dá para praticar no Modo Treino."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n1735"
+     },
+     {
+      "id": "n1713"
+     },
+     {
+      "id": "n9809"
+     },
+     {
+      "id": "n10459"
+     },
+     {
+      "id": "n11057"
+     },
+     {
+      "id": "morteiro-net"
+     },
+     {
+      "id": "morteiro-teoria"
+     },
+     {
+      "id": "morteiro-calc"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Alcance, comandos, peso e regras vêm das notas oficiais, da 14.2 à 43.1. Os comandos são os de 2021; confira nas suas teclas. O jeito de medir e corrigir vem da comunidade. Não achamos confirmação atual de que ele aparece na ranqueada, nem o dano por distância."
+   }
+  }
+ ]
+}

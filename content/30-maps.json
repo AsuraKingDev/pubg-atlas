@@ -1,0 +1,1667 @@
+{
+ "id": "mapas",
+ "version": 3,
+ "entries": [
+  {
+   "id": "mapa/erangel",
+   "type": "map",
+   "area": "mapas",
+   "title": "Erangel",
+   "subtitle": "8 × 8 km",
+   "summary": "Ilha de campos abertos, montanhas e cidades. É o cenário do primeiro Battlegrounds oficial.",
+   "keywords": [
+    "mapa",
+    "ilha",
+    "campo",
+    "montanha",
+    "Stalber",
+    "Georgopol",
+    "Pochinki",
+    "Military",
+    "Base",
+    "Boatyard",
+    "Farm",
+    "Ferry Pier",
+    "Gatka",
+    "Hospital",
+    "Kameshki",
+    "Lipovka",
+    "Mansion",
+    "Mylta",
+    "Mylta Power",
+    "Novorepnoye",
+    "Primorsk",
+    "Prison",
+    "Quarry",
+    "Rozhok",
+    "Ruins",
+    "School",
+    "Severny",
+    "Shelter",
+    "Shooting Range",
+    "Sosnovka Island",
+    "Sosnovka Military Base",
+    "Yasnaya Polyana",
+    "Zharki"
+   ],
+   "data": {
+    "slug": "erangel",
+    "apiName": "Baltic_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.4451,
+      "y": 0.3907,
+      "name": "Boatyard"
+     },
+     {
+      "x": 0.6538,
+      "y": 0.5568,
+      "name": "Farm"
+     },
+     {
+      "x": 0.348,
+      "y": 0.7094,
+      "name": "Ferry Pier"
+     },
+     {
+      "x": 0.2662,
+      "y": 0.4719,
+      "name": "Gatka"
+     },
+     {
+      "x": 0.2259,
+      "y": 0.3114,
+      "name": "Georgopol"
+     },
+     {
+      "x": 0.1862,
+      "y": 0.3962,
+      "name": "Hospital"
+     },
+     {
+      "x": 0.8162,
+      "y": 0.1264,
+      "name": "Kameshki"
+     },
+     {
+      "x": 0.8651,
+      "y": 0.4017,
+      "name": "Lipovka"
+     },
+     {
+      "x": 0.7613,
+      "y": 0.381,
+      "name": "Mansion"
+     },
+     {
+      "x": 0.7527,
+      "y": 0.5733,
+      "name": "Mylta"
+     },
+     {
+      "x": 0.8883,
+      "y": 0.5397,
+      "name": "Mylta Power"
+     },
+     {
+      "x": 0.7503,
+      "y": 0.7473,
+      "name": "Novorepnoye"
+     },
+     {
+      "x": 0.4438,
+      "y": 0.4951,
+      "name": "Pochinki"
+     },
+     {
+      "x": 0.1978,
+      "y": 0.7399,
+      "name": "Primorsk"
+     },
+     {
+      "x": 0.7668,
+      "y": 0.4762,
+      "name": "Prison"
+     },
+     {
+      "x": 0.2131,
+      "y": 0.663,
+      "name": "Quarry"
+     },
+     {
+      "x": 0.4915,
+      "y": 0.351,
+      "name": "Rozhok"
+     },
+     {
+      "x": 0.3864,
+      "y": 0.4115,
+      "name": "Ruins"
+     },
+     {
+      "x": 0.5134,
+      "y": 0.4078,
+      "name": "School"
+     },
+     {
+      "x": 0.4658,
+      "y": 0.1477,
+      "name": "Severny"
+     },
+     {
+      "x": 0.6972,
+      "y": 0.4823,
+      "name": "Shelter"
+     },
+     {
+      "x": 0.4164,
+      "y": 0.2234,
+      "name": "Shooting Range"
+     },
+     {
+      "x": 0.5513,
+      "y": 0.7344,
+      "name": "Sosnovka Island"
+     },
+     {
+      "x": 0.5495,
+      "y": 0.8059,
+      "name": "Sosnovka Military Base"
+     },
+     {
+      "x": 0.7002,
+      "y": 0.1581,
+      "name": "Stalber"
+     },
+     {
+      "x": 0.6593,
+      "y": 0.2888,
+      "name": "Yasnaya Polyana"
+     },
+     {
+      "x": 0.1313,
+      "y": 0.1557,
+      "name": "Zharki"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. A API também mantém \"Erangel_Main\", identificador anterior à versão remasterizada."
+   }
+  },
+  {
+   "id": "mapa/miramar",
+   "type": "map",
+   "area": "mapas",
+   "title": "Miramar",
+   "subtitle": "8 × 8 km",
+   "summary": "Deserto árido e de relevo acentuado, que favorece atiradores de longa distância.",
+   "keywords": [
+    "mapa",
+    "deserto",
+    "sniper",
+    "Partona",
+    "Resort",
+    "Truck",
+    "Stop",
+    "Southern",
+    "island",
+    "Alcántara",
+    "Brick Yard",
+    "Campo Militar",
+    "Cantera",
+    "Chumacera",
+    "Crater Fields",
+    "Cruz del Valle",
+    "El Azahar",
+    "El Pozo",
+    "Graveyard",
+    "Hacienda del Patrón",
+    "Impala",
+    "La Cobrería",
+    "Los Leones",
+    "Minas Generales",
+    "Monte Nuevo",
+    "Oasis",
+    "Pecado",
+    "Power Grid",
+    "Prison",
+    "Puerto Paraíso",
+    "San Martín",
+    "Tierra Bronca",
+    "Truck Stop",
+    "Valle del Mar",
+    "Water Treatment"
+   ],
+   "data": {
+    "slug": "miramar",
+    "apiName": "Desert_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.1056,
+      "y": 0.243,
+      "name": "Alcántara"
+     },
+     {
+      "x": 0.235,
+      "y": 0.5769,
+      "name": "Brick Yard"
+     },
+     {
+      "x": 0.7161,
+      "y": 0.1129,
+      "name": "Campo Militar"
+     },
+     {
+      "x": 0.6215,
+      "y": 0.5128,
+      "name": "Cantera"
+     },
+     {
+      "x": 0.34,
+      "y": 0.6288,
+      "name": "Chumacera"
+     },
+     {
+      "x": 0.2546,
+      "y": 0.2564,
+      "name": "Crater Fields"
+     },
+     {
+      "x": 0.6752,
+      "y": 0.1832,
+      "name": "Cruz del Valle"
+     },
+     {
+      "x": 0.7875,
+      "y": 0.3144,
+      "name": "El Azahar"
+     },
+     {
+      "x": 0.2112,
+      "y": 0.3468,
+      "name": "El Pozo"
+     },
+     {
+      "x": 0.5513,
+      "y": 0.4695,
+      "name": "Graveyard"
+     },
+     {
+      "x": 0.5342,
+      "y": 0.3608,
+      "name": "Hacienda del Patrón"
+     },
+     {
+      "x": 0.7741,
+      "y": 0.5672,
+      "name": "Impala"
+     },
+     {
+      "x": 0.3089,
+      "y": 0.1746,
+      "name": "La Cobrería"
+     },
+     {
+      "x": 0.5855,
+      "y": 0.6551,
+      "name": "Los Leones"
+     },
+     {
+      "x": 0.6355,
+      "y": 0.4689,
+      "name": "Minas Generales"
+     },
+     {
+      "x": 0.2576,
+      "y": 0.4829,
+      "name": "Monte Nuevo"
+     },
+     {
+      "x": 0.4603,
+      "y": 0.0977,
+      "name": "Oasis"
+     },
+     {
+      "x": 0.4212,
+      "y": 0.9029,
+      "name": "Partona"
+     },
+     {
+      "x": 0.4548,
+      "y": 0.5281,
+      "name": "Pecado"
+     },
+     {
+      "x": 0.3938,
+      "y": 0.4505,
+      "name": "Power Grid"
+     },
+     {
+      "x": 0.1508,
+      "y": 0.8852,
+      "name": "Prison"
+     },
+     {
+      "x": 0.7631,
+      "y": 0.765,
+      "name": "Puerto Paraíso"
+     },
+     {
+      "x": 0.5617,
+      "y": 0.8095,
+      "name": "Resort"
+     },
+     {
+      "x": 0.4692,
+      "y": 0.3608,
+      "name": "San Martín"
+     },
+     {
+      "x": 0.8077,
+      "y": 0.1477,
+      "name": "Tierra Bronca"
+     },
+     {
+      "x": 0.7436,
+      "y": 0.4151,
+      "name": "Truck Stop"
+     },
+     {
+      "x": 0.18,
+      "y": 0.7542,
+      "name": "Valle del Mar"
+     },
+     {
+      "x": 0.5269,
+      "y": 0.2558,
+      "name": "Water Treatment"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 16/08/2023. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele."
+   }
+  },
+  {
+   "id": "mapa/taego",
+   "type": "map",
+   "area": "mapas",
+   "title": "Taego",
+   "subtitle": "8 × 8 km",
+   "summary": "Terreno variado, de campos de junco ao complexo da prisão Ho San.",
+   "keywords": [
+    "mapa",
+    "campo",
+    "prisão",
+    "coreia",
+    "Terminal",
+    "Buk",
+    "San",
+    "Sa",
+    "Ho",
+    "Prison",
+    "School",
+    "Airport",
+    "Army Base",
+    "Buk San Sa",
+    "Fishing Camp",
+    "Go Dok",
+    "Ha Po",
+    "Hae Moo Sa",
+    "Ho San",
+    "Ho San Prison",
+    "Hospital",
+    "Kang Neung",
+    "Oh Hyang",
+    "Palace",
+    "Shipyard",
+    "Song Am",
+    "Wol Song",
+    "Yong Cheon"
+   ],
+   "data": {
+    "slug": "taego",
+    "apiName": "Tiger_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.8987,
+      "y": 0.3858,
+      "name": "Airport"
+     },
+     {
+      "x": 0.4701,
+      "y": 0.127,
+      "name": "Army Base"
+     },
+     {
+      "x": 0.6184,
+      "y": 0.6288,
+      "name": "Buk San Sa"
+     },
+     {
+      "x": 0.3168,
+      "y": 0.5201,
+      "name": "Fishing Camp"
+     },
+     {
+      "x": 0.3132,
+      "y": 0.301,
+      "name": "Go Dok"
+     },
+     {
+      "x": 0.094,
+      "y": 0.544,
+      "name": "Ha Po"
+     },
+     {
+      "x": 0.1337,
+      "y": 0.2985,
+      "name": "Hae Moo Sa"
+     },
+     {
+      "x": 0.4267,
+      "y": 0.6258,
+      "name": "Ho San"
+     },
+     {
+      "x": 0.2317,
+      "y": 0.7442,
+      "name": "Ho San Prison"
+     },
+     {
+      "x": 0.6808,
+      "y": 0.8358,
+      "name": "Hospital"
+     },
+     {
+      "x": 0.7943,
+      "y": 0.5543,
+      "name": "Kang Neung"
+     },
+     {
+      "x": 0.7106,
+      "y": 0.7326,
+      "name": "Oh Hyang"
+     },
+     {
+      "x": 0.3736,
+      "y": 0.4463,
+      "name": "Palace"
+     },
+     {
+      "x": 0.3852,
+      "y": 0.7869,
+      "name": "School"
+     },
+     {
+      "x": 0.7039,
+      "y": 0.1825,
+      "name": "Shipyard"
+     },
+     {
+      "x": 0.5,
+      "y": 0.8284,
+      "name": "Song Am"
+     },
+     {
+      "x": 0.5897,
+      "y": 0.4451,
+      "name": "Terminal"
+     },
+     {
+      "x": 0.2015,
+      "y": 0.1966,
+      "name": "Wol Song"
+     },
+     {
+      "x": 0.5641,
+      "y": 0.3016,
+      "name": "Yong Cheon"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele."
+   }
+  },
+  {
+   "id": "mapa/rondo",
+   "type": "map",
+   "area": "mapas",
+   "title": "Rondo",
+   "subtitle": "8 × 8 km",
+   "summary": "Mistura arquitetura tradicional e moderna: bambuzais e lago no sudoeste, serras no nordeste.",
+   "keywords": [
+    "mapa",
+    "bambu",
+    "lago",
+    "cidade",
+    "moderna",
+    "Stadium",
+    "NEOX",
+    "Factory",
+    "Test",
+    "Track",
+    "Yu",
+    "Lin",
+    "Rin",
+    "Jiang",
+    "Jadena",
+    "City",
+    "Mey",
+    "Ran",
+    "Bamboo",
+    "Bei Li",
+    "Dan Ching",
+    "Fong Tun",
+    "Hemay Town",
+    "Hung Shan",
+    "Jadena City",
+    "Jao Tin",
+    "Kun Xia",
+    "Lan Po",
+    "Lo Hua Xing",
+    "Long Ho",
+    "Mey Ran",
+    "Min Hu",
+    "Mu Ho Pan",
+    "Nan Chuan",
+    "NEOX Factory",
+    "Rai An",
+    "Rin Jiang",
+    "Test Track",
+    "Tin Long Garden",
+    "Tu Ling",
+    "Yu Lin",
+    "Yun Gu"
+   ],
+   "data": {
+    "slug": "rondo",
+    "apiName": "Neon_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.4652,
+      "y": 0.3156,
+      "name": "Bamboo"
+     },
+     {
+      "x": 0.1525,
+      "y": 0.2392,
+      "name": "Bei Li"
+     },
+     {
+      "x": 0.6062,
+      "y": 0.6581,
+      "name": "Dan Ching"
+     },
+     {
+      "x": 0.1355,
+      "y": 0.6032,
+      "name": "Fong Tun"
+     },
+     {
+      "x": 0.8541,
+      "y": 0.1667,
+      "name": "Hemay Town"
+     },
+     {
+      "x": 0.453,
+      "y": 0.765,
+      "name": "Hung Shan"
+     },
+     {
+      "x": 0.8718,
+      "y": 0.6807,
+      "name": "Jadena City"
+     },
+     {
+      "x": 0.2137,
+      "y": 0.3828,
+      "name": "Jao Tin"
+     },
+     {
+      "x": 0.6557,
+      "y": 0.1038,
+      "name": "Kun Xia"
+     },
+     {
+      "x": 0.175,
+      "y": 0.7267,
+      "name": "Lan Po"
+     },
+     {
+      "x": 0.7271,
+      "y": 0.3657,
+      "name": "Lo Hua Xing"
+     },
+     {
+      "x": 0.1899,
+      "y": 0.881,
+      "name": "Long Ho"
+     },
+     {
+      "x": 0.7925,
+      "y": 0.4025,
+      "name": "Mey Ran"
+     },
+     {
+      "x": 0.1404,
+      "y": 0.1062,
+      "name": "Min Hu"
+     },
+     {
+      "x": 0.7186,
+      "y": 0.1716,
+      "name": "Mu Ho Pan"
+     },
+     {
+      "x": 0.2942,
+      "y": 0.0892,
+      "name": "Nan Chuan"
+     },
+     {
+      "x": 0.6221,
+      "y": 0.4799,
+      "name": "NEOX Factory"
+     },
+     {
+      "x": 0.475,
+      "y": 0.0928,
+      "name": "Rai An"
+     },
+     {
+      "x": 0.3437,
+      "y": 0.8413,
+      "name": "Rin Jiang"
+     },
+     {
+      "x": 0.3667,
+      "y": 0.3192,
+      "name": "Stadium"
+     },
+     {
+      "x": 0.5458,
+      "y": 0.4005,
+      "name": "Test Track"
+     },
+     {
+      "x": 0.6111,
+      "y": 0.8596,
+      "name": "Tin Long Garden"
+     },
+     {
+      "x": 0.6893,
+      "y": 0.677,
+      "name": "Tu Ling"
+     },
+     {
+      "x": 0.3742,
+      "y": 0.5232,
+      "name": "Yu Lin"
+     },
+     {
+      "x": 0.7827,
+      "y": 0.5366,
+      "name": "Yun Gu"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. A documentação da API ainda não lista a extensão de Rondo; usamos a mesma dos outros mapas 8x8."
+   }
+  },
+  {
+   "id": "mapa/vikendi",
+   "type": "map",
+   "area": "mapas",
+   "title": "Vikendi",
+   "subtitle": "8 × 8 km",
+   "summary": "Mapa de neve, com campos gelados e nevascas.",
+   "keywords": [
+    "mapa",
+    "neve",
+    "gelo",
+    "inverno",
+    "nevasca",
+    "Observatory",
+    "Glacier",
+    "+",
+    "Lab",
+    "Camp",
+    "Train",
+    "Station",
+    "Lumber",
+    "Yard",
+    "Cave",
+    "Castle",
+    "Coal Mine",
+    "Cosmodrome",
+    "Deka Mesto",
+    "Dinoland",
+    "Glacier + Lab Camp",
+    "Kranik",
+    "Laveni",
+    "Lumber Yard",
+    "Naros",
+    "Naznova",
+    "Pavilka",
+    "Train Station",
+    "Trika",
+    "Villa",
+    "Winery"
+   ],
+   "data": {
+    "slug": "vikendi",
+    "apiName": "DihorOtok_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.663,
+      "y": 0.6526,
+      "name": "Castle"
+     },
+     {
+      "x": 0.74,
+      "y": 0.7,
+      "name": "Cave",
+      "approx": true
+     },
+     {
+      "x": 0.2063,
+      "y": 0.2558,
+      "name": "Coal Mine"
+     },
+     {
+      "x": 0.7589,
+      "y": 0.1752,
+      "name": "Cosmodrome"
+     },
+     {
+      "x": 0.4792,
+      "y": 0.6984,
+      "name": "Deka Mesto"
+     },
+     {
+      "x": 0.2338,
+      "y": 0.4377,
+      "name": "Dinoland"
+     },
+     {
+      "x": 0.27,
+      "y": 0.28,
+      "name": "Glacier + Lab Camp",
+      "approx": true
+     },
+     {
+      "x": 0.7552,
+      "y": 0.8138,
+      "name": "Kranik"
+     },
+     {
+      "x": 0.6569,
+      "y": 0.3486,
+      "name": "Laveni"
+     },
+     {
+      "x": 0.3187,
+      "y": 0.5598,
+      "name": "Lumber Yard"
+     },
+     {
+      "x": 0.428,
+      "y": 0.373,
+      "name": "Naros"
+     },
+     {
+      "x": 0.1197,
+      "y": 0.6306,
+      "name": "Naznova"
+     },
+     {
+      "x": 0.4689,
+      "y": 0.1929,
+      "name": "Observatory"
+     },
+     {
+      "x": 0.2381,
+      "y": 0.7979,
+      "name": "Pavilka"
+     },
+     {
+      "x": 0.6093,
+      "y": 0.5122,
+      "name": "Train Station"
+     },
+     {
+      "x": 0.8669,
+      "y": 0.5952,
+      "name": "Trika"
+     },
+     {
+      "x": 0.8394,
+      "y": 0.417,
+      "name": "Villa"
+     },
+     {
+      "x": 0.3962,
+      "y": 0.8431,
+      "name": "Winery"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. Os locais marcados como aproximados vêm da página do mapa no site oficial."
+   }
+  },
+  {
+   "id": "mapa/deston",
+   "type": "map",
+   "area": "mapas",
+   "title": "Deston",
+   "subtitle": "8 × 8 km",
+   "summary": "Região devastada por furacão: usinas de dessalinização, fazendas de algas e cidade alagada.",
+   "keywords": [
+    "mapa",
+    "cidade",
+    "alagada",
+    "furacão",
+    "pântano",
+    "Swamp",
+    "Concert",
+    "Assembly",
+    "Arena",
+    "Ripton",
+    "Hydroelectric",
+    "Dam",
+    "Barclift",
+    "Buxley",
+    "Carpenter's End",
+    "Cavala",
+    "Construction Site",
+    "El Koro",
+    "Holston Meadows",
+    "Hydroelectric Dam",
+    "Lodge",
+    "Los Arcos",
+    "Sancarna",
+    "Ten Forts",
+    "Turrita",
+    "Wind Farm"
+   ],
+   "data": {
+    "slug": "deston",
+    "apiName": "Kiki_Main",
+    "extentCm": 816000,
+    "pins": [
+     {
+      "x": 0.5733,
+      "y": 0.4872,
+      "name": "Arena"
+     },
+     {
+      "x": 0.7558,
+      "y": 0.243,
+      "name": "Assembly"
+     },
+     {
+      "x": 0.2082,
+      "y": 0.4151,
+      "name": "Barclift"
+     },
+     {
+      "x": 0.525,
+      "y": 0.3284,
+      "name": "Buxley"
+     },
+     {
+      "x": 0.6801,
+      "y": 0.0983,
+      "name": "Carpenter's End"
+     },
+     {
+      "x": 0.2204,
+      "y": 0.5446,
+      "name": "Cavala"
+     },
+     {
+      "x": 0.6252,
+      "y": 0.2106,
+      "name": "Concert"
+     },
+     {
+      "x": 0.3808,
+      "y": 0.3675,
+      "name": "Construction Site"
+     },
+     {
+      "x": 0.1526,
+      "y": 0.7387,
+      "name": "El Koro"
+     },
+     {
+      "x": 0.6967,
+      "y": 0.8183,
+      "name": "Holston Meadows"
+     },
+     {
+      "x": 0.3132,
+      "y": 0.6129,
+      "name": "Hydroelectric Dam"
+     },
+     {
+      "x": 0.4634,
+      "y": 0.5519,
+      "name": "Lodge"
+     },
+     {
+      "x": 0.2473,
+      "y": 0.2656,
+      "name": "Los Arcos"
+     },
+     {
+      "x": 0.7277,
+      "y": 0.6502,
+      "name": "Ripton"
+     },
+     {
+      "x": 0.3956,
+      "y": 0.7057,
+      "name": "Sancarna"
+     },
+     {
+      "x": 0.4267,
+      "y": 0.141,
+      "name": "Swamp"
+     },
+     {
+      "x": 0.3828,
+      "y": 0.0458,
+      "name": "Ten Forts"
+     },
+     {
+      "x": 0.3559,
+      "y": 0.4328,
+      "name": "Turrita"
+     },
+     {
+      "x": 0.8694,
+      "y": 0.4176,
+      "name": "Wind Farm"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele."
+   }
+  },
+  {
+   "id": "mapa/sanhok",
+   "type": "map",
+   "area": "mapas",
+   "title": "Sanhok",
+   "subtitle": "4 × 4 km",
+   "summary": "Selva tropical pequena, com inimigos sempre próximos e combates rápidos.",
+   "keywords": [
+    "mapa",
+    "selva",
+    "tropical",
+    "floresta",
+    "Paradise",
+    "Bootcamp",
+    "Ruins",
+    "Cave",
+    "Ban Tai",
+    "Bhan",
+    "Camp Alpha",
+    "Camp Bravo",
+    "Camp Charlie",
+    "Docks",
+    "Ha Tinh",
+    "Kampong",
+    "Khao",
+    "Lakawi",
+    "Mongnai",
+    "Na Kham",
+    "Pai Nan",
+    "Paradise Resort",
+    "Quarry",
+    "Sahmee",
+    "Tambang",
+    "Tat Mok"
+   ],
+   "data": {
+    "slug": "sanhok",
+    "apiName": "Savage_Main",
+    "extentCm": 408000,
+    "pins": [
+     {
+      "x": 0.5769,
+      "y": 0.9249,
+      "name": "Ban Tai"
+     },
+     {
+      "x": 0.7228,
+      "y": 0.5012,
+      "name": "Bhan"
+     },
+     {
+      "x": 0.478,
+      "y": 0.5159,
+      "name": "Bootcamp"
+     },
+     {
+      "x": 0.1947,
+      "y": 0.428,
+      "name": "Camp Alpha"
+     },
+     {
+      "x": 0.8419,
+      "y": 0.4072,
+      "name": "Camp Bravo"
+     },
+     {
+      "x": 0.5861,
+      "y": 0.8669,
+      "name": "Camp Charlie"
+     },
+     {
+      "x": 0.6502,
+      "y": 0.765,
+      "name": "Cave"
+     },
+     {
+      "x": 0.8107,
+      "y": 0.8773,
+      "name": "Docks"
+     },
+     {
+      "x": 0.3168,
+      "y": 0.3028,
+      "name": "Ha Tinh"
+     },
+     {
+      "x": 0.8382,
+      "y": 0.677,
+      "name": "Kampong"
+     },
+     {
+      "x": 0.5714,
+      "y": 0.2045,
+      "name": "Khao"
+     },
+     {
+      "x": 0.851,
+      "y": 0.5659,
+      "name": "Lakawi"
+     },
+     {
+      "x": 0.7759,
+      "y": 0.2045,
+      "name": "Mongnai"
+     },
+     {
+      "x": 0.2772,
+      "y": 0.8242,
+      "name": "Na Kham"
+     },
+     {
+      "x": 0.4621,
+      "y": 0.6972,
+      "name": "Pai Nan"
+     },
+     {
+      "x": 0.616,
+      "y": 0.3584,
+      "name": "Paradise Resort"
+     },
+     {
+      "x": 0.6587,
+      "y": 0.627,
+      "name": "Quarry"
+     },
+     {
+      "x": 0.301,
+      "y": 0.6465,
+      "name": "Ruins"
+     },
+     {
+      "x": 0.3614,
+      "y": 0.9017,
+      "name": "Sahmee"
+     },
+     {
+      "x": 0.2112,
+      "y": 0.7277,
+      "name": "Tambang"
+     },
+     {
+      "x": 0.5421,
+      "y": 0.2546,
+      "name": "Tat Mok"
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 27/02/2023. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele."
+   }
+  },
+  {
+   "id": "mapa/paramo",
+   "type": "map",
+   "area": "mapas",
+   "title": "Paramo",
+   "subtitle": "3 × 3 km",
+   "summary": "Vulcão ativo e lava. A topografia muda a cada partida.",
+   "keywords": [
+    "mapa",
+    "vulcão",
+    "lava",
+    "Capaco",
+    "Atahul",
+    "Helipad",
+    "Makalpa",
+    "Lab"
+   ],
+   "data": {
+    "slug": "paramo",
+    "apiName": "Chimera_Main",
+    "extentCm": 306000,
+    "pins": [
+     {
+      "x": 0.71,
+      "y": 0.42,
+      "name": "Atahul",
+      "approx": true
+     },
+     {
+      "x": 0.24,
+      "y": 0.42,
+      "name": "Capaco",
+      "approx": true
+     },
+     {
+      "x": 0.51,
+      "y": 0.52,
+      "name": "Helipad",
+      "approx": true
+     },
+     {
+      "x": 0.5806,
+      "y": 0.3541,
+      "name": "Lab"
+     },
+     {
+      "x": 0.28,
+      "y": 0.76,
+      "name": "Makalpa",
+      "approx": true
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 28/10/2024. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. Os locais marcados como aproximados vêm da página do mapa no site oficial. As duas versões oficiais da imagem mostram construções diferentes em quatro áreas, então confira esses pontos na partida."
+   }
+  },
+  {
+   "id": "mapa/karakin",
+   "type": "map",
+   "area": "mapas",
+   "title": "Karakin",
+   "subtitle": "2 × 2 km",
+   "summary": "Ilha desértica pequena, com túneis subterrâneos.",
+   "keywords": [
+    "mapa",
+    "deserto",
+    "ilha",
+    "túnel",
+    "subterrâneo",
+    "Al",
+    "Habar",
+    "Underground",
+    "Tunnels",
+    "Bashara",
+    "Cargo",
+    "Ship",
+    "Al Habar",
+    "Al Hayik",
+    "Bahr Sahir",
+    "Cargo Ship",
+    "Hadiqa Nemo",
+    "Underground Tunnels"
+   ],
+   "data": {
+    "slug": "karakin",
+    "apiName": "Summerland_Main",
+    "extentCm": 204000,
+    "pins": [
+     {
+      "x": 0.7295,
+      "y": 0.2924,
+      "name": "Al Habar"
+     },
+     {
+      "x": 0.4847,
+      "y": 0.8578,
+      "name": "Al Hayik"
+     },
+     {
+      "x": 0.3626,
+      "y": 0.268,
+      "name": "Bahr Sahir"
+     },
+     {
+      "x": 0.2259,
+      "y": 0.5433,
+      "name": "Bashara"
+     },
+     {
+      "x": 0.1081,
+      "y": 0.8645,
+      "name": "Cargo Ship"
+     },
+     {
+      "x": 0.7204,
+      "y": 0.6636,
+      "name": "Hadiqa Nemo"
+     },
+     {
+      "x": 0.5,
+      "y": 0.5,
+      "name": "Underground Tunnels",
+      "approx": true
+     }
+    ],
+    "group": "rotacao"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "pubg-maps"
+     },
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "mapas-44-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-01",
+    "gameVersion": "44.2",
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 23/11/2022. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. Os locais marcados como aproximados vêm da página do mapa no site oficial."
+   }
+  },
+  {
+   "id": "mapa/haven",
+   "type": "map",
+   "area": "mapas",
+   "title": "Haven",
+   "subtitle": "1 × 1 km",
+   "summary": "Mapa de 1 km de lado registrado na API oficial. Não consta no relatório de mapas da 44.2.",
+   "keywords": [
+    "mapa",
+    "histórico",
+    "Coal Yards",
+    "Docks",
+    "Industrial Park",
+    "Rail Yard",
+    "Residential",
+    "Steel Mill"
+   ],
+   "data": {
+    "slug": "haven",
+    "apiName": "Heaven_Main",
+    "extentCm": 102000,
+    "pins": [
+     {
+      "x": 0.7485,
+      "y": 0.4933,
+      "name": "Coal Yards"
+     },
+     {
+      "x": 0.1581,
+      "y": 0.6923,
+      "name": "Docks"
+     },
+     {
+      "x": 0.4066,
+      "y": 0.2125,
+      "name": "Industrial Park"
+     },
+     {
+      "x": 0.2723,
+      "y": 0.4261,
+      "name": "Rail Yard"
+     },
+     {
+      "x": 0.6563,
+      "y": 0.8144,
+      "name": "Residential"
+     },
+     {
+      "x": 0.5592,
+      "y": 0.5293,
+      "name": "Steel Mill"
+     }
+    ],
+    "group": "historico"
+   },
+   "body": [],
+   "evidence": {
+    "status": "historico",
+    "sources": [
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC e console",
+    "mode": "Battle Royale",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 15/12/2023. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. Sem página própria no site oficial; só extensão e nome vêm da API. O site não informa oficialmente se o mapa pode voltar."
+   }
+  },
+  {
+   "id": "mapa/camp-jackal",
+   "type": "map",
+   "area": "mapas",
+   "title": "Camp Jackal",
+   "subtitle": "2 × 2 km",
+   "summary": "Área de treino oficial para praticar armas, paraquedas e direção.",
+   "keywords": [
+    "mapa",
+    "treino",
+    "treinamento",
+    "range",
+    "praticar",
+    "200m Range",
+    "400m Range",
+    "800m Range",
+    "Bridge",
+    "CQC Range",
+    "Docks",
+    "Gas Station",
+    "Grenade Pit",
+    "Movement",
+    "Race Track",
+    "Urban Combat"
+   ],
+   "data": {
+    "slug": "camp-jackal",
+    "apiName": "Range_Main",
+    "extentCm": 204000,
+    "pins": [
+     {
+      "x": 0.6587,
+      "y": 0.3828,
+      "name": "200m Range"
+     },
+     {
+      "x": 0.4646,
+      "y": 0.7051,
+      "name": "400m Range"
+     },
+     {
+      "x": 0.7155,
+      "y": 0.5574,
+      "name": "800m Range"
+     },
+     {
+      "x": 0.5092,
+      "y": 0.2601,
+      "name": "Bridge"
+     },
+     {
+      "x": 0.6813,
+      "y": 0.66,
+      "name": "CQC Range"
+     },
+     {
+      "x": 0.5177,
+      "y": 0.4231,
+      "name": "Docks"
+     },
+     {
+      "x": 0.823,
+      "y": 0.3376,
+      "name": "Gas Station"
+     },
+     {
+      "x": 0.6893,
+      "y": 0.7454,
+      "name": "Grenade Pit"
+     },
+     {
+      "x": 0.6496,
+      "y": 0.7295,
+      "name": "Movement"
+     },
+     {
+      "x": 0.2241,
+      "y": 0.4005,
+      "name": "Race Track"
+     },
+     {
+      "x": 0.5891,
+      "y": 0.5659,
+      "name": "Urban Combat"
+     }
+    ],
+    "group": "treino"
+   },
+   "body": [],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "api-telemetry"
+     },
+     {
+      "id": "api-assets"
+     },
+     {
+      "id": "pubg-overview"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC e console",
+    "mode": "Treino",
+    "notes": "Imagem e nomes vêm do repositório oficial da KRAFTON, em arquivo atualizado em 16/08/2023. Mudanças feitas no jogo depois disso podem não aparecer. A posição de cada nome é a do texto na imagem, que fica junto ao local, não no centro exato dele. Sem página própria no site oficial; só extensão e nome vêm da API."
+   }
+  }
+ ]
+}

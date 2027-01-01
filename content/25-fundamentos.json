@@ -1,0 +1,1410 @@
+{
+ "id": "fundamentos",
+ "version": 1,
+ "entries": [
+  {
+   "id": "guia/zona-azul",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Zona azul",
+   "subtitle": "Tempos de cada fase",
+   "summary": "Quando a zona anda, quanto tempo você tem e como o dano funciona hoje.",
+   "keywords": [
+    "zona",
+    "azul",
+    "círculo",
+    "circulo",
+    "segura",
+    "fase",
+    "fases",
+    "tempo",
+    "tempos",
+    "dano",
+    "blue",
+    "zone",
+    "fechar",
+    "encolher",
+    "minuto"
+   ],
+   "data": {
+    "group": "sobreviver",
+    "related": [
+     "guia/dano-e-previsao",
+     "aula/zona-segura",
+     "guia/zonas-especiais"
+    ],
+    "zones": {
+     "normal": {
+      "name": "Partida normal",
+      "delay": 90,
+      "phases": [
+       [
+        240,
+        270
+       ],
+       [
+        80,
+        100
+       ],
+       [
+        80,
+        100
+       ],
+       [
+        80,
+        100
+       ],
+       [
+        80,
+        80
+       ],
+       [
+        60,
+        60
+       ],
+       [
+        40,
+        60
+       ],
+       [
+        30,
+        60
+       ],
+       [
+        30,
+        90
+       ]
+      ]
+     },
+     "ranqueada": {
+      "name": "Ranqueada e esports",
+      "delay": 90,
+      "phases": [
+       [
+        180,
+        240
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        60,
+        120
+       ],
+       [
+        60,
+        90
+       ],
+       [
+        60,
+        60
+       ],
+       [
+        10,
+        120
+       ]
+      ]
+     }
+    }
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Como o dano funciona desde a 42.1",
+     "items": [
+      "O dano aumenta com o tempo que você passa na zona azul, não com a distância até o círculo.",
+      "A regra vale para todos os modos e mapas.",
+      "Para ranqueada e esports, o regulamento traz um valor por fase, de 0,6 a 18. Para a partida normal, a KRAFTON não publicou. Tabelas antigas estão vencidas."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que mais mudou",
+     "items": [
+      "Partida normal: os círculos iniciais ficaram menores e, da fase 4 em diante, maiores.",
+      "Ranqueada: os círculos ficaram menores no geral, e o ajuste que favorecia terra firme saiu.",
+      "Sanhok e Karakin deixaram de ajustar a zona pelo número de jogadores vivos.",
+      "Na 42.3, pontos injustos ou de difícil acesso deixaram de ser centro de círculo."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Para que mapas servem estes tempos",
+     "text": "A tabela oficial é a dos mapas de 8 × 8 km. Mapas menores, como Sanhok, Karakin e Paramo, têm ritmo próprio, e o Atlas não achou uma tabela atual para eles."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n10280"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "n10885"
+     },
+     {
+      "id": "super-603"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-06-16",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Normal, ranqueada e esports",
+    "notes": "Tempos lidos dos gráficos oficiais e conferidos pela soma: 28:50 na normal e 30:10 na ranqueada. A espera de 10 s da fase 9 na ranqueada foi confirmada pelo regulamento de esports."
+   }
+  },
+  {
+   "id": "guia/zonas-especiais",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Zonas especiais",
+   "subtitle": "Vermelha, nevasca, areia e pulso",
+   "summary": "O que cada perigo do mapa faz e até que fase ele aparece.",
+   "keywords": [
+    "zona",
+    "vermelha",
+    "red",
+    "nevasca",
+    "blizzard",
+    "areia",
+    "tempestade",
+    "sandstorm",
+    "emp",
+    "pulso",
+    "eletromagnético",
+    "perigo",
+    "bombardeio"
+   ],
+   "data": {
+    "group": "sobreviver",
+    "related": [
+     "guia/zona-azul"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Cada uma em seu mapa",
+     "cols": [
+      "Zona",
+      "Onde",
+      "O que faz",
+      "Até quando"
+     ],
+     "rows": [
+      [
+       "Vermelha",
+       "Erangel, Deston, Taego e Sanhok",
+       "Bombardeia uma área marcada",
+       "Fim da fase 2 nos mapas de 8 × 8 km"
+      ],
+      [
+       "Nevasca",
+       "Vikendi",
+       "Deixa você mais lento, atrapalha visão, som e direção. Não causa mais dano",
+       "Fase 4"
+      ],
+      [
+       "Tempestade de areia",
+       "Miramar",
+       "Atrapalha a visão, reduz um pouco a velocidade, apaga fumaça e molotov, desliga eletrônicos. Não causa mais dano",
+       "Sem fase publicada"
+      ],
+      [
+       "Pulso eletromagnético",
+       "Rondo",
+       "Apaga o retículo das miras, desliga veículos a motor e a maioria dos eletrônicos. Não causa dano",
+       "Fase 2"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Como reagir",
+     "items": [
+      "Zona vermelha: entre em um prédio ou saia da área. Abandone o veículo, porque ele explode.",
+      "Nevasca e areia: aproveite para atravessar, já que os inimigos também enxergam pouco.",
+      "Pulso: não conte com o carro para fugir, e lembre que a mira sem retículo ainda aproxima."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "sup-vermelha"
+     },
+     {
+      "id": "n8871"
+     },
+     {
+      "id": "n9002"
+     },
+     {
+      "id": "n4552"
+     },
+     {
+      "id": "n6996"
+     },
+     {
+      "id": "n6548"
+     },
+     {
+      "id": "n7172"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Normal e ranqueada",
+    "notes": "Regras reunidas de notas entre 2023 e 2025. Karakin tem ainda a zona negra, que derruba prédios; o Atlas não a detalha por falta de nota recente."
+   }
+  },
+  {
+   "id": "guia/cura-e-energia",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Cura e energia",
+   "subtitle": "Itens, tempos e limites",
+   "summary": "Quanto cada item recupera, quanto demora e por que você para em 75.",
+   "keywords": [
+    "cura",
+    "curar",
+    "vida",
+    "energia",
+    "boost",
+    "bandagem",
+    "kit",
+    "médico",
+    "primeiros",
+    "socorros",
+    "energético",
+    "analgésico",
+    "adrenalina",
+    "seringa",
+    "medkit",
+    "first",
+    "aid",
+    "painkiller",
+    "peso"
+   ],
+   "data": {
+    "group": "sobreviver",
+    "related": [
+     "aula/cura-e-protecao",
+     "guia/protecao"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Vida",
+     "cols": [
+      "Item",
+      "Recupera",
+      "Uso",
+      "Peso"
+     ],
+     "rows": [
+      [
+       "Bandage (bandagem)",
+       "12, até o limite de 75",
+       "3 s",
+       "2"
+      ],
+      [
+       "First Aid Kit (primeiros socorros)",
+       "Leva até 75",
+       "5,9 s",
+       "10"
+      ],
+      [
+       "Med Kit (kit médico)",
+       "Leva até 100",
+       "6 s",
+       "15"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "Oficiais, da 42.1: a cura e o tempo da bandagem, o tempo e o peso do Med Kit. O resto é da comunidade."
+    },
+    {
+     "t": "table",
+     "title": "Energia",
+     "cols": [
+      "Item",
+      "Enche",
+      "Uso",
+      "Peso"
+     ],
+     "rows": [
+      [
+       "Energy Drink (energético)",
+       "40",
+       "4 s",
+       "4"
+      ],
+      [
+       "Painkiller (analgésico)",
+       "60",
+       "5,9 s",
+       "6"
+      ],
+      [
+       "Adrenaline Syringe (adrenalina)",
+       "100, a barra toda",
+       "5,9 s",
+       "10"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "Oficiais, da 42.1: os pesos do analgésico e da adrenalina."
+    },
+    {
+     "t": "list",
+     "title": "As duas barras",
+     "items": [
+      "Vida: bandagem e primeiros socorros param em 75.",
+      "Energia: recupera vida aos poucos, inclusive acima de 75, e acelera a corrida quando está alta.",
+      "Dá para se curar andando. Correr, pular ou sacar a arma cancela.",
+      "A bandagem repete sozinha até chegar a 75."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Novidade da 43.1",
+     "items": [
+      "H carrega um item do chão sem passar pela mochila.",
+      "Segurar H usa o item de cura ali mesmo.",
+      "F cancela."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pw-cura"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "n11057"
+     },
+     {
+      "id": "my-healing-boost"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As tabelas misturam nota oficial e medição da comunidade na 44.2. A observação de cada uma diz qual é qual."
+   }
+  },
+  {
+   "id": "guia/protecao",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Colete, capacete e mochila",
+   "subtitle": "Redução, durabilidade e espaço",
+   "summary": "Quanto cada nível segura e quando vale trocar.",
+   "keywords": [
+    "colete",
+    "capacete",
+    "mochila",
+    "proteção",
+    "armadura",
+    "vest",
+    "helmet",
+    "backpack",
+    "durabilidade",
+    "nível",
+    "level",
+    "reparo",
+    "quebrado",
+    "novo",
+    "trocar"
+   ],
+   "data": {
+    "group": "sobreviver",
+    "related": [
+     "guia/cura-e-energia"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Proteção",
+     "cols": [
+      "Nível",
+      "Redução",
+      "Capacete aguenta",
+      "Colete aguenta",
+      "Mochila"
+     ],
+     "rows": [
+      [
+       "1",
+       "30%",
+       "80",
+       "200",
+       "150"
+      ],
+      [
+       "2",
+       "40%",
+       "150",
+       "220",
+       "200"
+      ],
+      [
+       "3",
+       "55%",
+       "230",
+       "250",
+       "250"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "A capacidade das mochilas foi confirmada pela nota da 41.1, que igualou a ela a das mochilas Jammer."
+    },
+    {
+     "t": "list",
+     "title": "O que isso muda na partida",
+     "items": [
+      "A redução vale inteira até a durabilidade zerar. Um nível 3 gasto ainda segura mais que um nível 2 novo no próximo tiro.",
+      "O colete quebrado continua ajudando: 20% de redução e o espaço extra.",
+      "O capacete cobre cabeça e pescoço; o colete, tronco e quadril. Braços e pernas ficam sem proteção.",
+      "Troque de nível depois da briga, não durante."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Confirmado pela KRAFTON",
+     "items": [
+      "A cabeça recebe o maior dano, e ele diminui conforme o tiro acerta mais embaixo.",
+      "O Repair Kit devolve capacete ou colete a 100 de durabilidade em 6 segundos (24.1)."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-armor-helmets"
+     },
+     {
+      "id": "pw-faq"
+     },
+     {
+      "id": "sup-dano"
+     },
+     {
+      "id": "n6359"
+     },
+     {
+      "id": "n9926"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A KRAFTON não publica a porcentagem de redução. Os valores são constantes aceitas pela comunidade."
+   }
+  },
+  {
+   "id": "guia/derrubado",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Derrubado e resgate",
+   "subtitle": "Reviver, carregar e recall",
+   "summary": "O que fazer quando alguém cai e como trazer de volta quem morreu.",
+   "keywords": [
+    "derrubado",
+    "caído",
+    "knock",
+    "dbno",
+    "reviver",
+    "resgate",
+    "recall",
+    "blue",
+    "chip",
+    "aed",
+    "ressuscitar",
+    "carregar",
+    "sangrar",
+    "colega",
+    "companheiro",
+    "aliado",
+    "levantar",
+    "segurança"
+   ],
+   "data": {
+    "group": "sobreviver",
+    "related": [
+     "arma/smoke-grenade"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Quando alguém cai",
+     "items": [
+      "Quem cai só pode rastejar e largar itens.",
+      "Cada queda na mesma partida faz a vida acabar mais rápido enquanto você se move.",
+      "Parado, a perda é sempre a mesma, não importa quantas vezes caiu (23.2). Girar o corpo conta como se mover; mexer só a câmera, não.",
+      "Dá para carregar o caído e colocá-lo em um veículo, até no banco do motorista (23.2)."
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Antes de reviver",
+     "items": [
+      "Resolva a ameaça ou quebre a visão com fumaça.",
+      "Leve o caído para trás de cobertura sólida.",
+      "Uma pessoa revive; as outras seguram os ângulos.",
+      "Se o último de pé cair, os derrubados morrem junto."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Recall: trazer de volta quem morreu",
+     "items": [
+      "Pegue o Blue Chip na caixa do companheiro e registre em uma torre.",
+      "O avião passa a cada 2 min 30 s desde o começo (32.1).",
+      "Não há voo da fase 7 em diante. Em Karakin e Paramo, da fase 5 em diante (35.1).",
+      "O transmissor portátil saiu do jogo na 35.1."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Self-AED",
+     "text": "Levanta você sem ajuda. Desde a 35.1 aparece em todos os mapas, mas só no modo solo."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n6292"
+     },
+     {
+      "id": "n7810"
+     },
+     {
+      "id": "n8476"
+     },
+     {
+      "id": "my-reviving-dbno"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Duo e squad",
+    "notes": "Regras das notas 23.2, 32.1 e 35.1. O passo a passo de antes de reviver é recomendação da comunidade."
+   }
+  },
+  {
+   "id": "guia/inventario",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Interface e inventário",
+   "subtitle": "O que pegar e o que largar",
+   "summary": "Ordem de loot, espaço da mochila e carregar itens na mão.",
+   "keywords": [
+    "inventário",
+    "inventario",
+    "mochila",
+    "loot",
+    "itens",
+    "espaço",
+    "peso",
+    "interface",
+    "tab",
+    "organizar",
+    "largar",
+    "pegar"
+   ],
+   "data": {
+    "group": "base",
+    "related": [
+     "guia/mochila",
+     "aula/interface-e-inventario",
+     "guia/controles"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Ordem que evita morrer rico",
+     "items": [
+      "Uma arma, qualquer uma.",
+      "Munição dela.",
+      "Colete, capacete e mochila.",
+      "Cura.",
+      "Arma melhor e acessórios.",
+      "Mira e granadas."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "table",
+     "title": "Quanto carregar",
+     "cols": [
+      "Item",
+      "Ponto de partida"
+     ],
+     "rows": [
+      [
+       "Munição de fuzil",
+       "120 a 180"
+      ],
+      [
+       "Munição de DMR ou sniper",
+       "40 a 60"
+      ],
+      [
+       "Granadas",
+       "2 fumaças e 1 ou 2 frags"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "É um ponto de partida de guia, não uma regra. Ajuste ao que costuma faltar para você."
+    },
+    {
+     "t": "list",
+     "title": "Funções úteis",
+     "items": [
+      "TAB ou I abre o inventário; arraste para o chão para largar.",
+      "O jogo pode equipar sozinho os acessórios que você pega. A opção fica nas configurações.",
+      "Largar a arma larga também os acessórios dela.",
+      "H carrega na mão acessórios, cura, capacete, colete ou mochila, mesmo com a mochila cheia, e dá para arremessar ao companheiro (43.1)."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "sup-largar"
+     },
+     {
+      "id": "sup-acessorios"
+     },
+     {
+      "id": "n11057"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As funções são oficiais. A ordem e as quantidades são recomendação de guia."
+   }
+  },
+  {
+   "id": "guia/controles",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Controles padrão no PC",
+   "subtitle": "Teclas que você precisa de cor",
+   "summary": "Movimento, inclinação, mira, armas e itens.",
+   "keywords": [
+    "controles",
+    "teclas",
+    "teclado",
+    "atalhos",
+    "botão",
+    "tecla",
+    "comandos",
+    "bind"
+   ],
+   "data": {
+    "group": "base",
+    "related": [
+     "guia/inventario"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Movimento e visão",
+     "cols": [
+      "Ação",
+      "Tecla"
+     ],
+     "rows": [
+      [
+       "Andar",
+       "W A S D"
+      ],
+      [
+       "Correr",
+       "Shift"
+      ],
+      [
+       "Andar em silêncio",
+       "Ctrl"
+      ],
+      [
+       "Agachar",
+       "C"
+      ],
+      [
+       "Deitar",
+       "Z"
+      ],
+      [
+       "Pular e escalar",
+       "Espaço"
+      ],
+      [
+       "Inclinar o corpo",
+       "Q e E"
+      ],
+      [
+       "Correr sem segurar",
+       "="
+      ],
+      [
+       "Primeira ou terceira pessoa",
+       "V"
+      ],
+      [
+       "Olhar em volta sem virar",
+       "Alt"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Combate e itens",
+     "cols": [
+      "Ação",
+      "Tecla"
+     ],
+     "rows": [
+      [
+       "Mirar por cima do ombro",
+       "Segurar o botão direito"
+      ],
+      [
+       "Mirar pela luneta",
+       "Toque no botão direito"
+      ],
+      [
+       "Prender a respiração",
+       "Shift, mirando"
+      ],
+      [
+       "Armas",
+       "1, 2 e 3"
+      ],
+      [
+       "Corpo a corpo",
+       "4"
+      ],
+      [
+       "Granadas",
+       "5"
+      ],
+      [
+       "Guardar a arma",
+       "X"
+      ],
+      [
+       "Inventário",
+       "TAB ou I"
+      ],
+      [
+       "Carregar item do chão",
+       "H"
+      ],
+      [
+       "Usar item do chão",
+       "Segurar H"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Confira no seu jogo",
+     "text": "A lista oficial de comandos é de 2020; só as funções de H são da 43.1 (2026). Se você mudou alguma tecla, vale a sua configuração."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "sup-comandos"
+     },
+     {
+      "id": "sup-atalhos"
+     },
+     {
+      "id": "n11057"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2020-08-03",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Todos",
+    "notes": "Lista do suporte oficial, sem revisão desde 2020. O Atlas não conferiu tecla por tecla dentro do jogo."
+   }
+  },
+  {
+   "id": "guia/recoil",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Recuo (recoil)",
+   "subtitle": "Por que a arma sobe e como segurar",
+   "summary": "Recuo vertical, horizontal, primeiro tiro e quando soltar o gatilho.",
+   "keywords": [
+    "recoil",
+    "recuo",
+    "spray",
+    "controlar",
+    "controle",
+    "rajada",
+    "subir",
+    "puxar",
+    "mouse",
+    "transfer"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "aula/controle-de-recoil",
+     "acessorio/compensator",
+     "acessorio/vertical-foregrip",
+     "acessorio/half-grip"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "As partes do recuo",
+     "items": [
+      "Vertical: a arma sobe. É a parte previsível, que você compensa puxando o mouse para baixo.",
+      "Horizontal: a arma puxa para os lados, sem padrão fixo. Você corrige reagindo.",
+      "Primeiro tiro: o tranco inicial, separado do resto da rajada.",
+      "Quanto mais longa a rajada, mais difícil segurar."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "table",
+     "title": "Como atirar em cada distância",
+     "cols": [
+      "Distância",
+      "Como atirar"
+     ],
+     "rows": [
+      [
+       "Até 50 m",
+       "Segure o gatilho e acompanhe o alvo"
+      ],
+      [
+       "50 a 100 m",
+       "Rajada controlada, puxando na mesma velocidade da subida"
+      ],
+      [
+       "Acima de 100 m",
+       "Rajadas curtas de 4 a 6 tiros, deixando a mira voltar"
+      ],
+      [
+       "Alvo pequeno ou muito longe",
+       "Tiro a tiro"
+      ]
+     ],
+     "status": "comunidade",
+     "why": "Quanto mais longe, mais o mesmo desvio de mira vira erro no alvo."
+    },
+    {
+     "t": "list",
+     "title": "O que ajuda de verdade",
+     "items": [
+      "Comece no peito: a subida leva os tiros para a cabeça.",
+      "Puxe de modo contínuo, sem trancos.",
+      "Agachar e ficar parado deixam o tiro mais preciso do que atirar em movimento.",
+      "Equipe boca do cano, empunhadura e coronha antes de culpar a mão."
+     ],
+     "status": "comunidade",
+     "why": "O recuo é previsível para cima e menos para os lados. Mão, postura e peças resolvem partes diferentes."
+    },
+    {
+     "t": "list",
+     "title": "Atirando de veículo",
+     "items": [
+      "O recuo aumenta de 20% a 30% conforme a velocidade, e a dispersão, de 10% a 20% (42.3).",
+      "Só dá para atirar depois que o corpo sai inteiro pela janela (42.3)."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Por que não há desenho do padrão de cada arma",
+     "text": "A KRAFTON não publica o recuo de cada arma. O Atlas só vai mostrar esse desenho quando houver teste que possa ser repetido."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-recoil-control"
+     },
+     {
+      "id": "my-drop-shot-jiggle-peek"
+     },
+     {
+      "id": "n10885"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-20",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Técnica de guias da comunidade."
+   }
+  },
+  {
+   "id": "guia/mira",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Mira: pre-aim, flick e tracking",
+   "subtitle": "Onde a mira deve estar antes do inimigo",
+   "summary": "A posição da mira resolve mais trocas do que o reflexo.",
+   "keywords": [
+    "mira",
+    "aim",
+    "pre-aim",
+    "preaim",
+    "flick",
+    "tracking",
+    "headshot",
+    "cabeça",
+    "sensibilidade",
+    "dpi",
+    "crosshair"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "aula/mira",
+     "guia/peek"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Os três gestos",
+     "items": [
+      "Pre-aim: a mira já espera no ponto em que o inimigo vai aparecer.",
+      "Flick: um movimento curto até o alvo, seguido do tiro.",
+      "Tracking: a mira acompanha um alvo em movimento durante a rajada."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Altura da cabeça em cada lugar",
+     "items": [
+      "Chão plano: linha da cabeça de alguém em pé.",
+      "Escada acima: acima do último degrau, não no patamar.",
+      "Morro: em cima da linha do horizonte, porque a cabeça aparece primeiro.",
+      "Janela: terço superior.",
+      "Carro ou pedra: borda de cima da cobertura."
+     ],
+     "status": "comunidade",
+     "why": "Com a mira já na altura certa, falta corrigir só para os lados."
+    },
+    {
+     "t": "list",
+     "title": "Sensibilidade",
+     "items": [
+      "Escolha um DPI e não mexa mais. A comunidade costuma usar 800 ou menos.",
+      "Ajuste só dentro do jogo, com valores menores para lunetas maiores.",
+      "Teste com rajada na parede e mantenha por uma semana antes de mudar de novo.",
+      "Copiar o número de um profissional sem o mesmo mouse e a mesma mesa não copia a mira."
+     ],
+     "status": "comunidade"
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-crosshair-placement"
+     },
+     {
+      "id": "my-settings-sensitivity"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Técnica de guias da comunidade. Não há valor certo de sensibilidade."
+   }
+  },
+  {
+   "id": "guia/peek",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Peek e inclinação",
+   "subtitle": "Ver mostrando pouco",
+   "summary": "Inclinar, abrir fatia por fatia, jiggle e quando abrir largo.",
+   "keywords": [
+    "peek",
+    "lean",
+    "inclinar",
+    "jiggle",
+    "wide",
+    "shoulder",
+    "espiar",
+    "ângulo",
+    "canto",
+    "quina",
+    "strafe"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "aula/movimentacao-e-peek",
+     "guia/mira"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Que peek usar",
+     "cols": [
+      "Peek",
+      "Para quê",
+      "Risco"
+     ],
+     "rows": [
+      [
+       "Inclinado (Q e E)",
+       "Ver e atirar mostrando cabeça e arma",
+       "Baixo"
+      ],
+      [
+       "Jiggle",
+       "Aparecer e voltar para puxar tiro ou informação",
+       "Baixo, se você voltar mesmo"
+      ],
+      [
+       "Fatiar",
+       "Abrir a sala um ângulo por vez",
+       "Médio, exige calma"
+      ],
+      [
+       "Aberto (wide)",
+       "Sair rápido quando você sabe que o outro recarrega ou olha para outro lado",
+       "Alto"
+      ]
+     ],
+     "status": "comunidade",
+     "why": "Cada um troca informação por exposição. Use o que mostra menos para o que você precisa saber."
+    },
+    {
+     "t": "list",
+     "title": "Regras que evitam a morte boba",
+     "items": [
+      "Quina à direita pede E; quina à esquerda pede Q.",
+      "O lado direito mostra menos corpo, porque a arma fica no ombro direito.",
+      "Fique um ou dois passos atrás da cobertura, não colado.",
+      "Não apareça duas vezes no mesmo lugar e na mesma altura.",
+      "Só abra o ângulo se houver para onde voltar."
+     ],
+     "status": "comunidade",
+     "why": "Repetir o mesmo ângulo deixa a mira do outro pronta à sua espera."
+    },
+    {
+     "t": "note",
+     "title": "Cobertura ou esconderijo",
+     "text": "Pedra e concreto param bala. Arbusto e cerca fina só escondem."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-peeking"
+     },
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "sup-comandos"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As teclas são oficiais. As técnicas são da comunidade."
+   }
+  },
+  {
+   "id": "guia/movimentacao",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Movimentação",
+   "subtitle": "Posturas, obstáculos e campo aberto",
+   "summary": "Correr, andar, agachar, deitar, escalar e atravessar sem virar alvo.",
+   "keywords": [
+    "movimentação",
+    "movimento",
+    "correr",
+    "andar",
+    "agachar",
+    "deitar",
+    "pular",
+    "escalar",
+    "vault",
+    "campo",
+    "aberto",
+    "crista",
+    "morro",
+    "drop",
+    "shot"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "aula/movimentacao-e-peek",
+     "guia/som"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Quando usar cada postura",
+     "cols": [
+      "Postura",
+      "Vantagem",
+      "Custo"
+     ],
+     "rows": [
+      [
+       "Correndo",
+       "Velocidade",
+       "Muito barulho e arma abaixada"
+      ],
+      [
+       "Andando",
+       "Pouco barulho",
+       "Lento"
+      ],
+      [
+       "Agachado",
+       "Tiro mais firme e alvo menor",
+       "Mais lento"
+      ],
+      [
+       "Deitado",
+       "Tiro firme e silhueta baixa",
+       "Quase não sai do lugar"
+      ]
+     ],
+     "status": "comunidade",
+     "why": "Velocidade, barulho e precisão não vêm juntos. A postura escolhe qual você quer."
+    },
+    {
+     "t": "steps",
+     "title": "Atravessar terreno",
+     "items": [
+      "Pare na borda da cobertura e olhe as janelas e cristas do outro lado.",
+      "Escolha a próxima cobertura antes de sair da atual.",
+      "Cruze o morro agachado, pelo ponto mais baixo e em diagonal, para não virar silhueta no céu.",
+      "Sem cobertura, use fumaça na direção da ameaça."
+     ],
+     "status": "comunidade",
+     "why": "O tempo em campo aberto é o que mata, não a distância total."
+    },
+    {
+     "t": "list",
+     "title": "Abaixar no meio da troca",
+     "items": [
+      "Funciona de perto, a até uns 15 m, porque tira a cabeça da rajada do outro.",
+      "Longe, só atrapalha a sua própria precisão. Fique parado e atire melhor."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Escalar",
+     "items": [
+      "Espaço perto do obstáculo escala.",
+      "Com Shift, você passa por cima em vez de subir.",
+      "Não funciona em todas as paredes."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-drop-shot-jiggle-peek"
+     },
+     {
+      "id": "sup-vault"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os comandos de escalar são oficiais, de 2018. O resto é da comunidade."
+   }
+  },
+  {
+   "id": "guia/som",
+   "type": "guide",
+   "area": "fundamentos",
+   "title": "Som e direção",
+   "subtitle": "Passos, tiros e portas",
+   "summary": "O que cada barulho revela e quanto o seu passo entrega.",
+   "keywords": [
+    "som",
+    "áudio",
+    "audio",
+    "passos",
+    "ouvir",
+    "barulho",
+    "direção",
+    "fone",
+    "tiro",
+    "porta",
+    "footstep"
+   ],
+   "data": {
+    "group": "combate",
+    "related": [
+     "guia/movimentacao"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "O que escutar",
+     "items": [
+      "Passos: direção, andar do prédio e tipo de piso.",
+      "Tiro seco e forte está perto; abafado e arrastado, longe.",
+      "Porta que você não abriu indica alguém ali.",
+      "Vidro, recarga e cura denunciam o momento de avançar."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "table",
+     "title": "Até onde se ouvia o passo em 2019",
+     "cols": [
+      "Movimento",
+      "Distância"
+     ],
+     "rows": [
+      [
+       "Correndo em pé ou agachado",
+       "58 m"
+      ],
+      [
+       "Trote em pé",
+       "57 m"
+      ],
+      [
+       "Agachado, sem correr",
+       "24 m"
+      ],
+      [
+       "Rastejando",
+       "23 m"
+      ],
+      [
+       "Andando, em pé ou agachado",
+       "21 m"
+      ],
+      [
+       "Rastejando devagar",
+       "15 m"
+      ]
+     ],
+     "status": "historico",
+     "note": "Teste de WackyJacky101. A 26.2 aumentou um pouco o volume dos passos e manteve o alcance, mas outros ajustes vieram depois. Leve a proporção, não o número."
+    },
+    {
+     "t": "list",
+     "title": "Para ouvir melhor",
+     "items": [
+      "Use fone estéreo.",
+      "Desligue a música nas configurações.",
+      "Se o surround virtual confundir a direção, volte ao estéreo.",
+      "No fim da partida, ande em vez de correr."
+     ],
+     "status": "comunidade"
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-audio"
+     },
+     {
+      "id": "passos-2019"
+     },
+     {
+      "id": "n6833"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os metros são de um teste de 14/01/2019. O resto é prática da comunidade."
+   }
+  }
+ ]
+}

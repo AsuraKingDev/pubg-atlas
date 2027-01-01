@@ -1,0 +1,1771 @@
+{
+ "id": "drops",
+ "version": 1,
+ "sources": [
+  {
+   "id": "paraquedas",
+   "title": "Parachute System",
+   "publisher": "KRAFTON / PUBG Support",
+   "url": "https://support.pubg.com/hc/en-us/articles/115004171393-Parachute-System"
+  },
+  {
+   "id": "video-queda",
+   "title": "How to LAND FIRST in PUBG PC (2026)",
+   "publisher": "dweebh, no YouTube",
+   "url": "https://www.youtube.com/watch?v=o-Sx7FPsKWU"
+  },
+  {
+   "id": "pcgamer-queda",
+   "title": "How to land as fast as possible (2017)",
+   "publisher": "PC Gamer",
+   "url": "https://www.pcgamer.com/pubg-how-to-land-fast-battlegrounds/"
+  },
+  {
+   "id": "dignitas-pouso",
+   "title": "Tips and Tricks for the Landing Phase",
+   "publisher": "Dignitas",
+   "url": "https://dignitas.gg/articles/blogs/pubg/11921/tips-and-tricks-for-the-landing-phase-in-pubg"
+  },
+  {
+   "id": "guia-salas",
+   "title": "Guia de salas secretas, em japonês (27/12/2026)",
+   "publisher": "Gaming Style",
+   "url": "https://gaming-st.com/pc-games/pubg-secret-room-key-locations/"
+  },
+  {
+   "id": "patch-42-1",
+   "title": "Patch Notes: Update 42.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10179"
+  },
+  {
+   "id": "patch-26-1",
+   "title": "Patch Notes: Update 26.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6717"
+  },
+  {
+   "id": "patch-41-2",
+   "title": "Patch Notes: Update 41.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10080"
+  },
+  {
+   "id": "patch-38-2",
+   "title": "Patch Notes: Update 38.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9356"
+  },
+  {
+   "id": "patch-39-2",
+   "title": "Patch Notes: Update 39.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9635"
+  },
+  {
+   "id": "gr-erangel",
+   "title": "Guia de Erangel (2022)",
+   "publisher": "GamesRadar+",
+   "url": "https://www.gamesradar.com/pubg-erangel-map-guide/"
+  },
+  {
+   "id": "gr-miramar",
+   "title": "Guia de Miramar (2022)",
+   "publisher": "GamesRadar+",
+   "url": "https://www.gamesradar.com/pubg-miramar-map-guide/"
+  },
+  {
+   "id": "redbull-erangel",
+   "title": "Onde os profissionais caíam em Erangel (2018)",
+   "publisher": "Red Bull",
+   "url": "https://www.redbull.com/gb-en/pubg-erangel-drop-locations-pro-guide"
+  },
+  {
+   "id": "patch-13-1",
+   "title": "Patch Notes: Update 13.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/1729"
+  }
+ ],
+ "entries": [
+  {
+   "id": "salas/erangel",
+   "type": "spots",
+   "area": "drops",
+   "title": "Salas secretas de Erangel",
+   "subtitle": "14 salas",
+   "summary": "Entradas subterrâneas em área aberta, fora das cidades. Precisam da chave de sala secreta.",
+   "keywords": [
+    "sala",
+    "salas",
+    "secreta",
+    "secretas",
+    "secret",
+    "room",
+    "chave",
+    "key",
+    "loot",
+    "raro",
+    "esconderijo",
+    "porão",
+    "ranqueada",
+    "Erangel"
+   ],
+   "data": {
+    "map": "erangel",
+    "kind": "salas",
+    "points": [
+     {
+      "x": 0.627,
+      "y": 0.079,
+      "name": "Costa norte, a noroeste de Stalber"
+     },
+     {
+      "x": 0.167,
+      "y": 0.22,
+      "name": "Sul de Zharki"
+     },
+     {
+      "x": 0.317,
+      "y": 0.268,
+      "name": "Morro a nordeste de Georgopol"
+     },
+     {
+      "x": 0.798,
+      "y": 0.253,
+      "name": "Costa leste, ao sul de Kameshki"
+     },
+     {
+      "x": 0.668,
+      "y": 0.418,
+      "name": "Norte de Shelter"
+     },
+     {
+      "x": 0.18,
+      "y": 0.432,
+      "name": "Sul do Hospital"
+     },
+     {
+      "x": 0.367,
+      "y": 0.457,
+      "name": "Entre Gatka e Pochinki"
+     },
+     {
+      "x": 0.57,
+      "y": 0.54,
+      "name": "Sudeste de Pochinki, a oeste de Farm"
+     },
+     {
+      "x": 0.333,
+      "y": 0.631,
+      "name": "Sudoeste de Pochinki"
+     },
+     {
+      "x": 0.152,
+      "y": 0.677,
+      "name": "Norte de Primorsk"
+     },
+     {
+      "x": 0.827,
+      "y": 0.599,
+      "name": "Sul de Mylta Power"
+     },
+     {
+      "x": 0.538,
+      "y": 0.724,
+      "name": "Norte da base militar"
+     },
+     {
+      "x": 0.404,
+      "y": 0.822,
+      "name": "Oeste da ilha Sosnovka"
+     },
+     {
+      "x": 0.693,
+      "y": 0.822,
+      "name": "Sudeste da ilha Sosnovka"
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como usar",
+     "items": [
+      "Ache a chave no loot do chão. Ela aparece em lugar aleatório: não existe ponto garantido.",
+      "Com a chave na mochila, vá até a sala mais próxima da sua rotação.",
+      "A entrada é uma tampa de madeira com um X vermelho no chão. Quebre com tiro ou arma branca para achar a escada.",
+      "Diante da porta, aperte F. A chave é consumida e a porta fica aberta.",
+      "Pegue o que precisa e saia logo: a porta aberta denuncia você."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Na ranqueada",
+     "text": "A atualização 42.1 levou as salas secretas para a ranqueada em Erangel, Miramar, Rondo e Taego."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "guia-salas"
+     },
+     {
+      "id": "patch-26-1"
+     },
+     {
+      "id": "patch-42-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-27",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Que as salas existem e abrem com chave é oficial. As posições não: a KRAFTON não publica o mapa delas. Vieram dos marcadores de um único guia, medidos por nós com margem de umas dezenas de metros, e não foram conferidas em partida."
+   }
+  },
+  {
+   "id": "salas/miramar",
+   "type": "spots",
+   "area": "drops",
+   "title": "Salas secretas de Miramar",
+   "subtitle": "15 salas",
+   "summary": "Minas abandonadas entre rochas e encostas. Precisam da chave de sala secreta.",
+   "keywords": [
+    "sala",
+    "salas",
+    "secreta",
+    "secretas",
+    "secret",
+    "room",
+    "chave",
+    "key",
+    "loot",
+    "raro",
+    "esconderijo",
+    "porão",
+    "ranqueada",
+    "Miramar"
+   ],
+   "data": {
+    "map": "miramar",
+    "kind": "salas",
+    "points": [
+     {
+      "x": 0.216,
+      "y": 0.202,
+      "name": "Sudoeste de La Cobrería"
+     },
+     {
+      "x": 0.4,
+      "y": 0.126,
+      "name": "Sudoeste de Oasis"
+     },
+     {
+      "x": 0.563,
+      "y": 0.174,
+      "name": "Nordeste de Water Treatment"
+     },
+     {
+      "x": 0.77,
+      "y": 0.237,
+      "name": "Norte de El Azahar"
+     },
+     {
+      "x": 0.169,
+      "y": 0.401,
+      "name": "Sul de El Pozo"
+     },
+     {
+      "x": 0.341,
+      "y": 0.302,
+      "name": "Noroeste de San Martín"
+     },
+     {
+      "x": 0.632,
+      "y": 0.39,
+      "name": "Oeste de Truck Stop"
+     },
+     {
+      "x": 0.469,
+      "y": 0.479,
+      "name": "Norte de Pecado"
+     },
+     {
+      "x": 0.755,
+      "y": 0.52,
+      "name": "Norte de Impala"
+     },
+     {
+      "x": 0.159,
+      "y": 0.65,
+      "name": "Encosta ao norte de Valle del Mar"
+     },
+     {
+      "x": 0.328,
+      "y": 0.612,
+      "name": "Norte de Chumacera"
+     },
+     {
+      "x": 0.542,
+      "y": 0.634,
+      "name": "Noroeste de Los Leones"
+     },
+     {
+      "x": 0.17,
+      "y": 0.889,
+      "name": "Prison, na ilha sul"
+     },
+     {
+      "x": 0.396,
+      "y": 0.811,
+      "name": "Estrada da costa, entre Valle del Mar e Resort"
+     },
+     {
+      "x": 0.643,
+      "y": 0.767,
+      "name": "Entre Resort e Puerto Paraíso"
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como usar",
+     "items": [
+      "Ache a chave no loot do chão. Ela aparece em lugar aleatório: não existe ponto garantido.",
+      "Com a chave na mochila, vá até a sala mais próxima da sua rotação.",
+      "A entrada fica camuflada na rocha e é fácil passar direto de carro.",
+      "Diante da porta, aperte F. A chave é consumida e a porta fica aberta.",
+      "Pegue o que precisa e saia logo: a porta aberta denuncia você."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Na ranqueada",
+     "text": "A atualização 42.1 levou as salas secretas para a ranqueada em Erangel, Miramar, Rondo e Taego."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "guia-salas"
+     },
+     {
+      "id": "patch-41-2"
+     },
+     {
+      "id": "patch-42-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-27",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Que as salas existem e abrem com chave é oficial. As posições não: a KRAFTON não publica o mapa delas. Vieram dos marcadores de um único guia, medidos por nós com margem de umas dezenas de metros, e não foram conferidas em partida."
+   }
+  },
+  {
+   "id": "salas/taego",
+   "type": "spots",
+   "area": "drops",
+   "title": "Salas secretas de Taego",
+   "subtitle": "15 salas",
+   "summary": "Portas trancadas dentro de construções. Precisam da chave de sala secreta.",
+   "keywords": [
+    "sala",
+    "salas",
+    "secreta",
+    "secretas",
+    "secret",
+    "room",
+    "chave",
+    "key",
+    "loot",
+    "raro",
+    "esconderijo",
+    "porão",
+    "ranqueada",
+    "Taego"
+   ],
+   "data": {
+    "map": "taego",
+    "kind": "salas",
+    "points": [
+     {
+      "x": 0.17,
+      "y": 0.143,
+      "name": "Noroeste de Wol Song"
+     },
+     {
+      "x": 0.314,
+      "y": 0.163,
+      "name": "Morro a leste de Wol Song"
+     },
+     {
+      "x": 0.438,
+      "y": 0.241,
+      "name": "Norte de Go Dok"
+     },
+     {
+      "x": 0.592,
+      "y": 0.209,
+      "name": "Oeste de Shipyard"
+     },
+     {
+      "x": 0.154,
+      "y": 0.33,
+      "name": "Sul de Hae Moo Sa"
+     },
+     {
+      "x": 0.846,
+      "y": 0.253,
+      "name": "Morro ao norte do Airport"
+     },
+     {
+      "x": 0.868,
+      "y": 0.411,
+      "name": "Sul do Airport"
+     },
+     {
+      "x": 0.124,
+      "y": 0.414,
+      "name": "Ilhota a sudoeste de Hae Moo Sa"
+     },
+     {
+      "x": 0.74,
+      "y": 0.473,
+      "name": "Morro ao norte de Kang Neung"
+     },
+     {
+      "x": 0.115,
+      "y": 0.644,
+      "name": "Sul de Ha Po"
+     },
+     {
+      "x": 0.542,
+      "y": 0.609,
+      "name": "Entre Ho San e Buk San Sa"
+     },
+     {
+      "x": 0.785,
+      "y": 0.682,
+      "name": "Nordeste de Oh Hyang"
+     },
+     {
+      "x": 0.296,
+      "y": 0.79,
+      "name": "Leste de Ho San Prison"
+     },
+     {
+      "x": 0.602,
+      "y": 0.786,
+      "name": "Sudoeste de Oh Hyang"
+     },
+     {
+      "x": 0.78,
+      "y": 0.88,
+      "name": "Sudeste do Hospital"
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como usar",
+     "items": [
+      "Ache a chave no loot do chão. Ela aparece em lugar aleatório: não existe ponto garantido.",
+      "Com a chave na mochila, vá até a sala mais próxima da sua rotação.",
+      "A maioria fica em morros e na borda do mapa, longe das cidades grandes.",
+      "Diante da porta, aperte F. A chave é consumida e a porta fica aberta.",
+      "Pegue o que precisa e saia logo: a porta aberta denuncia você."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Na ranqueada",
+     "text": "A atualização 42.1 levou as salas secretas para a ranqueada em Erangel, Miramar, Rondo e Taego."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "guia-salas"
+     },
+     {
+      "id": "patch-13-1"
+     },
+     {
+      "id": "patch-42-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-27",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Que as salas existem e abrem com chave é oficial. As posições não: a KRAFTON não publica o mapa delas. Vieram dos marcadores de um único guia, medidos por nós com margem de umas dezenas de metros, e não foram conferidas em partida."
+   }
+  },
+  {
+   "id": "salas/rondo",
+   "type": "spots",
+   "area": "drops",
+   "title": "Salas secretas de Rondo",
+   "subtitle": "15 salas",
+   "summary": "Uma área trancada com quatro portas. Precisam da chave de sala secreta.",
+   "keywords": [
+    "sala",
+    "salas",
+    "secreta",
+    "secretas",
+    "secret",
+    "room",
+    "chave",
+    "key",
+    "loot",
+    "raro",
+    "esconderijo",
+    "porão",
+    "ranqueada",
+    "Rondo"
+   ],
+   "data": {
+    "map": "rondo",
+    "kind": "salas",
+    "points": [
+     {
+      "x": 0.18,
+      "y": 0.164,
+      "name": "Norte de Bei Li"
+     },
+     {
+      "x": 0.372,
+      "y": 0.112,
+      "name": "Entre Nan Chuan e Rai An"
+     },
+     {
+      "x": 0.712,
+      "y": 0.108,
+      "name": "Norte de Mu Ho Pan"
+     },
+     {
+      "x": 0.175,
+      "y": 0.397,
+      "name": "Ponta oeste de Jao Tin"
+     },
+     {
+      "x": 0.464,
+      "y": 0.324,
+      "name": "Leste do Stadium"
+     },
+     {
+      "x": 0.618,
+      "y": 0.251,
+      "name": "Morro na margem do rio, a sudoeste de Mu Ho Pan"
+     },
+     {
+      "x": 0.863,
+      "y": 0.334,
+      "name": "Sul de Hemay Town"
+     },
+     {
+      "x": 0.571,
+      "y": 0.537,
+      "name": "Sul da NEOX Factory"
+     },
+     {
+      "x": 0.812,
+      "y": 0.522,
+      "name": "Sul de Mey Ran"
+     },
+     {
+      "x": 0.177,
+      "y": 0.587,
+      "name": "Leste de Fong Tun"
+     },
+     {
+      "x": 0.37,
+      "y": 0.63,
+      "name": "Sul de Yu Lin"
+     },
+     {
+      "x": 0.699,
+      "y": 0.745,
+      "name": "Sudeste de Dan Ching"
+     },
+     {
+      "x": 0.154,
+      "y": 0.797,
+      "name": "Norte de Long Ho"
+     },
+     {
+      "x": 0.413,
+      "y": 0.857,
+      "name": "Leste de Rin Jiang"
+     },
+     {
+      "x": 0.605,
+      "y": 0.907,
+      "name": "Tin Long Garden"
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como usar",
+     "items": [
+      "Ache a chave no loot do chão. Ela aparece em lugar aleatório: não existe ponto garantido.",
+      "Com a chave na mochila, vá até a sala mais próxima da sua rotação.",
+      "Abrir uma das quatro portas destranca todas, então alguém pode entrar por outro lado. A 39.2 aumentou armas, acessórios e granadas dentro delas.",
+      "Diante da porta, aperte F. A chave é consumida e a porta fica aberta.",
+      "Pegue o que precisa e saia logo: a porta aberta denuncia você."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Na ranqueada",
+     "text": "A atualização 42.1 levou as salas secretas para a ranqueada em Erangel, Miramar, Rondo e Taego."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "guia-salas"
+     },
+     {
+      "id": "patch-38-2"
+     },
+     {
+      "id": "patch-39-2"
+     },
+     {
+      "id": "patch-42-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-27",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Que as salas existem e abrem com chave é oficial. As posições não: a KRAFTON não publica o mapa delas. Vieram dos marcadores de um único guia, medidos por nós com margem de umas dezenas de metros, e não foram conferidas em partida."
+   }
+  },
+  {
+   "id": "construcoes/erangel",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Erangel",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Erangel",
+    "Georgopol, lado norte",
+    "Yasnaya Polyana",
+    "Sosnovka Military Base",
+    "Novorepnoye",
+    "Hospital e Georgopol sul",
+    "School",
+    "Pochinki",
+    "Primorsk",
+    "Boatyard",
+    "Mylta Power"
+   ],
+   "data": {
+    "map": "erangel",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.2139,
+      "y": 0.2585,
+      "name": "Georgopol, lado norte",
+      "score": 100
+     },
+     {
+      "x": 0.6587,
+      "y": 0.2886,
+      "name": "Yasnaya Polyana",
+      "score": 89
+     },
+     {
+      "x": 0.5488,
+      "y": 0.7739,
+      "name": "Sosnovka Military Base",
+      "score": 73
+     },
+     {
+      "x": 0.7439,
+      "y": 0.7395,
+      "name": "Novorepnoye",
+      "score": 66
+     },
+     {
+      "x": 0.1904,
+      "y": 0.3647,
+      "name": "Hospital e Georgopol sul",
+      "score": 53
+     },
+     {
+      "x": 0.5198,
+      "y": 0.3896,
+      "name": "School",
+      "score": 50
+     },
+     {
+      "x": 0.437,
+      "y": 0.5022,
+      "name": "Pochinki",
+      "score": 49
+     },
+     {
+      "x": 0.1953,
+      "y": 0.7456,
+      "name": "Primorsk",
+      "score": 46
+     },
+     {
+      "x": 0.4187,
+      "y": 0.375,
+      "name": "Boatyard",
+      "score": 43
+     },
+     {
+      "x": 0.873,
+      "y": 0.5271,
+      "name": "Mylta Power",
+      "score": 42
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "construcoes/miramar",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Miramar",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Miramar",
+    "Campo Militar",
+    "Los Leones, centro",
+    "El Pozo",
+    "La Cobrería",
+    "Water Treatment",
+    "Chumacera",
+    "Alcántara",
+    "San Martín",
+    "Los Leones, sul",
+    "Oasis"
+   ],
+   "data": {
+    "map": "miramar",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.7266,
+      "y": 0.0815,
+      "name": "Campo Militar",
+      "score": 100
+     },
+     {
+      "x": 0.575,
+      "y": 0.6875,
+      "name": "Los Leones, centro",
+      "score": 78
+     },
+     {
+      "x": 0.21,
+      "y": 0.3513,
+      "name": "El Pozo",
+      "score": 72
+     },
+     {
+      "x": 0.3127,
+      "y": 0.1641,
+      "name": "La Cobrería",
+      "score": 65
+     },
+     {
+      "x": 0.5198,
+      "y": 0.2231,
+      "name": "Water Treatment",
+      "score": 60
+     },
+     {
+      "x": 0.3225,
+      "y": 0.6545,
+      "name": "Chumacera",
+      "score": 60
+     },
+     {
+      "x": 0.1003,
+      "y": 0.2688,
+      "name": "Alcántara",
+      "score": 53
+     },
+     {
+      "x": 0.4722,
+      "y": 0.3596,
+      "name": "San Martín",
+      "score": 52
+     },
+     {
+      "x": 0.5503,
+      "y": 0.7363,
+      "name": "Los Leones, sul",
+      "score": 50
+     },
+     {
+      "x": 0.4463,
+      "y": 0.073,
+      "name": "Oasis",
+      "score": 47
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "construcoes/taego",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Taego",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Taego",
+    "Shipyard",
+    "Go Dok",
+    "Airport",
+    "Ho San",
+    "Terminal",
+    "Shipyard, lado oeste",
+    "Palace",
+    "Hospital",
+    "Ha Po",
+    "Ho San Prison"
+   ],
+   "data": {
+    "map": "taego",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.7412,
+      "y": 0.1787,
+      "name": "Shipyard",
+      "score": 100
+     },
+     {
+      "x": 0.3071,
+      "y": 0.3074,
+      "name": "Go Dok",
+      "score": 43
+     },
+     {
+      "x": 0.8796,
+      "y": 0.3821,
+      "name": "Airport",
+      "score": 40
+     },
+     {
+      "x": 0.4192,
+      "y": 0.6265,
+      "name": "Ho San",
+      "score": 40
+     },
+     {
+      "x": 0.5642,
+      "y": 0.439,
+      "name": "Terminal",
+      "score": 39
+     },
+     {
+      "x": 0.6348,
+      "y": 0.1633,
+      "name": "Shipyard, lado oeste",
+      "score": 31
+     },
+     {
+      "x": 0.3701,
+      "y": 0.4453,
+      "name": "Palace",
+      "score": 30
+     },
+     {
+      "x": 0.676,
+      "y": 0.8286,
+      "name": "Hospital",
+      "score": 25
+     },
+     {
+      "x": 0.0769,
+      "y": 0.5537,
+      "name": "Ha Po",
+      "score": 24
+     },
+     {
+      "x": 0.22,
+      "y": 0.7063,
+      "name": "Ho San Prison",
+      "score": 23
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "construcoes/rondo",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Rondo",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Rondo",
+    "NEOX Factory",
+    "Stadium",
+    "Tin Long Garden",
+    "Jao Tin",
+    "Jadena City",
+    "Hung Shan",
+    "Yu Lin",
+    "Hemay Town",
+    "Rin Jiang",
+    "Fong Tun"
+   ],
+   "data": {
+    "map": "rondo",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.5862,
+      "y": 0.4487,
+      "name": "NEOX Factory",
+      "score": 100
+     },
+     {
+      "x": 0.3442,
+      "y": 0.3047,
+      "name": "Stadium",
+      "score": 99
+     },
+     {
+      "x": 0.5994,
+      "y": 0.8889,
+      "name": "Tin Long Garden",
+      "score": 74
+     },
+     {
+      "x": 0.2058,
+      "y": 0.4211,
+      "name": "Jao Tin",
+      "score": 67
+     },
+     {
+      "x": 0.876,
+      "y": 0.7104,
+      "name": "Jadena City",
+      "score": 64
+     },
+     {
+      "x": 0.4404,
+      "y": 0.792,
+      "name": "Hung Shan",
+      "score": 53
+     },
+     {
+      "x": 0.3711,
+      "y": 0.5427,
+      "name": "Yu Lin",
+      "score": 43
+     },
+     {
+      "x": 0.8535,
+      "y": 0.1814,
+      "name": "Hemay Town",
+      "score": 42
+     },
+     {
+      "x": 0.3123,
+      "y": 0.8518,
+      "name": "Rin Jiang",
+      "score": 40
+     },
+     {
+      "x": 0.1204,
+      "y": 0.6306,
+      "name": "Fong Tun",
+      "score": 40
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "construcoes/vikendi",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Vikendi",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Vikendi",
+    "Dinoland",
+    "Deka Mesto",
+    "Cosmodrome",
+    "Laveni",
+    "Winery",
+    "Train Station",
+    "Lumber Yard",
+    "Kranik",
+    "Observatory",
+    "Naros"
+   ],
+   "data": {
+    "map": "vikendi",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.2344,
+      "y": 0.4102,
+      "name": "Dinoland",
+      "score": 100
+     },
+     {
+      "x": 0.4736,
+      "y": 0.666,
+      "name": "Deka Mesto",
+      "score": 83
+     },
+     {
+      "x": 0.7471,
+      "y": 0.146,
+      "name": "Cosmodrome",
+      "score": 76
+     },
+     {
+      "x": 0.6482,
+      "y": 0.3118,
+      "name": "Laveni",
+      "score": 67
+     },
+     {
+      "x": 0.3818,
+      "y": 0.8137,
+      "name": "Winery",
+      "score": 61
+     },
+     {
+      "x": 0.604,
+      "y": 0.4836,
+      "name": "Train Station",
+      "score": 58
+     },
+     {
+      "x": 0.3162,
+      "y": 0.5317,
+      "name": "Lumber Yard",
+      "score": 55
+     },
+     {
+      "x": 0.7212,
+      "y": 0.8027,
+      "name": "Kranik",
+      "score": 53
+     },
+     {
+      "x": 0.4531,
+      "y": 0.1587,
+      "name": "Observatory",
+      "score": 47
+     },
+     {
+      "x": 0.4143,
+      "y": 0.3459,
+      "name": "Naros",
+      "score": 45
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "construcoes/sanhok",
+   "type": "spots",
+   "area": "drops",
+   "title": "Onde há mais construções em Sanhok",
+   "subtitle": "10 áreas",
+   "summary": "As áreas de 400 × 400 m com mais telhado na imagem oficial. Mais construção costuma dar mais lugares para lootear.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "lugar",
+    "pousar",
+    "cair",
+    "prédio",
+    "casas",
+    "cidade",
+    "construção",
+    "rico",
+    "Sanhok",
+    "Sahmee",
+    "Bootcamp",
+    "Pai Nan",
+    "Ha Tinh",
+    "Khao e Tat Mok",
+    "Kampong",
+    "Ruins",
+    "Paradise Resort",
+    "Docks",
+    "Camp Bravo"
+   ],
+   "data": {
+    "map": "sanhok",
+    "kind": "construcoes",
+    "areaM": 400,
+    "points": [
+     {
+      "x": 0.3289,
+      "y": 0.8494,
+      "name": "Sahmee",
+      "score": 100
+     },
+     {
+      "x": 0.5132,
+      "y": 0.4695,
+      "name": "Bootcamp",
+      "score": 83
+     },
+     {
+      "x": 0.4783,
+      "y": 0.6936,
+      "name": "Pai Nan",
+      "score": 79
+     },
+     {
+      "x": 0.3025,
+      "y": 0.2666,
+      "name": "Ha Tinh",
+      "score": 72
+     },
+     {
+      "x": 0.5601,
+      "y": 0.2021,
+      "name": "Khao e Tat Mok",
+      "score": 72
+     },
+     {
+      "x": 0.833,
+      "y": 0.7009,
+      "name": "Kampong",
+      "score": 68
+     },
+     {
+      "x": 0.2686,
+      "y": 0.6729,
+      "name": "Ruins",
+      "score": 66
+     },
+     {
+      "x": 0.6482,
+      "y": 0.3328,
+      "name": "Paradise Resort",
+      "score": 59
+     },
+     {
+      "x": 0.7734,
+      "y": 0.8679,
+      "name": "Docks",
+      "score": 58
+     },
+     {
+      "x": 0.8191,
+      "y": 0.4165,
+      "name": "Camp Bravo",
+      "score": 53
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "note",
+     "title": "O que este número não diz",
+     "text": "Ele compara área de telhado, não itens. Um galpão grande conta mais que uma casa cheia de cômodos, e o nível do loot não aparece aqui."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "api-assets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Medição do Atlas: contamos os pixels com cor de telhado na imagem oficial e somamos por quadrado de 400 m. O índice 100 é a área mais construída do mapa. A KRAFTON não publica quantidade de loot por local. A imagem pode ser anterior a reformas recentes no mapa."
+   }
+  },
+  {
+   "id": "fama/erangel",
+   "type": "spots",
+   "area": "drops",
+   "title": "Fama de loot em Erangel",
+   "subtitle": "6 locais",
+   "summary": "Locais que guias e jogadores apontam como ricos, com o risco de cada um.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "melhores",
+    "locais",
+    "lugar",
+    "pousar",
+    "cair",
+    "drop",
+    "hot",
+    "disputado",
+    "arma",
+    "risco",
+    "Erangel",
+    "Sosnovka Military Base",
+    "School",
+    "Novorepnoye",
+    "Georgopol",
+    "Quarry",
+    "Mylta"
+   ],
+   "data": {
+    "map": "erangel",
+    "kind": "fama",
+    "points": [
+     {
+      "x": 0.5495,
+      "y": 0.8059,
+      "name": "Sosnovka Military Base",
+      "note": "Risco alto. Armas e coletes raros, mas difícil de sair da ilha."
+     },
+     {
+      "x": 0.5134,
+      "y": 0.4078,
+      "name": "School",
+      "note": "Risco alto. Boa chance de equipamento e briga imediata."
+     },
+     {
+      "x": 0.7503,
+      "y": 0.7473,
+      "name": "Novorepnoye",
+      "note": "Risco alto. Muitos prédios, contêineres, carros e barcos."
+     },
+     {
+      "x": 0.2259,
+      "y": 0.3114,
+      "name": "Georgopol",
+      "note": "Risco médio a alto. Citada por profissionais em 2018 pelo loot e pela quantidade de prédios. Reformada em 2023."
+     },
+     {
+      "x": 0.2131,
+      "y": 0.663,
+      "name": "Quarry",
+      "note": "Risco médio. Chance razoável de itens raros em prédios isolados."
+     },
+     {
+      "x": 0.7527,
+      "y": 0.5733,
+      "name": "Mylta",
+      "note": "Citada como tranquila e suficiente para um squad. Reformada em 2023."
+     }
+    ]
+   },
+   "body": [],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "gr-erangel"
+     },
+     {
+      "id": "redbull-erangel"
+     },
+     {
+      "id": "patch-26-1"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2022-01-10",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Opinião de guias antigos, não medição. O loot do jogo mudou várias vezes desde então."
+   }
+  },
+  {
+   "id": "fama/miramar",
+   "type": "spots",
+   "area": "drops",
+   "title": "Fama de loot em Miramar",
+   "subtitle": "5 locais",
+   "summary": "Locais que guias e jogadores apontam como ricos, com o risco de cada um.",
+   "keywords": [
+    "loot",
+    "melhor",
+    "melhores",
+    "locais",
+    "lugar",
+    "pousar",
+    "cair",
+    "drop",
+    "hot",
+    "disputado",
+    "arma",
+    "risco",
+    "Miramar",
+    "Los Leones",
+    "El Pozo",
+    "Hacienda del Patrón",
+    "Water Treatment",
+    "Pecado"
+   ],
+   "data": {
+    "map": "miramar",
+    "kind": "fama",
+    "points": [
+     {
+      "x": 0.5855,
+      "y": 0.6551,
+      "name": "Los Leones",
+      "note": "Muito loot e muita gente. O tamanho permite evitar briga cedo."
+     },
+     {
+      "x": 0.2112,
+      "y": 0.3468,
+      "name": "El Pozo",
+      "note": "Muito loot e veículos. Arriscado quando está perto da rota."
+     },
+     {
+      "x": 0.5342,
+      "y": 0.3608,
+      "name": "Hacienda del Patrón",
+      "note": "Pequena e muito rica, por isso disputada."
+     },
+     {
+      "x": 0.5269,
+      "y": 0.2558,
+      "name": "Water Treatment",
+      "note": "Muito loot no meio dos canos, com pouca cobertura."
+     },
+     {
+      "x": 0.4548,
+      "y": 0.5281,
+      "name": "Pecado",
+      "note": "Briga garantida. Serve mais para treinar combate do que para lootear."
+     }
+    ]
+   },
+   "body": [],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "gr-miramar"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2022-08-05",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Opinião de guias antigos, não medição. O loot do jogo mudou várias vezes desde então."
+   }
+  },
+  {
+   "id": "aula/cair-mais-rapido",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Cair mais rápido",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "Quando sair do avião, a que velocidade cair e o que fazer com o paraquedas aberto.",
+   "keywords": [
+    "cair",
+    "queda",
+    "rápido",
+    "pular",
+    "pulo",
+    "salto",
+    "saltar",
+    "avião",
+    "paraquedas",
+    "parachute",
+    "descer",
+    "chão",
+    "solo",
+    "primeiro",
+    "pousar",
+    "drop",
+    "velocidade",
+    "mergulho",
+    "shift"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Chegar primeiro é chegar armado antes do rival. Os números abaixo vêm de um jogador que analisou mais de 30 saltos no PC. Os comandos vêm do suporte oficial."
+    },
+    {
+     "t": "steps",
+     "title": "O salto, passo a passo",
+     "items": [
+      "No saguão, escolha o ponto exato: uma porta ou janela, não só a cidade.",
+      "Saia do avião a 700–750 m do destino. No mapa, use os quadrados de 100 m para estimar.",
+      "Aponte o nariz do personagem para o destino e mexa o mínimo possível. Mantenha 200–210 km/h.",
+      "A 100–150 m do destino, na horizontal, segure Shift para mergulhar reto.",
+      "Chegue a pelo menos 230 km/h antes de o paraquedas abrir sozinho. O máximo citado é 234 km/h.",
+      "Com o paraquedas aberto, continue segurando Shift e voe reto. O máximo é 54 km/h, e curvas freiam bastante.",
+      "Já perto do chão, aperte F para cortar o paraquedas e ganhar o último instante."
+     ],
+     "why": "Cair a pique é mais rápido que planar. Sair do avião perto do destino gasta menos tempo com o paraquedas aberto."
+    },
+    {
+     "t": "note",
+     "title": "O relevo muda a hora do paraquedas",
+     "text": "No plano ele abre a cerca de 250 m. Passar por cima de morro ou prédio faz abrir antes e custa tempo. Prefira mergulhar sobre terreno baixo."
+    },
+    {
+     "t": "list",
+     "title": "Comandos oficiais",
+     "items": [
+      "Shift em queda livre: mergulho na velocidade máxima, reto para baixo.",
+      "Shift com o paraquedas aberto: desce mais rápido.",
+      "Ctrl esquerdo com o paraquedas aberto: plana para ir mais longe.",
+      "F perto do chão: corta o paraquedas. Cortar alto demais causa dano, e pousar rápido demais faz o personagem rolar."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Escolha uma única porta e caia nela em cinco partidas seguidas.",
+      "Anote a distância da saída e a velocidade quando o paraquedas abriu.",
+      "Mude só uma coisa por vez: primeiro a distância, depois a hora do Shift.",
+      "Use a anotação desta página para comparar."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "A rota passa em cima do seu destino. Quando sair?",
+     "options": [
+      "Exatamente em cima",
+      "Uns 700 a 750 m antes",
+      "Assim que o avião entrar no mapa"
+     ],
+     "answer": 1,
+     "why": "Essa foi a faixa mais rápida nos saltos medidos. Em cima do destino você perde velocidade corrigindo a posição."
+    },
+    {
+     "t": "quiz",
+     "q": "O que mais atrasa você com o paraquedas aberto?",
+     "options": [
+      "Segurar Shift",
+      "Ficar virando para os lados",
+      "Voar reto"
+     ],
+     "answer": 1,
+     "why": "Curvas derrubam a velocidade. Alinhe antes e só corrija se precisar."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "video-queda"
+     },
+     {
+      "id": "paraquedas"
+     },
+     {
+      "id": "pcgamer-queda"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Distâncias e velocidades são de um criador, com amostra própria de mais de 30 saltos; lemos a transcrição automática, não o vídeo quadro a quadro. Guias antigos dão outros números: em 2017 a PC Gamer indicava mergulhar a 50 m. A página oficial dos comandos é de julho de 2020. Teste no seu jogo."
+   }
+  },
+  {
+   "id": "aula/pulos-estrategicos",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Pulos estratégicos",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "Que salto usar conforme a rota do avião, a distância e a disputa.",
+   "keywords": [
+    "pulo",
+    "pulos",
+    "estratégico",
+    "estratégicos",
+    "estratégia",
+    "salto",
+    "avião",
+    "rota",
+    "longe",
+    "carro",
+    "planar",
+    "hot",
+    "drop",
+    "disputado",
+    "squad",
+    "seguir",
+    "cair",
+    "pousar",
+    "paraquedas"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 2
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "O melhor salto depende de onde a rota passa. Escolha o plano antes de o avião decolar e tenha um segundo destino."
+    },
+    {
+     "t": "list",
+     "title": "Conforme a rota",
+     "items": [
+      "Destino perto da rota, disputado: use o salto rápido, com saída a 700–750 m e mergulho no final.",
+      "Destino longe, mas alcançável: caia planando desde o começo, em ângulo aberto, sem mergulhar. Você chega mais longe e mais tarde.",
+      "Destino longe demais: caia perto de uma estrada, pegue um carro e siga por terra. Costuma ser mais rápido que planar.",
+      "Partida tranquila: afaste-se da rota ou espere o fim dela, onde costuma cair menos gente."
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Se outro squad vier junto",
+     "items": [
+      "Em queda livre, segure Alt e olhe em volta para contar quantos vêm.",
+      "Se alguém está claramente na frente, troque para o prédio vizinho antes de abrir o paraquedas.",
+      "Fique perto do time: longe o bastante para lootear, perto o bastante para ajudar.",
+      "Pegue a primeira arma e só depois procure a boa."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Seguir um colega",
+     "text": "O jogo permite seguir o salto de um colega. Isso junta o time, mas você copia o ângulo dele e não cai no seu próprio ponto. Em lugar disputado, cada um deve mirar a própria porta."
+    },
+    {
+     "t": "list",
+     "title": "Onde pôr os pés",
+     "items": [
+      "Telhado só vale se der acesso ao loot. Sem isso, você perde tempo descendo.",
+      "Em morro, pouse acompanhando a inclinação.",
+      "Não encoste em prédio ou árvore: a colisão corta o paraquedas na hora."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "A cidade que você quer está muito longe da rota. Qual a melhor opção?",
+     "options": [
+      "Abrir o paraquedas cedo e torcer",
+      "Cair perto de uma estrada e ir de carro",
+      "Mergulhar com Shift desde o avião"
+     ],
+     "answer": 1,
+     "why": "De carro você costuma chegar antes de quem planou, e ainda fica com o veículo."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "video-queda"
+     },
+     {
+      "id": "dignitas-pouso"
+     },
+     {
+      "id": "paraquedas"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Conselhos de jogadores, não regras do jogo. O guia da Dignitas é antigo e não informa a versão. O comando de seguir colega e o corte por colisão são da página oficial, de julho de 2020."
+   }
+  }
+ ]
+}

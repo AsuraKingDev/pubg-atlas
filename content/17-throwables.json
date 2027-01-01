@@ -1,0 +1,646 @@
+{
+ "id": "arremessaveis",
+ "version": 1,
+ "entries": [
+  {
+   "id": "arma/frag-grenade",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "Frag Grenade",
+   "subtitle": "Granada de fragmentação",
+   "summary": "Mata quem se esconde atrás de cobertura. Pode ser cozida.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "fragmentação",
+    "frag",
+    "explosivo",
+    "dano",
+    "cozinhar",
+    "cook"
+   ],
+   "data": {
+    "curve": [
+     [
+      0,
+      500
+     ],
+     [
+      3.5,
+      100
+     ],
+     [
+      8.5,
+      50
+     ],
+     [
+      10,
+      5
+     ]
+    ],
+    "radius": 10,
+    "kill": 3.5,
+    "fuse": "5 s, dá para cozinhar",
+    "effect": "Dano em área",
+    "weight": 27
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como usar",
+     "items": [
+      "Puxe o pino, conte um ou dois segundos e jogue. Assim ela explode perto da hora em que cai e o inimigo não tem tempo de sair.",
+      "Atrás de pedra ou muro, mire para cair do lado do inimigo, não na frente da cobertura.",
+      "Embaixo de carro ou escada, role a granada em vez de jogar por cima.",
+      "Em sala pequena, lembre que ela quica: a parede devolve para você."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Regras confirmadas",
+     "items": [
+      "O cronômetro que aparece ao cozinhar conta 5 segundos (17.2). Ele não existe na ranqueada nem em esports.",
+      "Destrói terreno em mapas que têm essa mecânica.",
+      "A explosão abre a fumaça por alguns instantes (42.1)."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Os raios batem com a fonte oficial",
+     "text": "Em 2018, em uma nota da versão de console, a KRAFTON publicou três faixas para a frag: letal até 3,5 m, moderada até 8,5 m e leve até 10 m. A curva da comunidade na 44.2 muda exatamente nesses pontos."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-granadas"
+     },
+     {
+      "id": "n1733"
+     },
+     {
+      "id": "n1713"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "my-throwables-utility"
+     },
+     {
+      "id": "psu-6-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Dano máximo contra alvo em pé, exposto e sem colete, medido pela comunidade na 44.2. Deitar ou ficar atrás de cobertura reduz o dano."
+   }
+  },
+  {
+   "id": "arma/smoke-grenade",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "Smoke Grenade",
+   "subtitle": "Granada de fumaça",
+   "summary": "Não causa dano. Corta a visão para reviver, atravessar e recuar.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "fumaça",
+    "smoke",
+    "cobertura",
+    "reviver",
+    "visão"
+   ],
+   "data": {
+    "curve": null,
+    "radius": null,
+    "kill": null,
+    "fuse": "Não confirmado",
+    "effect": "Bloqueia a visão",
+    "weight": 14
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Quando usar",
+     "items": [
+      "Para reviver: jogue entre o caído e o inimigo, não em cima do caído. Espere fechar antes de encostar.",
+      "Para atravessar campo aberto: jogue na direção da ameaça e corra atrás da cortina.",
+      "Para travessia longa: jogue a segunda antes de a primeira sumir.",
+      "Para confundir: uma fumaça onde você não está também chama tiro."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Regras confirmadas",
+     "items": [
+      "Desde a 42.1, explosões e veículos abrem buracos na fumaça. Ela volta a fechar se ainda estiver ativa.",
+      "Vale para a granada e para galões de gasolina que soltam fumaça.",
+      "A tempestade de areia de Miramar apaga a fumaça (25.1)."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Fumaça não é parede",
+     "text": "Ela esconde, mas não segura bala. Quem viu você entrar pode atirar no meio."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "n6548"
+     },
+     {
+      "id": "n1733"
+     },
+     {
+      "id": "my-throwables-utility"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O Atlas não achou, em fonte confiável, a duração total nem o tamanho da nuvem. Os guias consultados não trazem o número ou divergem."
+   }
+  },
+  {
+   "id": "arma/stun-grenade",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "Stun Grenade",
+   "subtitle": "Granada de atordoamento",
+   "summary": "Cega e ensurdece quem olha para ela. Serve para entrar em sala.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "atordoamento",
+    "flash",
+    "flashbang",
+    "cega",
+    "luz"
+   ],
+   "data": {
+    "curve": null,
+    "radius": 20,
+    "kill": null,
+    "fuse": "2,5 s, dá para cozinhar",
+    "effect": "Cega e ensurdece",
+    "weight": 12
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como entrar em uma sala",
+     "items": [
+      "Avise o time para desviar o olhar.",
+      "Cozinhe por um instante e jogue pela porta ou janela.",
+      "Entre assim que ela estourar, já com a mira na altura da cabeça."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Regras confirmadas",
+     "items": [
+      "O tempo para cozinhar é de 2,5 segundos (17.2).",
+      "Desde a 43.1, conta para onde a câmera aponta e também para onde o corpo está virado."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Efeito publicado em 2018",
+     "cols": [
+      "Situação",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Alcance máximo",
+       "20 m"
+      ],
+      [
+       "Efeito direto",
+       "Alvo com a granada dentro de 100° da visão"
+      ],
+      [
+       "Cegueira mais longa",
+       "5,5 s"
+      ],
+      [
+       "Cegueira a 20 m",
+       "1 s"
+      ],
+      [
+       "Efeito indireto",
+       "Até 5,5 m"
+      ]
+     ],
+     "status": "historico",
+     "note": "Vem de uma nota da versão de console. A 43.1 mudou a regra de direção, então trate como referência."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-granadas"
+     },
+     {
+      "id": "n1713"
+     },
+     {
+      "id": "n11057"
+     },
+     {
+      "id": "n1733"
+     },
+     {
+      "id": "my-throwables-utility"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os 20 m de alcance aparecem na nota oficial de 2018, de console, e na base da comunidade para a 44.2."
+   }
+  },
+  {
+   "id": "arma/molotov-cocktail",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "Molotov Cocktail",
+   "subtitle": "Bomba incendiária",
+   "summary": "Fecha uma área com fogo. Tira o inimigo do canto.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "molotov",
+    "fogo",
+    "queimar",
+    "incêndio"
+   ],
+   "data": {
+    "curve": null,
+    "radius": null,
+    "kill": null,
+    "fuse": "Estoura no impacto",
+    "effect": "Fogo no chão",
+    "weight": 16
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Dano",
+     "cols": [
+      "Onde pega",
+      "Dano"
+     ],
+     "rows": [
+      [
+       "Impacto direto, até 1 m",
+       "20"
+      ],
+      [
+       "Dentro do fogo",
+       "10 por pulso"
+      ],
+      [
+       "Fogo que se espalhou",
+       "4 por pulso, por até 10 s"
+      ],
+      [
+       "Depois de sair",
+       "Continua queimando por 4 s"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "A fonte não garante quantos pulsos acontecem por segundo, então o Atlas não converte para dano por segundo."
+    },
+    {
+     "t": "list",
+     "title": "Quando usar",
+     "items": [
+      "No canto que você não consegue abrir sem se expor.",
+      "Em porta ou escada, para atrasar quem vem.",
+      "Sobre um inimigo derrubado, para impedir o resgate.",
+      "Nunca na sala em que você pretende entrar em seguida."
+     ],
+     "status": "comunidade"
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-granadas"
+     },
+     {
+      "id": "n6548"
+     },
+     {
+      "id": "n1733"
+     },
+     {
+      "id": "my-throwables-utility"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A tempestade de areia de Miramar apaga o fogo (nota oficial da 25.1)."
+   }
+  },
+  {
+   "id": "arma/sticky-bomb",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "Sticky Bomb",
+   "subtitle": "Bomba adesiva",
+   "summary": "Gruda onde bate e abre paredes destrutíveis.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "adesiva",
+    "grudar",
+    "parede",
+    "karakin",
+    "demolição"
+   ],
+   "data": {
+    "curve": [
+     [
+      0,
+      300
+     ],
+     [
+      4,
+      3
+     ]
+    ],
+    "radius": 4,
+    "kill": 2.69,
+    "fuse": "3 s depois de grudar",
+    "effect": "Dano em área e brecha",
+    "weight": null
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "O dano contra pessoas cai depressa: a 3 m já não mata um alvo com vida cheia. O valor dela está em abrir caminho em construções destrutíveis."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-granadas"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Dano máximo contra alvo em pé, exposto e sem colete, medido pela comunidade na 44.2. Deitar ou ficar atrás de cobertura reduz o dano."
+   }
+  },
+  {
+   "id": "arma/c4",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "C4",
+   "subtitle": "Explosivo plantado",
+   "summary": "A maior explosão do jogo. Demora, apita e pode ser desarmada.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "c4",
+    "explosivo",
+    "plantar",
+    "demolição",
+    "bomba"
+   ],
+   "data": {
+    "curve": [
+     [
+      0,
+      1337
+     ],
+     [
+      10,
+      100
+     ],
+     [
+      15,
+      75
+     ],
+     [
+      25,
+      13
+     ]
+    ],
+    "radius": 25,
+    "kill": 10,
+    "fuse": "≈16 s depois de plantar",
+    "effect": "Dano em área",
+    "weight": null
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Mudou bastante em 2025",
+     "items": [
+      "Não é mais arremessada nem gruda: você planta no chão ou na superfície, em cerca de 4 segundos (35.2).",
+      "Se você se mexer, o plantio cancela (35.2).",
+      "Não funciona dentro de veículo (35.2).",
+      "O apito ficou mais alto e se ouve cerca de 25% mais longe (37.2).",
+      "Com o tempo correndo, outra explosão desarma a carga (37.2).",
+      "O dano à distância diminuiu (37.2)."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Quando usar",
+     "items": [
+      "Para tirar um time de um prédio pequeno ou andar fechado.",
+      "Para bloquear a única saída por alguns segundos."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Se ouvir o apito",
+     "items": [
+      "Saia. A comunidade mede morte até 10 m sem colete, e o alcance chega a 25 m.",
+      "Se não der para sair, uma frag bem colocada pode desarmar."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Guia antigo engana",
+     "text": "Vídeos anteriores a maio de 2025 mostram C4 grudada em carro. Isso não existe mais."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-granadas"
+     },
+     {
+      "id": "n8616"
+     },
+     {
+      "id": "n9087"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Regras de uso: notas oficiais 35.2 e 37.2. Dano máximo contra alvo em pé, exposto e sem colete, medido pela comunidade na 44.2. Deitar ou ficar atrás de cobertura reduz o dano."
+   }
+  },
+  {
+   "id": "arma/bz-grenade",
+   "type": "throwable",
+   "area": "granadas",
+   "title": "BZ Grenade",
+   "subtitle": "Granada de zona azul",
+   "summary": "Cria uma pequena zona azul que machuca quem ficar dentro.",
+   "keywords": [
+    "granada",
+    "arremessável",
+    "utilitário",
+    "throwable",
+    "zona",
+    "azul",
+    "blue",
+    "zone",
+    "bz"
+   ],
+   "data": {
+    "curve": null,
+    "radius": 10,
+    "kill": null,
+    "fuse": "Não confirmado",
+    "effect": "Zona azul portátil",
+    "weight": null
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Efeito",
+     "cols": [
+      "Item",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "Raio",
+       "10 m"
+      ],
+      [
+       "Dano",
+       "10 por segundo"
+      ],
+      [
+       "Duração",
+       "5 s com força total e 5 s sumindo"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "Valores que circulam desde 2023. Nenhuma nota oficial posterior que o Atlas leu os altera."
+    },
+    {
+     "t": "list",
+     "title": "Quando usar",
+     "items": [
+      "Para empurrar alguém de uma cobertura que a frag não alcança.",
+      "Para somar pressão com a zona azul de verdade.",
+      "Ela também machuca você e o seu time."
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "Onde aparece",
+     "items": [
+      "Em todos os mapas de 8 × 8 km, desde a 24.1."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "psr-granadas"
+     },
+     {
+      "id": "n6359"
+     },
+     {
+      "id": "my-throwables-utility"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Raio, dano e duração vêm de guias da comunidade."
+   }
+  }
+ ]
+}

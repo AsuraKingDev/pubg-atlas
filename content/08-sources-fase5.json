@@ -1,0 +1,30 @@
+{
+ "id": "fontes-fase5",
+ "version": 1,
+ "sources": [
+  {
+   "id": "dt-16-2",
+   "title": "Patch Notes: Update 16.2 (cópia no DevTrackers)",
+   "url": "https://devtrackers.gg/pubg/p/d960c4ae-patch-notes-update-16-2",
+   "publisher": "KRAFTON, via DevTrackers"
+  },
+  {
+   "id": "my-replay",
+   "title": "Replay e 2D Replay (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-replay-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "my-scope-zeroing",
+   "title": "Zeragem da mira (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-scope-zeroing-guide",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "dig-aim",
+   "title": "Treino de mira (guia em inglês)",
+   "url": "https://dignitas.gg/articles/pubg-aim-training-guide",
+   "publisher": "Dignitas"
+  }
+ ]
+}

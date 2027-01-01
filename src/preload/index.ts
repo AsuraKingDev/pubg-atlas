@@ -1,0 +1,5 @@
+import { contextBridge, ipcRenderer } from 'electron'
+
+const METHODS = ['info', 'entries', 'entry', 'sources', 'document', 'search', 'user', 'saveSettings', 'setFavorite', 'setNote', 'setProgress', 'visit', 'saveMark', 'deleteMark', 'saveRoute', 'deleteRoute', 'saveResult', 'deleteResult', 'savePlan', 'deletePlan', 'saveMatch', 'deleteMatch', 'saveBuild', 'deleteBuild',
+  'backups', 'backupNow', 'restore', 'exportData', 'importData', 'installPack', 'openDataDir', 'openSource', 'saveQuestion', 'clearQuestions', 'checkUpdates', 'openNote']
+contextBridge.exposeInMainWorld('atlas', Object.fromEntries(METHODS.map(m => [m, (...a: unknown[]) => ipcRenderer.invoke(`atlas:${m}`, ...a)])))

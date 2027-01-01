@@ -1,0 +1,26 @@
+@property --r { syntax: '<length-percentage>'; inherits: true; initial-value: 0px; }
+.boot { position: fixed; inset: 0; z-index: 50; --r: 0px; cursor: pointer; }
+.boot-cena { position: absolute; inset: 0; background: #091820; overflow: hidden; }
+.boot svg { width: 100%; height: 100%; animation: aproxima 4.2s ease-out both; }
+@keyframes aproxima { from { transform: scale(1.09); } }
+.boot-relevo path { fill: none; stroke: #6f9aa6; stroke-width: 1.4; animation: surge .9s ease-out backwards; }
+@keyframes surge { from { opacity: 0; } }
+.boot-rota { fill: none; stroke: #fffdf4; stroke-width: 3; stroke-dasharray: 5 15; stroke-linecap: round; opacity: .85; }
+.boot-revela { stroke: #fff; stroke-width: 14; stroke-dasharray: 1; animation: revela var(--voo) .25s linear both; }
+@keyframes revela { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.boot-aviao { fill: #fffdf4; offset-path: path('M-60 682 L1660 202'); offset-rotate: 0deg; animation: voa var(--voo) .25s linear both; }
+@keyframes voa { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+.boot-ponto { animation: marca .5s var(--ease) backwards; }
+.boot-ponto circle:first-child { fill: none; stroke: var(--caixa); stroke-width: 2.5; }
+.boot-ponto circle:last-child { fill: var(--caixa); }
+@keyframes marca { from { opacity: 0; transform: scale(2.6); } }
+.boot-nome { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 6px; background: radial-gradient(closest-side, #091820e8 30%, transparent); animation: surge .5s var(--nome) backwards; }
+.boot-nome strong { font-size: clamp(54px, 8.4vw, 132px); line-height: 1; font-weight: 850; letter-spacing: -.02em; font-stretch: 125%; white-space: nowrap; animation: alarga .95s var(--nome) var(--ease) backwards; }
+@keyframes alarga { from { font-stretch: 62%; letter-spacing: .06em; } }
+.boot-nome span { font-size: clamp(14px, 1.45vw, 21px); color: var(--nevoa); }
+/* A zona segura abre a partir do centro e revela o aplicativo. */
+.boot.saindo { pointer-events: none; animation: abre-zona .7s cubic-bezier(.6, 0, .3, 1) forwards; }
+.boot.saindo .boot-cena { mask: radial-gradient(circle at center, transparent var(--r), #000 calc(var(--r) + 1px)); }
+.boot-zona { display: none; position: absolute; left: 50%; top: 50%; width: calc(var(--r) * 2); height: calc(var(--r) * 2); translate: -50% -50%; border-radius: 50%; box-shadow: 0 0 0 3px #fffdf4, 0 0 0 16px #5b9dff66; }
+.boot.saindo .boot-zona { display: block; }
+@keyframes abre-zona { to { --r: 75vmax; } }

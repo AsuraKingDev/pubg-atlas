@@ -1,0 +1,120 @@
+{
+ "id": "fontes-fase6",
+ "version": 1,
+ "sources": [
+  {
+   "id": "super-603",
+   "title": "SUPER 6.0.3, regulamento oficial (PDF em inglês)",
+   "url": "https://wstatic-prod.pubgesports.com/web/live/static/download/UPDATED-SUPERv6.0.3.pdf",
+   "publisher": "KRAFTON, PUBG Esports"
+  },
+  {
+   "id": "esports-2027",
+   "title": "2027 PUBG Esports: What’s Changing",
+   "url": "https://pubgesports.com/en/news/11334",
+   "publisher": "KRAFTON, PUBG Esports"
+  },
+  {
+   "id": "esports-2027-dez",
+   "title": "2027 PUBG Esports: New Competition, New Stories",
+   "url": "https://store.steampowered.com/news/app/578080/view/677391786182706855",
+   "publisher": "KRAFTON, no Steam"
+  },
+  {
+   "id": "estnn-2027",
+   "title": "Tabela de pontos e vagas de 2027 (em inglês)",
+   "url": "https://estnn.com/pubg-esports-roadmap-pgs-points-pgc-qualification/",
+   "publisher": "ESTNN"
+  },
+  {
+   "id": "my-esports-2027",
+   "title": "Fases e vagas de 2027 (guia em inglês)",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/pubg-esports-2027-phases-explained",
+   "publisher": "Mythras, comunidade"
+  },
+  {
+   "id": "dot-pgc-2026",
+   "title": "PGC 2026: resultados e formato (em inglês)",
+   "url": "https://dotesports.com/pubg/news/pgc-2026-schedule-results",
+   "publisher": "Dot Esports"
+  },
+  {
+   "id": "sy-stats",
+   "title": "PGC 2026 em números (em inglês)",
+   "url": "https://www.seeyg.com/articles/pgc-2026-stats-review",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-final",
+   "title": "Resumo da final do PGC 2026 (em inglês)",
+   "url": "https://www.seeyg.com/articles/pgc-2026-grand-finals-recap",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-replay",
+   "title": "Como estudar partidas no replay 2D (em inglês)",
+   "url": "https://www.seeyg.com/articles/seeyg-2d-replay-guide",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-scrims",
+   "title": "O que são scrims (em inglês)",
+   "url": "https://www.seeyg.com/articles/what-are-pubg-scrims",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-pnc",
+   "title": "Resumo da Nations Cup 2026 (em inglês)",
+   "url": "https://www.seeyg.com/articles/pubg-nations-cup-2026-recap",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-ewc",
+   "title": "Resumo da Esports World Cup 2026 (em inglês)",
+   "url": "https://www.seeyg.com/articles/ewc-2026-pubg-recap",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-pas",
+   "title": "Resumo das finais das Américas 2026 (em inglês)",
+   "url": "https://www.seeyg.com/articles/pas-2-2026-finals-recap",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-kills",
+   "title": "Abates ou colocação? (em inglês)",
+   "url": "https://www.seeyg.com/articles/kills-vs-placement-how-pubg-titles-are-won",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-maps",
+   "title": "Mapas do competitivo em números (em inglês)",
+   "url": "https://www.seeyg.com/articles/pubg-2026-map-pool-by-the-numbers",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-pontos",
+   "title": "Como funciona a pontuação (em inglês)",
+   "url": "https://www.seeyg.com/articles/pubg-esports-scoring-explained",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "sy-pgs",
+   "title": "Formato do PGS 2026 (em inglês)",
+   "url": "https://www.seeyg.com/articles/pgs-2026-format-explained",
+   "publisher": "SEE YOUR GAME, dados oficiais das partidas"
+  },
+  {
+   "id": "go-roles",
+   "title": "Funções no fim de partida (guia em inglês)",
+   "url": "https://guildorder.com/games/pubg/guides/squad-roles-in-endgame",
+   "publisher": "Guild Order, comunidade"
+  },
+  {
+   "id": "gg-roles",
+   "title": "Montar o squad como equipe profissional (guia em inglês, 2019)",
+   "url": "https://gurugamer.com/pc-console/how-to-set-up-your-pubg-squad-just-like-pro-esports-teams-6327",
+   "publisher": "GuruGamer, comunidade"
+  }
+ ]
+}

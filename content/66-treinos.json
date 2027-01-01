@@ -1,0 +1,3167 @@
+{
+ "id": "treinos",
+ "version": 1,
+ "entries": [
+  {
+   "id": "aula/usar-o-treino",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Como usar o modo de treino",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "O que há no Camp Jackal e como não perder tempo lá.",
+   "keywords": [
+    "treino",
+    "training",
+    "camp",
+    "jackal",
+    "aim",
+    "lab",
+    "arena",
+    "jump"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 1,
+    "related": [
+     "treino/aim-lab",
+     "treino/carregador-100",
+     "aula/controle-de-recoil"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Atirar na parede por vinte minutos cansa, mas ensina pouco. Treino bom tem distância, arma e um número para bater."
+    },
+    {
+     "t": "steps",
+     "title": "Montar uma sessão",
+     "items": [
+      "Entre em Jogar, Treino.",
+      "Monte a arma que você usa em partida.",
+      "Escolha um ou dois exercícios.",
+      "Faça, conte e anote o resultado aqui no Atlas.",
+      "Pare em 15 a 25 minutos e vá jogar."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "O que existe lá",
+     "cols": [
+      "Lugar",
+      "Serve para"
+     ],
+     "rows": [
+      [
+       "Aim/Sound Lab",
+       "Sessões de um minuto de mira ou de som, com registro"
+      ],
+      [
+       "Estandes de 400 m e 800 m",
+       "Zeragem e tiro longo"
+      ],
+      [
+       "Alvos em movimento",
+       "Acompanhar o alvo"
+      ],
+      [
+       "Percursos de combate de perto",
+       "Portas, cantos e escadas"
+      ],
+      [
+       "Percurso de granadas",
+       "Arco e tempo"
+      ],
+      [
+       "Torre de paraquedas",
+       "Pouso exato"
+      ],
+      [
+       "Arena 1v1",
+       "Duelos de até três rodadas"
+      ]
+     ],
+     "note": "O laboratório veio na 16.2, a arena na 17.2 e os registros na 24.2. A sessão dura 30 minutos, e ninguém morre fora da arena."
+    },
+    {
+     "t": "note",
+     "title": "Novo no PUBG?",
+     "text": "A 42.2 trouxe um Treinamento Básico com 17 capítulos e um parceiro que orienta você. Leva uns 10 minutos."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Entre no treino e ache o laboratório de mira, a arena e o estande de 400 m.",
+      "Faça três sessões de mira e anote a melhor no exercício Laboratório de mira."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "O que o modo de treino não ensina?",
+     "options": [
+      "Controlar o recuo",
+      "Quando rotacionar e quando brigar",
+      "O arco da granada"
+     ],
+     "answer": 1,
+     "why": "Decisão se aprende em partida, com revisão depois."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "dt-16-2"
+     },
+     {
+      "id": "n1713"
+     },
+     {
+      "id": "n6453"
+     },
+     {
+      "id": "n10459"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/tiro-longo",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Tiro de longa distância",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Queda da bala, zeragem e mirar à frente.",
+   "keywords": [
+    "longa",
+    "distância",
+    "sniper",
+    "dmr",
+    "zeragem",
+    "zerar",
+    "queda",
+    "bala",
+    "lead",
+    "luneta",
+    "page",
+    "up",
+    "mirar",
+    "longe",
+    "acertar",
+    "alvo"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 2,
+    "related": [
+     "treino/alvos-400",
+     "treino/primeiro-tiro-800",
+     "treino/estimar-distancia",
+     "guia/distancias"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "A bala cai e demora para chegar. Acertar longe é prever as duas coisas."
+    },
+    {
+     "t": "steps",
+     "title": "Antes do tiro",
+     "items": [
+      "Descubra a distância pelas marcas da mira ou pelo marcador.",
+      "Com 6x, 8x ou 15x, ajuste a zeragem com Page Up e Page Down, de 100 em 100 m.",
+      "Com 4x ou menor, mire acima do alvo: a zeragem fica fixa em 100 m.",
+      "Alvo correndo? Mire à frente dele.",
+      "Atire uma vez e mude de lugar."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Para onde vai o tiro",
+     "cols": [
+      "Situação",
+      "A bala chega"
+     ],
+     "rows": [
+      [
+       "Zerada em 300, alvo a 300",
+       "No centro"
+      ],
+      [
+       "Zerada em 300, alvo a 100",
+       "Alta"
+      ],
+      [
+       "Zerada em 100, alvo a 400",
+       "Baixa"
+      ]
+     ],
+     "note": "Arma com bala mais rápida cai menos. Compare a velocidade na área Armas."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Faça Dez tiros a 400 m e anote os acertos.",
+      "Repita com outra DMR e compare quanto você precisa corrigir.",
+      "Treine Adivinhar a distância até acertar seis em dez."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você zerou em 400 m e o inimigo correu para 150 m. O que fazer?",
+     "options": [
+      "Atirar no centro",
+      "Baixar a zeragem ou mirar um pouco abaixo",
+      "Trocar de luneta"
+     ],
+     "answer": 1,
+     "why": "Com a zeragem alta, o tiro de perto passa por cima."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-scope-zeroing"
+     },
+     {
+      "id": "dig-aim"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/ouvir-antes",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Ouvir antes de ver",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "Transformar som em direção, distância e decisão.",
+   "keywords": [
+    "som",
+    "ouvir",
+    "passos",
+    "áudio",
+    "fone",
+    "direção"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 2,
+    "related": [
+     "treino/som-lab",
+     "guia/som"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Passos, tiros, portas e motores contam onde o outro está antes de ele aparecer."
+    },
+    {
+     "t": "steps",
+     "title": "Ao ouvir algo",
+     "items": [
+      "Pare de correr.",
+      "Gire um pouco e perceba de que lado o som muda.",
+      "Decida: em cima, embaixo ou no mesmo andar.",
+      "Perto ou longe? Tiro perto estala. Longe, soa abafado.",
+      "Diga à equipe antes de olhar."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Sons que valem uma decisão",
+     "items": [
+      "Recarga ao lado: hora de avançar.",
+      "Porta que você não abriu: há alguém no prédio.",
+      "Motor: dá tempo de se esconder ou preparar a mira.",
+      "Vidro quebrando: alguém entrou por ali."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Faça três sessões do Laboratório de som e anote a melhor.",
+      "Em duas partidas, diga em voz alta a direção de cada tiro antes de olhar a bússola."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você quer chegar a uma casa sem avisar. Como fazer o último trecho?",
+     "options": [
+      "Correndo, para passar menos tempo",
+      "Andando ou agachado"
+     ],
+     "answer": 1,
+     "why": "Correr faz muito mais barulho."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-audio"
+     },
+     {
+      "id": "dt-16-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/rever-partidas",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Rever a própria partida",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Achar em cinco minutos o erro que se repete.",
+   "keywords": [
+    "replay",
+    "rever",
+    "análise",
+    "morte",
+    "2d",
+    "replay"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "treino/por-que-cai",
+     "treino/dentro-na-hora",
+     "aula/zona-segura"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Todo mundo lembra do tiro que errou. O replay mostra a decisão que veio antes."
+    },
+    {
+     "t": "steps",
+     "title": "Depois de jogar",
+     "items": [
+      "Ligue o salvamento de replay nas opções antes de entrar na partida.",
+      "Abra Carreira, Replays e escolha a partida.",
+      "J abre a linha do tempo. Vá até 30 segundos antes da queda.",
+      "V mostra a visão de quem derrubou você. X mostra onde todos estavam.",
+      "Escreva um motivo só."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Qual replay usar",
+     "cols": [
+      "Dúvida",
+      "Ferramenta"
+     ],
+     "rows": [
+      [
+       "Por que perdi a troca",
+       "Replay completo, com a visão do inimigo"
+      ],
+      [
+       "Saí tarde? Fui pelo lado errado?",
+       "2D Replay, no relatório da partida"
+      ],
+      [
+       "Onde estavam as outras equipes",
+       "2D Replay"
+      ]
+     ],
+     "note": "O replay completo cobre cerca de 1 km em volta de você. Depois de uma atualização, os antigos podem não abrir."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Reveja cinco mortes e registre em Por que eu caí?",
+      "Se um motivo aparecer três vezes, crie um plano para ele."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Três das suas cinco mortes foram na zona azul. O que treinar?",
+     "options": [
+      "Mira",
+      "Leitura de zona"
+     ],
+     "answer": 1,
+     "why": "Treine o que derruba você. Nenhum tempo de estande corrige rotação."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-replay"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/decidir",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Decidir sob pressão",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Uma ordem curta para quando tudo acontece junto.",
+   "keywords": [
+    "decisão",
+    "pressão",
+    "calma",
+    "decidir",
+    "clutch",
+    "adversário",
+    "leitura"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "treino/prova-de-decisao",
+     "guia/contra-varios",
+     "guia/regiao-cercada"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Na pressão, ninguém pensa em dez opções. Funciona ter quatro perguntas prontas, sempre na mesma ordem."
+    },
+    {
+     "t": "steps",
+     "title": "As quatro perguntas",
+     "items": [
+      "Estou protegido? Se não, cobertura antes de qualquer coisa.",
+      "Quem pode me ver agora?",
+      "A zona vai me obrigar a sair?",
+      "Brigar me deixa melhor do que eu estou?"
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ler o adversário",
+     "items": [
+      "Atirou e sumiu? Está curando, recarregando ou mudando de lado.",
+      "Ficou calado perto de um caído? Está esperando o resgate.",
+      "Joga granada antes de avançar? Mude de lugar assim que ouvir.",
+      "Repete a mesma janela? Mire nela antes de ele abrir."
+     ],
+     "status": "estimativa"
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Faça a Prova de decisão e leia a página de cada erro.",
+      "Em três partidas, faça as quatro perguntas em voz alta antes de cada briga."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você leva tiro sem saber de onde. Primeira ação?",
+     "options": [
+      "Procurar o atirador",
+      "Ir para cobertura",
+      "Curar no lugar"
+     ],
+     "answer": 1,
+     "why": "Protegido, você ganha tempo para as outras perguntas."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-clutch-1vx"
+     },
+     {
+      "id": "my-third-party"
+     },
+     {
+      "id": "my-movement-positioning"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "treino/carregador-100",
+   "type": "drill",
+   "area": "academia",
+   "title": "Carregador a 100 m",
+   "subtitle": "No modo de treino",
+   "summary": "Cinco carregadores inteiros e uma olhada nos furos.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "spray",
+    "recuo",
+    "recoil",
+    "rajada",
+    "m416"
+   ],
+   "data": {
+    "skills": [
+     "recoil"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 2,
+    "unit": "bons grupos em 5",
+    "max": 5,
+    "goals": [
+     2,
+     3,
+     4
+    ],
+    "less": false,
+    "related": [
+     "aula/controle-de-recoil",
+     "guia/recoil",
+     "aula/acessorios"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Monte a arma igual à que você usa em partida.",
+      "Fique a cerca de 100 m de um alvo.",
+      "Segure o gatilho o carregador todo, puxando na velocidade em que a arma sobe.",
+      "Ande até o alvo e olhe os furos.",
+      "Repita cinco vezes."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Um grupo é bom quando cabe em um tronco e o fim da rajada não se afasta mais que a largura de um corpo. Uma linha subindo ou descendo não conta."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Treinar com a arma pelada e jogar com ela completa.",
+      "Trocar de arma no meio.",
+      "Atirar em parede sem saber a distância."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "my-recoil-control"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/carregador-762",
+   "type": "drill",
+   "area": "academia",
+   "title": "Carregador com 7.62",
+   "subtitle": "No modo de treino",
+   "summary": "O mesmo teste com AKM ou Beryl, que chutam mais.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "akm",
+    "beryl",
+    "spray",
+    "recuo",
+    "recoil"
+   ],
+   "data": {
+    "skills": [
+     "recoil"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 3,
+    "unit": "bons grupos em 5",
+    "max": 5,
+    "goals": [
+     1,
+     2,
+     4
+    ],
+    "less": false,
+    "related": [
+     "treino/carregador-100",
+     "guia/recoil"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Pegue a AKM ou a Beryl M762 com os acessórios que você costuma achar.",
+      "Repita o teste do carregador a 100 m.",
+      "Se nenhum grupo couber em um tronco, volte para 50 m e suba aos poucos."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "A mesma regra do carregador a 100 m: o grupo precisa caber em um tronco. Anote a arma."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Comparar o resultado com o da M416. São medidas diferentes.",
+      "Compensar com trancos em vez de puxar sem parar."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "my-recoil-control"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/rajadas-curtas",
+   "type": "drill",
+   "area": "academia",
+   "title": "Rajadas curtas",
+   "subtitle": "No modo de treino",
+   "summary": "Dez rajadas de 4 a 6 tiros entre 100 e 200 m.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "tap",
+    "burst",
+    "rajada"
+   ],
+   "data": {
+    "skills": [
+     "recoil",
+     "longa"
+    ],
+    "where": "treino",
+    "minutes": 5,
+    "level": 2,
+    "unit": "rajadas boas em 10",
+    "max": 10,
+    "goals": [
+     5,
+     7,
+     9
+    ],
+    "less": false,
+    "related": [
+     "guia/recoil",
+     "aula/controle-de-recoil"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Escolha um alvo em forma de pessoa entre 100 e 200 m.",
+      "Dispare de 4 a 6 tiros e solte.",
+      "Espere a mira voltar ao ponto de partida.",
+      "Faça dez rajadas."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Conta a rajada em que pelo menos metade dos tiros acertou o alvo. O jogo mostra o dano de cada acerto."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Emendar a rajada seguinte sem deixar a mira voltar.",
+      "Mirar na cabeça desde o primeiro tiro. Comece no peito."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-recoil-control"
+     },
+     {
+      "id": "dt-16-2"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/aim-lab",
+   "type": "drill",
+   "area": "academia",
+   "title": "Laboratório de mira",
+   "subtitle": "No modo de treino",
+   "summary": "Um minuto por sessão, e o próprio jogo conta.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "aim",
+    "lab",
+    "flick",
+    "alvos",
+    "mira"
+   ],
+   "data": {
+    "skills": [
+     "mira"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 1,
+    "unit": "alvos acertados",
+    "max": 300,
+    "goals": null,
+    "less": false,
+    "related": [
+     "aula/mira",
+     "guia/mira",
+     "treino/aim-lab-cabeca"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "No modo de treino, vá até um dos três helipontos e entre no Aim/Sound Lab.",
+      "Escolha a prática de mira e a sua arma.",
+      "Faça três sessões de um minuto.",
+      "Anote a melhor das três."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "O número de alvos acertados que aparece no fim. O jogo guarda até 100 registros e mostra o melhor dos últimos 10, 50 e 100."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Trocar de arma entre um dia e outro.",
+      "Correr atrás de velocidade antes de acertar."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "dt-16-2"
+     },
+     {
+      "id": "n6453"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "A meta é calculada sobre os seus próprios resultados."
+   }
+  },
+  {
+   "id": "treino/aim-lab-cabeca",
+   "type": "drill",
+   "area": "academia",
+   "title": "Só na cabeça",
+   "subtitle": "No modo de treino",
+   "summary": "O mesmo laboratório, contando só os acertos na cabeça.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "headshot",
+    "cabeça",
+    "mira"
+   ],
+   "data": {
+    "skills": [
+     "mira"
+    ],
+    "where": "treino",
+    "minutes": 5,
+    "level": 2,
+    "unit": "acertos na cabeça",
+    "max": 300,
+    "goals": null,
+    "less": false,
+    "related": [
+     "treino/aim-lab",
+     "guia/mira"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Entre no Aim/Sound Lab e escolha a prática de mira.",
+      "Atire só na cabeça, mesmo que perca alvos.",
+      "Faça três sessões e anote a melhor."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "O número de acertos na cabeça que o jogo mostra no fim da sessão."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Voltar a mirar no peito quando os alvos acumulam."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "dt-16-2"
+     },
+     {
+      "id": "n6453"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "A meta é calculada sobre os seus próprios resultados."
+   }
+  },
+  {
+   "id": "treino/dois-alvos",
+   "type": "drill",
+   "area": "academia",
+   "title": "Flick entre dois alvos",
+   "subtitle": "No modo de treino",
+   "summary": "Vinte trocas, um tiro em cada.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "flick",
+    "trocar",
+    "alvo"
+   ],
+   "data": {
+    "skills": [
+     "mira"
+    ],
+    "where": "treino",
+    "minutes": 4,
+    "level": 2,
+    "unit": "primeiros tiros certos em 20",
+    "max": 20,
+    "goals": [
+     10,
+     14,
+     17
+    ],
+    "less": false,
+    "related": [
+     "aula/mira",
+     "guia/mira"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Escolha dois alvos próximos, a uns 30 m.",
+      "Atire em um, leve a mira ao outro e atire uma vez.",
+      "Volte ao primeiro. Faça vinte trocas.",
+      "Só acelere quando passar de 14."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os tiros que acertam na primeira tentativa depois de cada troca."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Passar do alvo e corrigir atirando.",
+      "Contar o segundo tiro."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-crosshair-placement"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/alvo-em-movimento",
+   "type": "drill",
+   "area": "academia",
+   "title": "Seguir alvo em movimento",
+   "subtitle": "No modo de treino",
+   "summary": "Dez passagens de um alvo que se move.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "tracking",
+    "acompanhar",
+    "lead"
+   ],
+   "data": {
+    "skills": [
+     "mira",
+     "longa"
+    ],
+    "where": "treino",
+    "minutes": 5,
+    "level": 2,
+    "unit": "passagens boas em 10",
+    "max": 10,
+    "goals": [
+     4,
+     6,
+     8
+    ],
+    "less": false,
+    "related": [
+     "guia/mira",
+     "aula/tiro-longo"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Vá ao estande de alvos em movimento, que andam na velocidade de veículos.",
+      "Siga um alvo com a mira antes de atirar.",
+      "Atire uma rajada enquanto acompanha.",
+      "Repita por dez passagens."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Conta a passagem em que pelo menos três tiros acertaram."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Parar a mira na hora de atirar.",
+      "Mirar no alvo quando ele está longe: a bala demora, então mire à frente."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "dt-16-2"
+     },
+     {
+      "id": "dig-aim"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/pre-aim-portas",
+   "type": "drill",
+   "area": "academia",
+   "title": "Mira pronta em dez portas",
+   "subtitle": "No modo de treino",
+   "summary": "Passar por portas com a mira onde a cabeça estaria.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "pre-aim",
+    "preaim",
+    "altura",
+    "cabeça",
+    "porta"
+   ],
+   "data": {
+    "skills": [
+     "mira",
+     "duelo"
+    ],
+    "where": "treino",
+    "minutes": 4,
+    "level": 1,
+    "unit": "portas certas em 10",
+    "max": 10,
+    "goals": [
+     6,
+     8,
+     9
+    ],
+    "less": false,
+    "related": [
+     "guia/mira",
+     "guia/construcoes",
+     "aula/mira"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Escolha uma área com construções.",
+      "Antes de cada porta, ponha a mira na altura da cabeça e no lugar em que alguém estaria.",
+      "Abra o ângulo e congele.",
+      "Olhe onde a mira ficou."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Conta a porta em que a mira só precisaria andar um pouco para o lado."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Olhar para o chão enquanto anda.",
+      "Correr até a porta."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-crosshair-placement"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/percurso-interno",
+   "type": "drill",
+   "area": "academia",
+   "title": "Percurso interno limpo",
+   "subtitle": "No modo de treino",
+   "summary": "Voltas no percurso de combate de perto sem baixar a mira.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "cqb",
+    "cqc",
+    "construções",
+    "casa"
+   ],
+   "data": {
+    "skills": [
+     "duelo",
+     "movimentacao"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 2,
+    "unit": "voltas limpas em 5",
+    "max": 5,
+    "goals": [
+     1,
+     2,
+     4
+    ],
+    "less": false,
+    "related": [
+     "guia/construcoes",
+     "guia/peek"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Entre no percurso interno de combate de perto.",
+      "Faça uma volta olhando cada canto antes de passar.",
+      "Repita com escopeta, submetralhadora e fuzil.",
+      "Complete cinco voltas."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Volta limpa é aquela em que a mira nunca apontou para o chão ou para o teto. O guia pede duas."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Fazer correndo para bater tempo.",
+      "Pular o canto que parece vazio."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "my-compound-clearing"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/trocar-peeks",
+   "type": "drill",
+   "area": "academia",
+   "title": "Trocar peeks com alguém",
+   "subtitle": "No modo de treino",
+   "summary": "Dez aberturas de quina contra uma pessoa de verdade.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "jiggle",
+    "peek",
+    "quina"
+   ],
+   "data": {
+    "skills": [
+     "movimentacao",
+     "duelo"
+    ],
+    "where": "treino",
+    "minutes": 5,
+    "level": 2,
+    "unit": "peeks sem levar tiro em 10",
+    "max": 10,
+    "goals": [
+     4,
+     6,
+     8
+    ],
+    "less": false,
+    "related": [
+     "guia/peek",
+     "aula/movimentacao-e-peek"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Chame um amigo ou alguém do treino para uma quina. Ninguém morre ali: a vida para em 1.",
+      "Abra a quina, atire e volte.",
+      "Mude a altura ou o lado a cada vez.",
+      "Troquem de lado depois de dez."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os peeks em que você voltou sem ser atingido."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Abrir duas vezes do mesmo jeito.",
+      "Ficar parado do lado de fora para terminar a rajada."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-peeking"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/arena-1v1",
+   "type": "drill",
+   "area": "academia",
+   "title": "Arena 1v1",
+   "subtitle": "No modo de treino",
+   "summary": "Duelos de até três rodadas na arena oficial.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "1v1",
+    "x1",
+    "duelo",
+    "arena"
+   ],
+   "data": {
+    "skills": [
+     "duelo"
+    ],
+    "where": "treino",
+    "minutes": 10,
+    "level": 3,
+    "unit": "duelos vencidos em 5",
+    "max": 5,
+    "goals": [
+     1,
+     2,
+     3
+    ],
+    "less": false,
+    "related": [
+     "guia/peek",
+     "guia/distancias"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Segure as armas que você usa em partida antes de se inscrever: você entra com elas.",
+      "Fale com a placa na frente da bilheteria da arena.",
+      "Vence quem ganhar duas rodadas. Cada uma tem 60 segundos.",
+      "Jogue cinco duelos."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os duelos vencidos. O adversário muda, então olhe a tendência de vários dias, não um resultado só."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Esquecer que ali cada um tem 200 de vida e equipamento nível 3. Uma partida normal é mais rápida.",
+      "Repetir a mesma entrada depois de perder."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "n1713"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/alvos-400",
+   "type": "drill",
+   "area": "academia",
+   "title": "Dez tiros a 400 m",
+   "subtitle": "No modo de treino",
+   "summary": "Acertar com a mira ajustada para a distância.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "sniper",
+    "dmr",
+    "zeragem",
+    "zerar",
+    "longa",
+    "distância"
+   ],
+   "data": {
+    "skills": [
+     "longa"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 2,
+    "unit": "acertos em 10",
+    "max": 10,
+    "goals": [
+     5,
+     7,
+     9
+    ],
+    "less": false,
+    "related": [
+     "aula/tiro-longo",
+     "treino/primeiro-tiro-800"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Pegue uma DMR ou sniper com luneta de 6x, 8x ou 15x.",
+      "No corredor de 400 m, ajuste a zeragem com Page Up até 400.",
+      "Atire dez vezes, deixando a mira parar entre os tiros."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os tiros que acertam o alvo."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Esquecer a zeragem em 100 m.",
+      "Usar mira de 4x ou menor esperando ajustar: essas ficam sempre em 100 m."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "my-scope-zeroing"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/primeiro-tiro-800",
+   "type": "drill",
+   "area": "academia",
+   "title": "Primeiro tiro a 800 m",
+   "subtitle": "No modo de treino",
+   "summary": "Acertar sem corrigir pelo erro anterior.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "sniper",
+    "queda",
+    "de",
+    "bala"
+   ],
+   "data": {
+    "skills": [
+     "longa"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 3,
+    "unit": "acertos em 10",
+    "max": 10,
+    "goals": [
+     2,
+     4,
+     6
+    ],
+    "less": false,
+    "related": [
+     "aula/tiro-longo",
+     "treino/alvos-400"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Vá ao corredor de 800 m com a sniper.",
+      "Ajuste a zeragem e escolha onde mirar antes de atirar.",
+      "Dê um tiro, tire a mira, conte até três e mire de novo.",
+      "Faça dez."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os acertos. O guia considera dominado quem acerta três seguidos sem corrigir."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Corrigir olhando onde o último tiro caiu.",
+      "Atirar com a mira ainda balançando."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     },
+     {
+      "id": "my-scope-zeroing"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/estimar-distancia",
+   "type": "drill",
+   "area": "academia",
+   "title": "Adivinhar a distância",
+   "subtitle": "No modo de treino",
+   "summary": "Chutar antes, conferir com o marcador depois.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "distância",
+    "metros",
+    "estimar"
+   ],
+   "data": {
+    "skills": [
+     "longa",
+     "posicionamento"
+    ],
+    "where": "treino",
+    "minutes": 4,
+    "level": 1,
+    "unit": "chutes bons em 10",
+    "max": 10,
+    "goals": [
+     4,
+     6,
+     8
+    ],
+    "less": false,
+    "related": [
+     "aula/escala-dos-mapas",
+     "aula/tiro-longo"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Escolha uma pedra, casa ou carro.",
+      "Diga a distância em voz alta.",
+      "Marque o ponto e leia o número.",
+      "Faça dez, entre 50 e 500 m."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Conta o chute que errou no máximo 10% da distância real."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Usar sempre objetos do mesmo tamanho.",
+      "Conferir antes de dizer o número."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-scope-zeroing"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/som-lab",
+   "type": "drill",
+   "area": "academia",
+   "title": "Laboratório de som",
+   "subtitle": "No modo de treino",
+   "summary": "Achar de onde veio o tiro.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "som",
+    "ouvir",
+    "passos",
+    "sound",
+    "lab",
+    "direção"
+   ],
+   "data": {
+    "skills": [
+     "sobrevivencia",
+     "duelo"
+    ],
+    "where": "treino",
+    "minutes": 5,
+    "level": 1,
+    "unit": "pontos",
+    "max": 600,
+    "goals": null,
+    "less": false,
+    "related": [
+     "guia/som",
+     "aula/ouvir-antes"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "No Aim/Sound Lab, escolha a prática de som.",
+      "Ouça o tiro, que vem de 15 a 300 m, e atire no alvo certo.",
+      "Faça três sessões de um minuto e anote a melhor."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "A pontuação que o jogo mostra: 10 pontos pelo alvo certo, 5 pelo vizinho, 0 pelos outros."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Deixar música ligada.",
+      "Jogar com caixa de som em vez de fone."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "dt-16-2"
+     },
+     {
+      "id": "n6453"
+     },
+     {
+      "id": "my-audio"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "A meta é calculada sobre os seus próprios resultados."
+   }
+  },
+  {
+   "id": "treino/pouso-no-alvo",
+   "type": "drill",
+   "area": "academia",
+   "title": "Pouso no alvo",
+   "subtitle": "No modo de treino",
+   "summary": "Dez saltos mirando um ponto exato.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "paraquedas",
+    "cair",
+    "pousar",
+    "salto"
+   ],
+   "data": {
+    "skills": [
+     "movimentacao",
+     "sobrevivencia"
+    ],
+    "where": "treino",
+    "minutes": 6,
+    "level": 1,
+    "unit": "pousos no alvo em 10",
+    "max": 10,
+    "goals": [
+     4,
+     6,
+     8
+    ],
+    "less": false,
+    "related": [
+     "aula/cair-mais-rapido",
+     "aula/pouso-e-loot"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Use a torre de paraquedas do treino.",
+      "Escolha um alvo ou telhado antes de saltar.",
+      "Corrija a direção nos últimos 200 m.",
+      "Salte dez vezes."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os pousos em cima do que você escolheu. Perto não conta."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Escolher o alvo já no ar."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/coberta-a-coberta",
+   "type": "drill",
+   "area": "academia",
+   "title": "De cobertura em cobertura",
+   "subtitle": "Durante partidas",
+   "summary": "Contar as vezes em que você ficou exposto demais.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "cobertura",
+    "correr",
+    "aberto"
+   ],
+   "data": {
+    "skills": [
+     "movimentacao",
+     "posicionamento"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 2,
+    "unit": "trechos longos no aberto",
+    "max": 30,
+    "goals": [
+     6,
+     4,
+     2
+    ],
+    "less": true,
+    "related": [
+     "guia/movimentacao",
+     "guia/campo-e-montanha"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Jogue três partidas dizendo a próxima cobertura antes de sair da atual.",
+      "Reveja no 2D Replay ou de memória.",
+      "Conte cada trecho a pé de mais de 5 segundos sem nada por perto para se proteger."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "O total nas três partidas. Aqui, menos é melhor."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Contar trecho de carro.",
+      "Chamar arbusto de cobertura."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-cover-concealment"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/lados-abertos",
+   "type": "drill",
+   "area": "academia",
+   "title": "Quantos lados abertos?",
+   "subtitle": "Durante partidas",
+   "summary": "Avaliar a posição toda vez que você para.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "posição",
+    "ângulos"
+   ],
+   "data": {
+    "skills": [
+     "posicionamento"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 2,
+    "unit": "paradas fortes em 10",
+    "max": 10,
+    "goals": [
+     5,
+     7,
+     8
+    ],
+    "less": false,
+    "related": [
+     "guia/complexos",
+     "aula/posicionamento-e-angulos"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Em partida, sempre que parar por mais de dez segundos, conte de quantos lados alguém pode atirar em você.",
+      "Se forem três ou mais, procure outra posição.",
+      "Anote as dez primeiras paradas."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As paradas com no máximo dois lados abertos."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Contar parede fina ou mato como proteção."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/dentro-na-hora",
+   "type": "drill",
+   "area": "academia",
+   "title": "Dentro antes de fechar",
+   "subtitle": "Durante partidas",
+   "summary": "Estar no próximo círculo quando a zona começa a andar.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "zona",
+    "azul",
+    "círculo",
+    "rotação"
+   ],
+   "data": {
+    "skills": [
+     "zona",
+     "sobrevivencia"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 1,
+    "unit": "círculos dentro em 10",
+    "max": 10,
+    "goals": [
+     5,
+     7,
+     9
+    ],
+    "less": false,
+    "related": [
+     "aula/zona-segura",
+     "guia/zona-azul",
+     "guia/rotacoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Jogue até somar dez círculos vividos.",
+      "Em Carreira, abra o relatório da partida e o 2D Replay.",
+      "Avance até o começo de cada fechamento e veja se você já estava dentro do círculo branco."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os círculos em que você já estava dentro quando a zona começou a andar."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Contar só as partidas boas.",
+      "Contar chegada durante o fechamento como certa."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-replay"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/plano-do-circulo",
+   "type": "drill",
+   "area": "academia",
+   "title": "Plano em dez segundos",
+   "subtitle": "Durante partidas",
+   "summary": "Escolher a cobertura assim que o círculo aparece, e chegar nela.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "leitura",
+    "de",
+    "zona",
+    "rotação",
+    "plano"
+   ],
+   "data": {
+    "skills": [
+     "zona",
+     "posicionamento"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 3,
+    "unit": "planos cumpridos em 10",
+    "max": 10,
+    "goals": [
+     4,
+     6,
+     8
+    ],
+    "less": false,
+    "related": [
+     "guia/leitura-de-zona",
+     "aula/rotacoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Quando o círculo aparecer, abra o mapa e marque a cobertura em que quer ficar.",
+      "Você tem dez segundos.",
+      "Vá até lá.",
+      "Anote se chegou e se ela era boa."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As vezes em que você chegou ao lugar marcado sem ter de mudar o plano."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Marcar só \"o centro\". Escolha uma pedra, um morro, uma casa."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-zone-prediction"
+     },
+     {
+      "id": "my-movement-positioning"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/por-que-cai",
+   "type": "drill",
+   "area": "academia",
+   "title": "Por que eu caí?",
+   "subtitle": "Durante partidas",
+   "summary": "Rever cinco mortes e dar um motivo a cada uma.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "replay",
+    "morte",
+    "análise",
+    "erro"
+   ],
+   "data": {
+    "skills": [
+     "sobrevivencia",
+     "posicionamento"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 2,
+    "unit": "mortes evitáveis em 5",
+    "max": 5,
+    "goals": [
+     4,
+     3,
+     2
+    ],
+    "less": true,
+    "related": [
+     "aula/rever-partidas",
+     "guia/terceira-equipe"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Ative o salvamento de replay antes de jogar.",
+      "Depois de cinco partidas, abra Carreira e Replays.",
+      "J mostra a linha do tempo e V mostra a visão de quem derrubou você.",
+      "Escreva um motivo: mira, posição, zona, som, terceira equipe ou decisão."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As mortes que uma decisão diferente, dez segundos antes, teria evitado. Menos é melhor."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Escrever \"azar\".",
+      "Deixar para depois de uma atualização do jogo: replay antigo pode não abrir."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-replay"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/sair-pronto",
+   "type": "drill",
+   "area": "academia",
+   "title": "Sair pronto do loot",
+   "subtitle": "Durante partidas",
+   "summary": "Deixar o ponto de queda com o essencial.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "loot",
+    "lotear",
+    "rápido"
+   ],
+   "data": {
+    "skills": [
+     "sobrevivencia"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 1,
+    "unit": "partidas pronto em 5",
+    "max": 5,
+    "goals": [
+     2,
+     3,
+     4
+    ],
+    "less": false,
+    "related": [
+     "guia/pouso-e-loot",
+     "guia/mochila",
+     "aula/pouso-e-loot"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Jogue cinco partidas.",
+      "Antes de a primeira zona andar, confira: arma com munição, colete, cura e uma fumaça.",
+      "Saia mesmo que falte mira ou acessório."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As partidas em que você saiu com os quatro itens antes de a zona andar."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Ficar por causa de uma mira.",
+      "Contar partida em que você saiu tarde."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "my-hot-drop"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/avisos-completos",
+   "type": "drill",
+   "area": "academia",
+   "title": "Avisos completos",
+   "subtitle": "Durante partidas",
+   "summary": "Direção, distância e estado em cada aviso.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "callout",
+    "falar",
+    "equipe"
+   ],
+   "data": {
+    "skills": [
+     "comunicacao"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 1,
+    "unit": "avisos completos em 10",
+    "max": 10,
+    "goals": [
+     5,
+     7,
+     9
+    ],
+    "less": false,
+    "related": [
+     "guia/squad",
+     "aula/comunicacao-e-funcoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Combine com a equipe: direção pela bússola, distância em metros e estado do inimigo.",
+      "Conte os seus dez primeiros avisos em briga.",
+      "Peça a alguém que confira."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "Os avisos com as três informações."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Dizer \"ali\" ou \"na casa\".",
+      "Falar junto com quem está entrando."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/troca-da-queda",
+   "type": "drill",
+   "area": "academia",
+   "title": "Trocar a queda",
+   "subtitle": "Durante partidas",
+   "summary": "Alguém responde a quem derrubou seu companheiro?",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "trade",
+    "troca",
+    "equipe"
+   ],
+   "data": {
+    "skills": [
+     "squad",
+     "comunicacao"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 2,
+    "unit": "quedas respondidas em 10",
+    "max": 10,
+    "goals": [
+     3,
+     5,
+     7
+    ],
+    "less": false,
+    "related": [
+     "guia/squad",
+     "guia/derrubado"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Some dez quedas da equipe, em quantas partidas precisar.",
+      "Depois de cada uma, pergunte: alguém acertou quem atirou, nos segundos seguintes?",
+      "Confira no replay quando ficar em dúvida."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As quedas em que o atirador foi atingido antes de sair da vista."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Correr para reviver primeiro.",
+      "Ficar longe demais para responder."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-replay"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/dois-angulos",
+   "type": "drill",
+   "area": "academia",
+   "title": "Brigas com dois ângulos",
+   "subtitle": "Durante partidas",
+   "summary": "Atacar sempre de dois lados.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "crossfire",
+    "fogo",
+    "cruzado",
+    "flanco"
+   ],
+   "data": {
+    "skills": [
+     "squad"
+    ],
+    "where": "partida",
+    "minutes": 0,
+    "level": 3,
+    "unit": "brigas com dois ângulos em 5",
+    "max": 5,
+    "goals": [
+     1,
+     2,
+     4
+    ],
+    "less": false,
+    "related": [
+     "guia/flanco",
+     "guia/squad"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Em cinco brigas, combinem quem segura a frente e quem abre o lado.",
+      "Só avancem quando os dois disserem que estão prontos.",
+      "Vejam no 2D Replay se havia mesmo um ângulo entre vocês."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "As brigas em que duas pessoas atiraram no mesmo inimigo a partir de lados diferentes."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Abrir tanto que ninguém consegue ajudar.",
+      "Avançar sem avisar."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-flanking"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  },
+  {
+   "id": "treino/prova-de-decisao",
+   "type": "drill",
+   "area": "academia",
+   "title": "Prova de decisão",
+   "subtitle": "Aqui no Atlas",
+   "summary": "Dez situações sorteadas. O Atlas corrige e guarda a nota.",
+   "keywords": [
+    "treino",
+    "exercício",
+    "praticar",
+    "treinar",
+    "quiz",
+    "teste",
+    "prova",
+    "avaliação",
+    "situações"
+   ],
+   "data": {
+    "skills": [
+     "posicionamento",
+     "zona",
+     "sobrevivencia",
+     "comunicacao",
+     "squad",
+     "duelo",
+     "longa",
+     "mira",
+     "recoil",
+     "movimentacao"
+    ],
+    "where": "atlas",
+    "minutes": 5,
+    "level": 1,
+    "unit": "acertos em 10",
+    "max": 10,
+    "goals": [
+     6,
+     8,
+     9
+    ],
+    "less": false,
+    "related": [
+     "aula/decidir"
+    ],
+    "exam": true
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Como fazer",
+     "items": [
+      "Escolha o assunto ou deixe misturado.",
+      "Leia a situação e responda.",
+      "Nas erradas, abra a página indicada antes de refazer."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que contar",
+     "text": "A nota entra sozinha nos seus resultados."
+    },
+    {
+     "t": "list",
+     "title": "O que costuma estragar o treino",
+     "items": [
+      "Refazer na hora só para subir a nota. Espere outro dia."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Treino",
+    "notes": "As metas são sugestão do Atlas, não um padrão oficial. Compare você com você."
+   }
+  }
+ ],
+ "documents": {
+  "skills": [
+   {
+    "id": "mira",
+    "name": "Mira",
+    "goal": "Acertar mais cedo e com menos movimento.",
+    "lessons": [
+     "aula/mira",
+     "aula/usar-o-treino"
+    ],
+    "guides": [
+     "guia/mira"
+    ],
+    "test": "treino/aim-lab"
+   },
+   {
+    "id": "recoil",
+    "name": "Recoil",
+    "goal": "Segurar a rajada na distância em que você briga.",
+    "lessons": [
+     "aula/controle-de-recoil",
+     "aula/acessorios",
+     "aula/usar-o-treino"
+    ],
+    "guides": [
+     "guia/recoil"
+    ],
+    "test": "treino/carregador-100"
+   },
+   {
+    "id": "movimentacao",
+    "name": "Movimentação",
+    "goal": "Mostrar menos de você a cada passo.",
+    "lessons": [
+     "aula/movimentacao-e-peek",
+     "aula/cair-mais-rapido"
+    ],
+    "guides": [
+     "guia/movimentacao",
+     "guia/peek"
+    ],
+    "test": "treino/trocar-peeks"
+   },
+   {
+    "id": "posicionamento",
+    "name": "Posicionamento",
+    "goal": "Escolher lugares que se defendem sozinhos.",
+    "lessons": [
+     "aula/posicionamento-e-angulos",
+     "aula/escala-dos-mapas",
+     "aula/fim-de-partida"
+    ],
+    "guides": [
+     "guia/complexos",
+     "guia/campo-e-montanha",
+     "guia/ultimos-circulos"
+    ],
+    "test": "treino/lados-abertos"
+   },
+   {
+    "id": "duelo",
+    "name": "Combate 1 contra 1",
+    "goal": "Ganhar a troca de perto.",
+    "lessons": [
+     "aula/movimentacao-e-peek",
+     "aula/ouvir-antes",
+     "aula/mira"
+    ],
+    "guides": [
+     "guia/peek",
+     "guia/distancias",
+     "guia/construcoes",
+     "guia/contra-varios"
+    ],
+    "test": "treino/percurso-interno"
+   },
+   {
+    "id": "longa",
+    "name": "Longa distância",
+    "goal": "Acertar o primeiro tiro longe.",
+    "lessons": [
+     "aula/tiro-longo",
+     "aula/ler-ficha-de-arma"
+    ],
+    "guides": [
+     "guia/distancias",
+     "guia/recoil"
+    ],
+    "test": "treino/alvos-400"
+   },
+   {
+    "id": "zona",
+    "name": "Leitura de zona",
+    "goal": "Chegar antes e por um caminho seguro.",
+    "lessons": [
+     "aula/zona-segura",
+     "aula/rotacoes",
+     "aula/fim-de-partida"
+    ],
+    "guides": [
+     "guia/zona-azul",
+     "guia/rotacoes",
+     "guia/leitura-de-zona",
+     "guia/pontes-e-gargalos"
+    ],
+    "test": "treino/dentro-na-hora"
+   },
+   {
+    "id": "sobrevivencia",
+    "name": "Sobrevivência",
+    "goal": "Morrer menos por erro que dava para evitar.",
+    "lessons": [
+     "aula/cura-e-protecao",
+     "aula/pouso-e-loot",
+     "aula/rever-partidas",
+     "aula/decidir"
+    ],
+    "guides": [
+     "guia/terceira-equipe",
+     "guia/regiao-cercada",
+     "guia/pouso-e-loot",
+     "guia/cura-e-energia"
+    ],
+    "test": "treino/por-que-cai"
+   },
+   {
+    "id": "comunicacao",
+    "name": "Comunicação",
+    "goal": "Dizer o que ajuda, na hora certa.",
+    "lessons": [
+     "aula/comunicacao-e-funcoes",
+     "aula/decidir"
+    ],
+    "guides": [
+     "guia/squad",
+     "guia/derrubado"
+    ],
+    "test": "treino/avisos-completos"
+   },
+   {
+    "id": "squad",
+    "name": "Jogo em squad",
+    "goal": "Brigar em grupo, não em fila.",
+    "lessons": [
+     "aula/comunicacao-e-funcoes",
+     "aula/controle-de-complexo",
+     "aula/rotacoes"
+    ],
+    "guides": [
+     "guia/squad",
+     "guia/flanco",
+     "guia/construcoes"
+    ],
+    "test": "treino/troca-da-queda"
+   }
+  ],
+  "situations": [
+   {
+    "skills": [
+     "mira",
+     "recoil"
+    ],
+    "q": "Um inimigo aparece a 20 m enquanto você corre. O que decide a troca?",
+    "options": [
+     "Onde a mira já estava",
+     "A velocidade do clique",
+     "O DPI do mouse"
+    ],
+    "answer": 0,
+    "why": "Com a mira perto do alvo, o ajuste é pequeno. Velocidade só ajuda depois disso.",
+    "from": "guia/mira"
+   },
+   {
+    "skills": [
+     "mira",
+     "duelo"
+    ],
+    "q": "Você vai entrar em uma sala. Para onde aponta a mira?",
+    "options": [
+     "Para o canto em que alguém se esconderia, na altura da cabeça",
+     "Para o meio da porta",
+     "Para o chão, para não gastar atenção"
+    ],
+    "answer": 0,
+    "why": "A mira espera no lugar provável, e o tiro vira um ajuste curto.",
+    "from": "guia/mira"
+   },
+   {
+    "skills": [
+     "mira"
+    ],
+    "q": "Seu flick passa do alvo quase sempre. O que mudar primeiro?",
+    "options": [
+     "Diminuir a velocidade até acertar",
+     "Aumentar a sensibilidade",
+     "Atirar mais vezes"
+    ],
+    "answer": 0,
+    "why": "Acerto vem antes de velocidade. Mudar a sensibilidade toda hora apaga o que você treinou.",
+    "from": "aula/mira"
+   },
+   {
+    "skills": [
+     "recoil"
+    ],
+    "q": "Os furos formam uma linha entrando no chão abaixo do alvo. O que houve?",
+    "options": [
+     "Você puxou demais",
+     "Você puxou de menos",
+     "A mira está errada"
+    ],
+    "answer": 0,
+    "why": "Linha para baixo é excesso de compensação. Para cima, é falta.",
+    "from": "aula/controle-de-recoil"
+   },
+   {
+    "skills": [
+     "recoil",
+     "longa"
+    ],
+    "q": "Alvo parado a 150 m, com fuzil. Como atirar?",
+    "options": [
+     "Rajadas de 4 a 6 tiros, deixando a mira voltar",
+     "Segurar o gatilho",
+     "Atirar andando"
+    ],
+    "answer": 0,
+    "why": "Longe, o fim da rajada se perde. A pausa devolve a mira.",
+    "from": "guia/recoil"
+   },
+   {
+    "skills": [
+     "recoil"
+    ],
+    "q": "Você joga com a M416 completa. Como treinar?",
+    "options": [
+     "Com a mesma arma e os mesmos acessórios",
+     "Sem acessórios, para ficar mais difícil",
+     "Cada dia com uma arma"
+    ],
+    "answer": 0,
+    "why": "A mão aprende um recuo específico. Treine o que você usa.",
+    "from": "aula/usar-o-treino"
+   },
+   {
+    "skills": [
+     "movimentacao",
+     "duelo"
+    ],
+    "q": "Você abriu a quina, errou e voltou. E agora?",
+    "options": [
+     "Mudar de altura ou de lado",
+     "Abrir igual, mais rápido",
+     "Recarregar no lugar e abrir igual"
+    ],
+    "answer": 0,
+    "why": "O outro já deixou a mira no ponto em que você apareceu.",
+    "from": "guia/peek"
+   },
+   {
+    "skills": [
+     "movimentacao",
+     "posicionamento"
+    ],
+    "q": "Faltam 100 m de campo até a pedra. O que fazer antes de correr?",
+    "options": [
+     "Ver se há dobra de terreno ou usar fumaça",
+     "Pular enquanto corre",
+     "Ir andando para não fazer barulho"
+    ],
+    "answer": 0,
+    "why": "Terreno e fumaça tiram você da vista. Pular não para bala.",
+    "from": "guia/campo-e-montanha"
+   },
+   {
+    "skills": [
+     "movimentacao"
+    ],
+    "q": "Você precisa passar por cima de um morro. Como?",
+    "options": [
+     "Agachado, em diagonal e fora do topo",
+     "Pelo ponto mais alto, para ver mais",
+     "Parando no topo para olhar"
+    ],
+    "answer": 0,
+    "why": "No topo, sua silhueta aparece contra o céu.",
+    "from": "guia/complexos"
+   },
+   {
+    "skills": [
+     "posicionamento"
+    ],
+    "q": "Qual é o melhor sinal de uma posição forte?",
+    "options": [
+     "Pouca gente consegue atirar em você ao mesmo tempo",
+     "É o ponto mais alto do mapa",
+     "Tem muito loot"
+    ],
+    "answer": 0,
+    "why": "Altura ajuda, mas o que protege é ter poucos lados abertos e uma saída.",
+    "from": "guia/complexos"
+   },
+   {
+    "skills": [
+     "posicionamento",
+     "zona"
+    ],
+    "q": "Uma casa no meio do campo está dentro do círculo final. O que pesa contra ela?",
+    "options": [
+     "Pode ser cercada e tem saídas conhecidas",
+     "Não tem loot",
+     "Faz barulho"
+    ],
+    "answer": 0,
+    "why": "Prédio protege na briga, mas vira caixa quando há várias equipes em volta.",
+    "from": "guia/ultimos-circulos"
+   },
+   {
+    "skills": [
+     "duelo"
+    ],
+    "q": "Vida cheia, você ouve alguém recarregar atrás da parede ao lado. O que fazer?",
+    "options": [
+     "Avançar agora",
+     "Esperar ele terminar",
+     "Trocar de arma"
+    ],
+    "answer": 0,
+    "why": "O barulho de recarga abre uma janela curta. Quem espera perde a vantagem.",
+    "from": "guia/som"
+   },
+   {
+    "skills": [
+     "duelo"
+    ],
+    "q": "O inimigo sabe que você está na sala e segura a porta. Qual a saída?",
+    "options": [
+     "Mudar de ângulo ou usar granada",
+     "Entrar correndo",
+     "Atirar na parede"
+    ],
+    "answer": 0,
+    "why": "Entrar em um ângulo já marcado favorece quem espera.",
+    "from": "guia/construcoes"
+   },
+   {
+    "skills": [
+     "duelo"
+    ],
+    "q": "Dois inimigos perto, você sozinho. O que procurar?",
+    "options": [
+     "Um lugar em que só um consiga ver você",
+     "Um lugar aberto para se mexer",
+     "O caído, para finalizar"
+    ],
+    "answer": 0,
+    "why": "Isolar transforma 1 contra 2 em dois duelos.",
+    "from": "guia/contra-varios"
+   },
+   {
+    "skills": [
+     "longa"
+    ],
+    "q": "Sua mira está zerada em 300 m e o inimigo aparece a 100 m. O tiro vai para onde?",
+    "options": [
+     "Alto",
+     "Baixo",
+     "No centro"
+    ],
+    "answer": 0,
+    "why": "A zeragem só vale para a distância escolhida. Mais perto, a bala passa por cima.",
+    "from": "aula/tiro-longo"
+   },
+   {
+    "skills": [
+     "longa"
+    ],
+    "q": "Com mira de 4x, um alvo a 300 m. O que fazer?",
+    "options": [
+     "Mirar acima, usando as marcas da mira",
+     "Aumentar a zeragem",
+     "Mirar no centro"
+    ],
+    "answer": 0,
+    "why": "A 4x fica fixa em 100 m. A correção é na mão.",
+    "from": "aula/tiro-longo"
+   },
+   {
+    "skills": [
+     "longa"
+    ],
+    "q": "Alvo correndo de lado a 250 m. Onde mirar?",
+    "options": [
+     "À frente dele",
+     "No centro dele",
+     "Atrás dele"
+    ],
+    "answer": 0,
+    "why": "A bala leva tempo para chegar.",
+    "from": "aula/tiro-longo"
+   },
+   {
+    "skills": [
+     "zona"
+    ],
+    "q": "O próximo círculo apareceu longe. Você tem carro e meia mochila. O que fazer?",
+    "options": [
+     "Sair agora",
+     "Completar a mochila",
+     "Esperar a zona empurrar os outros"
+    ],
+    "answer": 0,
+    "why": "Saída cedo com carro deixa você escolher a cobertura.",
+    "from": "guia/rotacoes"
+   },
+   {
+    "skills": [
+     "zona"
+    ],
+    "q": "Alguém diz que sabe exatamente onde será o último círculo. Você acredita?",
+    "options": [
+     "Não: ele fica dentro do atual, mas a posição é sorteada",
+     "Sim, sempre puxa para o centro",
+     "Sim, depois da fase 3"
+    ],
+    "answer": 0,
+    "why": "Dá para saber os limites, não o ponto.",
+    "from": "guia/leitura-de-zona"
+   },
+   {
+    "skills": [
+     "zona"
+    ],
+    "q": "A zona já pegou você e a cobertura fica a 150 m. Melhor plano?",
+    "options": [
+     "Uma corrida só, direta",
+     "Parar para curar várias vezes no caminho",
+     "Lutar com quem está perto"
+    ],
+    "answer": 0,
+    "why": "Cada parada aumenta o tempo na zona azul, e o dano sobe com o tempo.",
+    "from": "guia/rotacoes"
+   },
+   {
+    "skills": [
+     "sobrevivencia",
+     "zona"
+    ],
+    "q": "Você venceu uma briga barulhenta. Primeiro passo?",
+    "options": [
+     "Cobertura e cura",
+     "Abrir todas as caixas",
+     "Subir no telhado para olhar"
+    ],
+    "answer": 0,
+    "why": "O barulho chama outra equipe, e você está ferido.",
+    "from": "guia/terceira-equipe"
+   },
+   {
+    "skills": [
+     "sobrevivencia"
+    ],
+    "q": "Duas equipes brigam a 200 m, e você está bem coberto e dentro do círculo. O que fazer?",
+    "options": [
+     "Observar e só agir se houver caminho coberto",
+     "Atirar nas duas",
+     "Correr até lá"
+    ],
+    "answer": 0,
+    "why": "Atirar cedo mostra você para todos.",
+    "from": "guia/terceira-equipe"
+   },
+   {
+    "skills": [
+     "sobrevivencia"
+    ],
+    "q": "Restam 30 segundos de espera da zona e falta uma mira. Você já tem arma, colete e cura. E agora?",
+    "options": [
+     "Ir embora",
+     "Procurar em mais duas casas",
+     "Esperar alguém passar"
+    ],
+    "answer": 0,
+    "why": "Posição vale mais que a mira que falta.",
+    "from": "guia/pouso-e-loot"
+   },
+   {
+    "skills": [
+     "comunicacao"
+    ],
+    "q": "Você caiu. O que dizer primeiro?",
+    "options": [
+     "Onde está quem atirou",
+     "Que precisa de ajuda",
+     "Que foi azar"
+    ],
+    "answer": 0,
+    "why": "A informação permite responder ao atirador enquanto ele está exposto.",
+    "from": "guia/squad"
+   },
+   {
+    "skills": [
+     "comunicacao"
+    ],
+    "q": "Qual aviso é completo?",
+    "options": [
+     "Um, leste, 60 metros, sem colete",
+     "Tem um na casa",
+     "Estão vindo"
+    ],
+    "answer": 0,
+    "why": "Direção, distância e estado. Quem ouve já sabe para onde mirar.",
+    "from": "guia/squad"
+   },
+   {
+    "skills": [
+     "comunicacao",
+     "squad"
+    ],
+    "q": "Sua equipe está invadindo. Quem fala?",
+    "options": [
+     "Quem está entrando",
+     "Todos, para ninguém perder nada",
+     "Ninguém"
+    ],
+    "answer": 0,
+    "why": "Muita voz esconde o som dos passos e a informação de quem está na frente.",
+    "from": "guia/squad"
+   },
+   {
+    "skills": [
+     "squad"
+    ],
+    "q": "Quatro pessoas atrás do mesmo muro. Qual o risco?",
+    "options": [
+     "Uma granada acerta todos, e o inimigo vigia um lado só",
+     "Falta munição",
+     "Nenhum"
+    ],
+    "answer": 0,
+    "why": "Abrir um segundo ângulo divide a atenção do inimigo.",
+    "from": "guia/squad"
+   },
+   {
+    "skills": [
+     "squad"
+    ],
+    "q": "Vão dividir a equipe em duas duplas. Qual é o limite?",
+    "options": [
+     "Continuar conseguindo ajudar uma à outra",
+     "Ficar no máximo a 20 metros",
+     "Cada dupla em um prédio diferente do mapa"
+    ],
+    "answer": 0,
+    "why": "Longe demais, viram duas brigas de 2 contra 4.",
+    "from": "guia/rotacoes"
+   },
+   {
+    "skills": [
+     "squad"
+    ],
+    "q": "O companheiro caiu, e o atirador continua vivo. O que fazer primeiro?",
+    "options": [
+     "Acertar ou afastar o atirador",
+     "Reviver",
+     "Jogar fumaça longe"
+    ],
+    "answer": 0,
+    "why": "Reviver sob mira costuma custar mais um.",
+    "from": "guia/derrubado"
+   }
+  ]
+ }
+}

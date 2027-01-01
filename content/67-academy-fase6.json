@@ -1,0 +1,96 @@
+{
+ "id": "academia-fase6",
+ "version": 1,
+ "entries": [
+  {
+   "id": "aula/scrims-e-analise",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Scrims e análise de partidas",
+   "subtitle": "Aula de 10 minutos",
+   "summary": "Treinar com objetivo, registrar as decisões e achar o erro que se repete.",
+   "keywords": [
+    "scrim",
+    "scrims",
+    "análise",
+    "diário",
+    "equipe",
+    "partida",
+    "revisão"
+   ],
+   "data": {
+    "minutes": 10,
+    "level": 4,
+    "related": [
+     "guia/scrims",
+     "guia/estudar-partidas",
+     "guia/funcoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Jogar muito não basta. A equipe melhora quando sabe qual decisão está custando partidas."
+    },
+    {
+     "t": "steps",
+     "title": "Um bloco de treino",
+     "items": [
+      "Escolham um objetivo só.",
+      "Joguem de três a cinco partidas com ele.",
+      "Anotem lugar, abates e três momentos de cada uma no Diário.",
+      "Vejam no resumo em que fase e em que tipo de decisão vocês mais erram.",
+      "Esse é o objetivo do próximo bloco."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Rever sem brigar",
+     "items": [
+      "Comecem pelo que funcionou.",
+      "Falem da decisão, não da pessoa.",
+      "Uma mudança por vez."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Registre as suas próximas cinco partidas no Diário, com pelo menos três momentos cada.",
+      "Assista a uma partida oficial e marque só as rotações de uma equipe."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "A equipe foi mal em quatro partidas de treino testando um pouso novo. O que concluir?",
+     "options": [
+      "O pouso é ruim",
+      "Ainda pouco: compare as decisões, não só o placar",
+      "Voltar ao antigo já"
+     ],
+     "answer": 1,
+     "why": "Placar de treino engana. O que vale é saber por que cada partida terminou cedo."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "sy-scrims"
+     },
+     {
+      "id": "sy-replay"
+     },
+     {
+      "id": "my-replay"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-27",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo"
+   }
+  }
+ ]
+}

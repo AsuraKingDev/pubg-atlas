@@ -1,0 +1,3008 @@
+{
+ "id": "tatica",
+ "version": 1,
+ "entries": [
+  {
+   "id": "guia/mochila",
+   "type": "guide",
+   "area": "mochila",
+   "title": "Mochila",
+   "subtitle": "Quanto levar de cada coisa",
+   "summary": "Escolha as armas e a mochila. O Atlas divide o espaço entre munição, cura, energia e granadas.",
+   "keywords": [
+    "mochila",
+    "inventário",
+    "levar",
+    "quanto",
+    "quantas",
+    "quantidade",
+    "munição",
+    "balas",
+    "bala",
+    "556",
+    "5.56",
+    "762",
+    "7.62",
+    "granadas",
+    "kit",
+    "kits",
+    "analgésico",
+    "energético",
+    "bandagem",
+    "bandagens",
+    "peso",
+    "espaço",
+    "capacidade",
+    "loadout",
+    "backpack",
+    "recomendar"
+   ],
+   "data": {
+    "group": "base",
+    "kit": {
+     "base": 70,
+     "vest": 50,
+     "packs": [
+      0,
+      150,
+      200,
+      250
+     ],
+     "ammo": {
+      "5.56mm": {
+       "w": 0.5,
+       "step": 10
+      },
+      "7.62mm": {
+       "w": 0.6,
+       "step": 10
+      },
+      "9mm": {
+       "w": 0.3,
+       "step": 10
+      },
+      ".45 ACP": {
+       "w": 0.4,
+       "step": 10
+      },
+      "12 Gauge": {
+       "w": 1.25,
+       "step": 5
+      },
+      "12 Gauge Slug": {
+       "w": 1.25,
+       "step": 5
+      },
+      ".300 Magnum": {
+       "w": 1,
+       "step": 5
+      },
+      "Bolt": {
+       "w": 1,
+       "step": 5
+      }
+     },
+     "rounds": {
+      "ar": {
+       "n": [
+        120,
+        150,
+        180
+       ],
+       "guide": true
+      },
+      "dmr": {
+       "n": [
+        40,
+        50,
+        60
+       ],
+       "guide": true
+      },
+      "sr": {
+       "n": [
+        40,
+        50,
+        60
+       ],
+       "guide": true
+      },
+      "smg": {
+       "n": [
+        120,
+        150,
+        180
+       ]
+      },
+      "lmg": {
+       "n": [
+        150,
+        200,
+        250
+       ]
+      },
+      "sg": {
+       "n": [
+        20,
+        25,
+        35
+       ]
+      },
+      "pistol": {
+       "n": [
+        30,
+        30,
+        45
+       ]
+      },
+      "special": {
+       "n": [
+        15,
+        20,
+        30
+       ]
+      }
+     },
+     "items": [
+      {
+       "id": "fak",
+       "name": "First Aid Kit",
+       "pt": "primeiros socorros",
+       "cat": "cura",
+       "w": 10,
+       "plan": {
+        "equilibrado": [
+         2,
+         4
+        ],
+        "combate": [
+         2,
+         4
+        ],
+        "sobreviver": [
+         3,
+         5
+        ]
+       },
+       "why": "Cada um leva a vida até 75 em um uso só. É a cura principal depois de uma troca."
+      },
+      {
+       "id": "smoke",
+       "name": "Smoke Grenade",
+       "pt": "fumaça",
+       "cat": "granada",
+       "w": 14,
+       "plan": {
+        "equilibrado": [
+         2,
+         2
+        ],
+        "combate": [
+         1,
+         2
+        ],
+        "sobreviver": [
+         2,
+         3
+        ]
+       },
+       "team": 1,
+       "why": "Atravessa campo aberto, cobre a cura e o resgate. Em equipe vai uma a mais."
+      },
+      {
+       "id": "bandage",
+       "name": "Bandage",
+       "pt": "bandagem",
+       "cat": "cura",
+       "w": 2,
+       "step": 5,
+       "plan": {
+        "equilibrado": [
+         5,
+         10
+        ],
+        "combate": [
+         5,
+         5
+        ],
+        "sobreviver": [
+         5,
+         10
+        ]
+       },
+       "why": "Leve e comum. Serve para dano pequeno, até 75 de vida."
+      },
+      {
+       "id": "energy",
+       "name": "Energy Drink",
+       "pt": "energético",
+       "cat": "energia",
+       "w": 4,
+       "plan": {
+        "equilibrado": [
+         2,
+         4
+        ],
+        "combate": [
+         3,
+         5
+        ],
+        "sobreviver": [
+         3,
+         6
+        ]
+       },
+       "why": "Uso mais rápido entre os itens de energia e só 4 de peso."
+      },
+      {
+       "id": "pain",
+       "name": "Painkiller",
+       "pt": "analgésico",
+       "cat": "energia",
+       "w": 6,
+       "plan": {
+        "equilibrado": [
+         1,
+         2
+        ],
+        "combate": [
+         1,
+         3
+        ],
+        "sobreviver": [
+         2,
+         4
+        ]
+       },
+       "why": "Enche 60 da barra de energia, que recupera vida acima de 75."
+      },
+      {
+       "id": "frag",
+       "name": "Frag Grenade",
+       "pt": "granada de fragmentação",
+       "cat": "granada",
+       "w": 27,
+       "plan": {
+        "equilibrado": [
+         1,
+         2
+        ],
+        "combate": [
+         2,
+         3
+        ],
+        "sobreviver": [
+         0,
+         1
+        ]
+       },
+       "why": "Tira gente de trás da cobertura, mas uma pesa tanto quanto 54 balas de 5.56."
+      },
+      {
+       "id": "medkit",
+       "name": "Med Kit",
+       "pt": "kit médico",
+       "cat": "cura",
+       "w": 15,
+       "plan": {
+        "equilibrado": [
+         0,
+         1
+        ],
+        "combate": [
+         0,
+         1
+        ],
+        "sobreviver": [
+         1,
+         2
+        ]
+       },
+       "why": "O único que leva direto a 100. É raro: sem ele, leve um First Aid Kit a mais."
+      },
+      {
+       "id": "molotov",
+       "name": "Molotov",
+       "pt": "coquetel molotov",
+       "cat": "granada",
+       "w": 16,
+       "plan": {
+        "equilibrado": [
+         0,
+         1
+        ],
+        "combate": [
+         0,
+         1
+        ],
+        "sobreviver": [
+         0,
+         1
+        ]
+       },
+       "why": "Expulsa quem está parado em um canto e nega o resgate."
+      },
+      {
+       "id": "stun",
+       "name": "Stun Grenade",
+       "pt": "granada de atordoamento",
+       "cat": "granada",
+       "w": 12,
+       "plan": {
+        "equilibrado": [
+         0,
+         0
+        ],
+        "combate": [
+         0,
+         1
+        ],
+        "sobreviver": [
+         0,
+         0
+        ]
+       },
+       "why": "Cega a sala antes de você entrar."
+      }
+     ],
+     "extras": [
+      {
+       "id": "adrenaline",
+       "name": "Adrenaline Syringe",
+       "pt": "adrenalina",
+       "w": 10
+      },
+      {
+       "id": "pickup",
+       "name": "Emergency Pickup",
+       "pt": "resgate aéreo",
+       "w": 50
+      },
+      {
+       "id": "jerry",
+       "name": "Gas Can",
+       "pt": "galão de gasolina",
+       "w": 20
+      },
+      {
+       "id": "shield",
+       "name": "Folded Shield",
+       "pt": "escudo dobrável",
+       "w": 30
+      },
+      {
+       "id": "mortar",
+       "name": "Mortar",
+       "pt": "morteiro, sem munição",
+       "w": 50
+      },
+      {
+       "id": "shell",
+       "name": "Mortar Shell",
+       "pt": "munição de morteiro",
+       "w": 20
+      }
+     ]
+    },
+    "related": [
+     "guia/inventario",
+     "guia/cura-e-energia",
+     "guia/morteiro",
+     "aula/interface-e-inventario"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Quanto pesa cada item",
+     "cols": [
+      "Item",
+      "Peso",
+      "Origem"
+     ],
+     "rows": [
+      [
+       "Bala 5.56",
+       "0,5",
+       "Comunidade"
+      ],
+      [
+       "Bala 7.62",
+       "0,6",
+       "Oficial, 34.1"
+      ],
+      [
+       "Bala 9 mm",
+       "0,3",
+       "Conta: 0,375 menos os 20% da 33.1"
+      ],
+      [
+       "Bala .45",
+       "0,4",
+       "Comunidade"
+      ],
+      [
+       "Cartucho 12",
+       "1,25",
+       "Comunidade"
+      ],
+      [
+       "Bala .300",
+       "1",
+       "Comunidade"
+      ],
+      [
+       "Virote",
+       "1",
+       "Oficial, 44.2"
+      ],
+      [
+       "Bandage",
+       "2",
+       "Comunidade"
+      ],
+      [
+       "First Aid Kit",
+       "10",
+       "Comunidade"
+      ],
+      [
+       "Med Kit",
+       "15",
+       "Oficial, 42.1"
+      ],
+      [
+       "Energy Drink",
+       "4",
+       "Comunidade"
+      ],
+      [
+       "Painkiller",
+       "6",
+       "Oficial, 42.1"
+      ],
+      [
+       "Adrenaline Syringe",
+       "10",
+       "Oficial, 42.1"
+      ],
+      [
+       "Smoke Grenade",
+       "14",
+       "Oficial, 2018"
+      ],
+      [
+       "Stun Grenade",
+       "12",
+       "Oficial, 2018"
+      ],
+      [
+       "Molotov",
+       "16",
+       "Oficial, 2018"
+      ],
+      [
+       "Frag Grenade",
+       "27",
+       "Notas da 6.2"
+      ]
+     ],
+     "note": "C4, Sticky Bomb, granada de zona azul, bala 5.7 e bala .50 ficaram de fora: não há peso atual confirmado."
+    },
+    {
+     "t": "table",
+     "title": "Quanto espaço você tem",
+     "cols": [
+      "De onde vem",
+      "Espaço"
+     ],
+     "rows": [
+      [
+       "Personagem",
+       "70"
+      ],
+      [
+       "Colete, de qualquer nível",
+       "50"
+      ],
+      [
+       "Mochila nível 1",
+       "150"
+      ],
+      [
+       "Mochila nível 2",
+       "200"
+      ],
+      [
+       "Mochila nível 3",
+       "250"
+      ]
+     ],
+     "note": "O espaço das mochilas aparece na nota da 41.1. A 28.2 passou para o personagem o espaço do antigo cinto."
+    },
+    {
+     "t": "list",
+     "title": "Como a sugestão é feita",
+     "items": [
+      "Primeiro entra o mínimo de cada item, na ordem de importância. Depois o espaço que sobra é dividido.",
+      "Fuzil: 120 a 180 balas. DMR e sniper: 40 a 60. São as faixas do guia do Mythras.",
+      "Granadas: 2 fumaças, 1 ou 2 frags e 1 molotov, também do guia.",
+      "Cura, energia, submetralhadora, metralhadora, escopeta, pistola e besta: nenhuma fonte de PC dá um número confiável, então a quantidade é estimativa do Atlas.",
+      "Duas armas do mesmo calibre dividem a munição. A segunda arma automática conta só metade."
+     ],
+     "status": "estimativa"
+    },
+    {
+     "t": "list",
+     "title": "Ajuste ao seu jogo",
+     "items": [
+      "Ficou sem bala em duas partidas seguidas? Suba 30.",
+      "Terminou com mais bala do que gastou nas últimas brigas? Largue parte e leve cura.",
+      "Trocou de arma? Largue a munição da antiga na hora.",
+      "Com a mochila cheia, H ainda carrega um item na mão (43.1)."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-ammo-types"
+     },
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "my-throwables-utility"
+     },
+     {
+      "id": "n8170"
+     },
+     {
+      "id": "n7988"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "n9926"
+     },
+     {
+      "id": "n7083"
+     },
+     {
+      "id": "n1733"
+     },
+     {
+      "id": "psu-6-2"
+     },
+     {
+      "id": "namu-itens"
+     },
+     {
+      "id": "wiki-municao"
+     },
+     {
+      "id": "patch-44-2"
+     },
+     {
+      "id": "n11057"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os pesos misturam nota oficial e comunidade; a tabela diz qual é qual. As quantidades são um ponto de partida, não um dado oficial."
+   }
+  },
+  {
+   "id": "guia/rotacoes",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Rotações",
+   "subtitle": "Sete jeitos de chegar ao próximo círculo",
+   "summary": "Quando usar cada um, o que você ganha e o que arrisca.",
+   "keywords": [
+    "rotação",
+    "rotacionar",
+    "rotações",
+    "antecipada",
+    "tardia",
+    "early",
+    "late",
+    "edge",
+    "center",
+    "borda",
+    "centro",
+    "emergência",
+    "dividida",
+    "split",
+    "compound",
+    "segundo",
+    "círculo",
+    "segura"
+   ],
+   "data": {
+    "group": "rotacao",
+    "schemes": [
+     {
+      "name": "Antecipada",
+      "use": "O próximo círculo está longe, você tem carro ou ainda é começo de partida.",
+      "plus": "Você escolhe a cobertura e vê os outros chegarem.",
+      "minus": "Todo mundo ainda está de olho aberto, e você decide sem saber o círculo seguinte.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       62,
+       40,
+       23
+      ],
+      "you": [
+       18,
+       74
+      ],
+      "paths": [
+       [
+        [
+         18,
+         74
+        ],
+        [
+         30,
+         60
+        ],
+        [
+         44,
+         54
+        ],
+        [
+         58,
+         38
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        80,
+        78
+       ],
+       [
+        30,
+        20
+       ]
+      ],
+      "walls": [
+       [
+        55,
+        33,
+        7,
+        6
+       ]
+      ]
+     },
+     {
+      "name": "Tardia",
+      "use": "Você já está perto do próximo círculo e tem cura para um erro.",
+      "plus": "Você sabe onde os outros estão e chega por trás deles.",
+      "minus": "Qualquer atraso vira tempo na zona azul, que machuca mais quanto mais você fica.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       62,
+       40,
+       23
+      ],
+      "you": [
+       34,
+       58
+      ],
+      "paths": [
+       [
+        [
+         34,
+         58
+        ],
+        [
+         41,
+         52
+        ],
+        [
+         47,
+         46
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        60,
+        30
+       ],
+       [
+        70,
+        48
+       ],
+       [
+        56,
+        46
+       ]
+      ],
+      "walls": [
+       [
+        31,
+        60,
+        6,
+        5
+       ],
+       [
+        45,
+        41,
+        5,
+        5
+       ]
+      ]
+     },
+     {
+      "name": "Pela borda",
+      "use": "Você joga sozinho ou em dupla, ou não conhece o centro.",
+      "plus": "A zona nas costas corta pela metade as direções de ataque.",
+      "minus": "Se o próximo círculo puxar para o outro lado, a travessia é longa.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       50,
+       42,
+       23
+      ],
+      "you": [
+       16,
+       68
+      ],
+      "paths": [
+       [
+        [
+         16,
+         68
+        ],
+        [
+         12,
+         50
+        ],
+        [
+         18,
+         32
+        ],
+        [
+         32,
+         30
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        52,
+        46
+       ],
+       [
+        64,
+        60
+       ]
+      ],
+      "walls": [
+       [
+        30,
+        26,
+        6,
+        6
+       ]
+      ]
+     },
+     {
+      "name": "Pelo centro",
+      "use": "Há um complexo ou morro forte no meio e você chega antes.",
+      "plus": "O próximo deslocamento tende a ser curto.",
+      "minus": "Vem gente de todos os lados.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       48,
+       52,
+       23
+      ],
+      "you": [
+       20,
+       28
+      ],
+      "paths": [
+       [
+        [
+         20,
+         28
+        ],
+        [
+         34,
+         38
+        ],
+        [
+         48,
+         50
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        80,
+        40
+       ],
+       [
+        52,
+        82
+       ],
+       [
+        24,
+        72
+       ]
+      ],
+      "walls": [
+       [
+        45,
+        47,
+        8,
+        7
+       ]
+      ]
+     },
+     {
+      "name": "De complexo em complexo",
+      "use": "O caminho tem casas ou muros em sequência.",
+      "plus": "Cada trecho aberto é curto.",
+      "minus": "Cada complexo pode estar ocupado. Olhe antes de entrar.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       66,
+       44,
+       23
+      ],
+      "you": [
+       14,
+       58
+      ],
+      "paths": [
+       [
+        [
+         14,
+         58
+        ],
+        [
+         28,
+         48
+        ],
+        [
+         44,
+         56
+        ],
+        [
+         60,
+         44
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        72,
+        72
+       ]
+      ],
+      "walls": [
+       [
+        25,
+        44,
+        7,
+        6
+       ],
+       [
+        41,
+        54,
+        7,
+        6
+       ],
+       [
+        58,
+        40,
+        7,
+        6
+       ]
+      ]
+     },
+     {
+      "name": "Dividida 2 e 2",
+      "use": "Squad com boa comunicação e dois pontos que se cobrem.",
+      "plus": "Uma dupla vê o que a outra não vê, e o inimigo é pego de dois lados.",
+      "minus": "Se as duplas ficarem longe demais, viram duas brigas de 2 contra 4.",
+      "now": [
+       50,
+       50,
+       46
+      ],
+      "next": [
+       56,
+       42,
+       23
+      ],
+      "you": [
+       22,
+       72
+      ],
+      "paths": [
+       [
+        [
+         22,
+         72
+        ],
+        [
+         28,
+         54
+        ],
+        [
+         40,
+         40
+        ]
+       ],
+       [
+        [
+         22,
+         72
+        ],
+        [
+         44,
+         68
+        ],
+        [
+         58,
+         56
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        62,
+        34
+       ]
+      ],
+      "walls": [
+       [
+        37,
+        35,
+        6,
+        6
+       ],
+       [
+        56,
+        54,
+        6,
+        6
+       ]
+      ]
+     },
+     {
+      "name": "De emergência",
+      "use": "A zona já está fechando em você.",
+      "plus": "Uma corrida única e direta custa menos vida do que várias paradas dentro da zona azul.",
+      "minus": "Você chega previsível. Guarde fumaça para o último trecho.",
+      "now": [
+       56,
+       46,
+       34
+      ],
+      "next": [
+       64,
+       40,
+       17
+      ],
+      "you": [
+       14,
+       70
+      ],
+      "paths": [
+       [
+        [
+         14,
+         70
+        ],
+        [
+         32,
+         58
+        ],
+        [
+         50,
+         48
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        46,
+        28
+       ]
+      ],
+      "smoke": [
+       [
+        40,
+        53,
+        5
+       ]
+      ]
+     }
+    ],
+    "related": [
+     "guia/leitura-de-zona",
+     "guia/zona-azul",
+     "guia/pontes-e-gargalos",
+     "aula/zona-segura"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Antes de sair",
+     "items": [
+      "Abra o mapa e veja se você já está dentro do círculo branco. Se estiver, talvez nem precise sair.",
+      "Procure a cobertura forte lá dentro: morro, muro, complexo.",
+      "Trace o caminho com menos campo aberto, mesmo que seja maior.",
+      "Marque pontes e estradas que outros vão usar.",
+      "Decida quem dirige e onde o carro para."
+     ],
+     "why": "Quem já sabe onde vai parar atravessa menos campo aberto. Sair sem destino custa tempo e mostra você."
+    },
+    {
+     "t": "table",
+     "title": "Que caminho pegar",
+     "cols": [
+      "Caminho",
+      "Bom para",
+      "Cuidado"
+     ],
+     "rows": [
+      [
+       "Por terreno",
+       "Chegar sem ser visto, usando valas e o lado de trás do morro",
+       "É mais lento"
+      ],
+      [
+       "Por estrada",
+       "Distância longa com carro",
+       "O caminho é previsível"
+      ],
+      [
+       "De veículo",
+       "Campo aberto e atraso",
+       "O motor avisa sua posição. Pare antes do trecho final"
+      ],
+      [
+       "De barco",
+       "Fugir das pontes",
+       "Sem cobertura na água"
+      ]
+     ],
+     "why": "Cada caminho troca tempo por exposição. A escolha depende de qual dos dois está faltando."
+    },
+    {
+     "t": "note",
+     "title": "O erro mais caro",
+     "text": "Sair tarde e devagar. Se for esperar, tenha caminho coberto, velocidade e cura. Sem isso, saia cedo."
+    },
+    {
+     "t": "quiz",
+     "q": "O círculo fechou longe, falta tempo e há um carro ao lado. E agora?",
+     "options": [
+      "Terminar de lotear e correr a pé",
+      "Sair já de carro e parar antes do destino",
+      "Esperar a zona chegar para saber quem passou"
+     ],
+     "answer": 1,
+     "why": "Longe e no começo, a saída antecipada de carro custa menos. Parar antes evita anunciar a chegada."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-blue-zone-rotation"
+     },
+     {
+      "id": "my-mid-game"
+     },
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "n10179"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os desenhos são esquemas para entender a ideia. Não representam um mapa nem uma partida real."
+   }
+  },
+  {
+   "id": "guia/leitura-de-zona",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Ler a zona",
+   "subtitle": "O que dá e o que não dá para prever",
+   "summary": "O próximo círculo sempre cabe dentro do atual. O resto é escolher bem o lugar.",
+   "keywords": [
+    "zona",
+    "círculo",
+    "previsão",
+    "prever",
+    "leitura",
+    "centro",
+    "borda",
+    "white",
+    "circle",
+    "safe"
+   ],
+   "data": {
+    "group": "rotacao",
+    "related": [
+     "guia/rotacoes",
+     "guia/zona-azul",
+     "guia/ultimos-circulos"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "O que se sabe",
+     "items": [
+      "O próximo círculo aparece no mapa antes de a zona andar.",
+      "Ele fica sempre dentro do atual.",
+      "O diâmetro cai para cerca da metade. É uma regra prática: a KRAFTON não publica o tamanho.",
+      "A posição exata é sorteada. Quem promete acertar está chutando."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Quatro perguntas quando o círculo aparece",
+     "items": [
+      "Já estou dentro dele?",
+      "Que morro, muro ou complexo domina a área?",
+      "Quem vai ter de cruzar campo aberto para entrar?",
+      "Que caminho me mostra menos?"
+     ],
+     "why": "As respostas dizem se você corre, espera ou fica, antes de a pressa decidir por você."
+    },
+    {
+     "t": "table",
+     "title": "Centro ou borda",
+     "cols": [
+      "Posição",
+      "A favor",
+      "Contra"
+     ],
+     "rows": [
+      [
+       "Centro",
+       "A pior rotação possível é curta",
+       "Ameaça de todos os lados"
+      ],
+      [
+       "Borda",
+       "Zona nas costas, menos direções para vigiar",
+       "Pode exigir atravessar o círculo todo"
+      ],
+      [
+       "Entre os dois",
+       "Meio-termo para quem não tem certeza",
+       "Precisa de cobertura boa para valer"
+      ]
+     ],
+     "why": "No centro você anda menos, mas é cercado. Na borda ninguém vem pelas costas, mas a zona cobra pressa."
+    },
+    {
+     "t": "table",
+     "title": "Quanto o erro custa",
+     "cols": [
+      "Momento",
+      "Como pensar"
+     ],
+     "rows": [
+      [
+       "Fases 1 e 2",
+       "Dá tempo de lotear mais um pouco ou desviar de uma briga"
+      ],
+      [
+       "Fases 3 e 4",
+       "Posição passa a valer mais que loot"
+      ],
+      [
+       "Fase 5 em diante",
+       "Esteja dentro antes de a zona andar"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você está exatamente no centro do círculo atual. Está seguro?",
+     "options": [
+      "Sim, o centro sempre fica dentro",
+      "Não, mas a rotação deve ser curta",
+      "Não, o centro é sempre o pior lugar"
+     ],
+     "answer": 1,
+     "why": "O próximo círculo pode encostar em uma borda e deixar o centro de fora. Mesmo assim, você nunca fica muito longe."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-zone-prediction"
+     },
+     {
+      "id": "my-mid-game"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     },
+     {
+      "id": "n10179"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/complexos",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Escolher um complexo",
+   "subtitle": "O que faz uma posição ser forte",
+   "summary": "Como reconhecer um lugar que se defende sozinho e um que vira armadilha.",
+   "keywords": [
+    "compound",
+    "complexo",
+    "posição",
+    "casa",
+    "muro",
+    "elevação",
+    "morro",
+    "altura",
+    "defender",
+    "posicionamento",
+    "gatekeep",
+    "controle",
+    "ângulos"
+   ],
+   "data": {
+    "group": "posicao",
+    "related": [
+     "guia/construcoes",
+     "guia/campo-e-montanha",
+     "guia/rotacoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Forte ou fraco",
+     "cols": [
+      "Sinal",
+      "Posição forte",
+      "Posição fraca"
+     ],
+     "rows": [
+      [
+       "Direções de ataque",
+       "Uma ou duas",
+       "Três ou mais"
+      ],
+      [
+       "Saída",
+       "Outra cobertura por perto",
+       "Uma porta só, com campo em volta"
+      ],
+      [
+       "Altura",
+       "Você olha de cima",
+       "Há um morro olhando para você"
+      ],
+      [
+       "Entorno",
+       "O inimigo precisa cruzar campo aberto",
+       "Muro ou mato leva até a sua porta"
+      ],
+      [
+       "Próximo círculo",
+       "Dentro, ou a um pulo",
+       "Precisa sair por onde todos olham"
+      ]
+     ],
+     "why": "Um lugar é bom quando dá para vigiar as entradas e ainda sair dele."
+    },
+    {
+     "t": "steps",
+     "title": "Ao chegar",
+     "items": [
+      "Pare fora e escute.",
+      "Repare em portas abertas e carros parados.",
+      "Conte entradas, andares e escadas.",
+      "Ocupe primeiro o ângulo mais perigoso.",
+      "Combine por onde sair se der errado."
+     ],
+     "why": "Quem já estava lá ouviu você chegar. Limpar antes de lotear evita morrer com a mochila aberta."
+    },
+    {
+     "t": "list",
+     "title": "Usar o terreno",
+     "items": [
+      "Dobra de terreno, morro e vala são a melhor cobertura do jogo e não explodem.",
+      "Passe a crista agachado e em diagonal, nunca pelo topo.",
+      "Fique um passo atrás da cobertura.",
+      "Prédio protege bem na briga, mas é uma caixa com entradas conhecidas."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Dois lugares dentro do círculo: uma casa isolada no campo ou uma pedra encostada em um morro. Qual tende a ser melhor no fim?",
+     "options": [
+      "A casa, porque tem parede dos quatro lados",
+      "A pedra, porque só pode ser atacada de um lado",
+      "Tanto faz"
+     ],
+     "answer": 1,
+     "why": "Uma posição que se expõe para uma direção só é mais fácil de segurar. A casa pode ser cercada."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-cover-concealment"
+     },
+     {
+      "id": "my-compound-clearing"
+     },
+     {
+      "id": "my-endgame-circle"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/pontes-e-gargalos",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Pontes e gargalos",
+   "subtitle": "Atravessar, desviar ou segurar",
+   "summary": "Ponte não tem cobertura e tem um caminho só. Trate como uma briga.",
+   "keywords": [
+    "ponte",
+    "pontes",
+    "gargalo",
+    "choke",
+    "gatekeeping",
+    "gatekeep",
+    "sosnovka",
+    "base",
+    "militar",
+    "travessia",
+    "barco",
+    "bloquear"
+   ],
+   "data": {
+    "group": "posicao",
+    "related": [
+     "barcos/erangel",
+     "mapa/erangel",
+     "guia/rotacoes"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Antes de atravessar",
+     "items": [
+      "Olhe com mira de aumento o outro lado e as barreiras.",
+      "Procure carro parado perto da saída.",
+      "Veja se existe barco ou outro caminho.",
+      "Se for de carro, vá sem parar e com alguém pronto para atirar do outro lado.",
+      "Tenha fumaça na mão para quando o carro parar."
+     ],
+     "why": "Na ponte não há cobertura nem desvio. Tudo que dá para descobrir precisa ser descoberto antes."
+    },
+    {
+     "t": "list",
+     "title": "Em Erangel",
+     "items": [
+      "A ilha de Sosnovka só tem duas pontes. Fora delas, é barco ou nado.",
+      "Quem cai na Base Militar precisa pensar na saída antes de lotear.",
+      "Georgopol também é dividida por pontes, só que mais curtas."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Segurar a passagem (gatekeeping)",
+     "items": [
+      "Funciona quando o círculo obriga os outros a passar por ali.",
+      "Fique com a zona atrás e a cobertura na frente.",
+      "Não atire no primeiro carro se ele ainda pode voltar.",
+      "Saia antes da zona. Quem segura demais fica preso do lado de fora."
+     ],
+     "why": "O círculo obriga os outros a vir até você, e você atira de quem está protegido."
+    },
+    {
+     "t": "quiz",
+     "q": "O círculo puxou para o norte e você está na Base Militar com um carro. Há um veículo parado no fim da ponte. O que fazer?",
+     "options": [
+      "Acelerar e torcer",
+      "Procurar um barco ou a outra ponte",
+      "Parar no meio e atirar"
+     ],
+     "answer": 1,
+     "why": "Carro parado na saída é o sinal clássico de emboscada. No meio da ponte não há onde se esconder."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-bridge-crossing"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     },
+     {
+      "id": "my-zone-prediction"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/terceira-equipe",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Terceira equipe",
+   "subtitle": "Quem vence a briga quase nunca está inteiro",
+   "summary": "Como não ser pego depois de uma troca e como chegar na hora certa na dos outros.",
+   "keywords": [
+    "third",
+    "party",
+    "terceiro",
+    "terceira",
+    "equipe",
+    "barulho",
+    "tiro",
+    "briga",
+    "oportunidade"
+   ],
+   "data": {
+    "group": "posicao",
+    "related": [
+     "guia/som",
+     "guia/flanco",
+     "guia/contra-varios"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Por que acontece",
+     "items": [
+      "Tiro avisa sua posição a centenas de metros.",
+      "O círculo junta as equipes.",
+      "Quem está revivendo está parado e distraído."
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Para não ser a vítima",
+     "items": [
+      "Antes de atirar, escolha para onde vai depois.",
+      "Deixe alguém olhando para trás.",
+      "Termine rápido ou largue a briga.",
+      "Acabou? Fumaça, só o essencial da caixa e mude de lugar.",
+      "Cure na posição nova."
+     ],
+     "why": "O barulho da briga chama quem está perto, e você sai dela ferido e sem munição no carregador."
+    },
+    {
+     "t": "steps",
+     "title": "Para ser a terceira equipe",
+     "items": [
+      "Use o tiro como radar e se aproxime por um lado que ninguém olha.",
+      "Espere a troca se decidir.",
+      "Entre logo em seguida, enquanto curam, recarregam ou revivem.",
+      "Saia também: agora o barulho é seu."
+     ],
+     "why": "As duas equipes estão feridas, olhando uma para a outra e sem recarregar."
+    },
+    {
+     "t": "note",
+     "title": "Quando não ir",
+     "text": "Se a zona fecha no caminho ou você precisa cruzar campo aberto sem fumaça, deixe para lá."
+    },
+    {
+     "t": "quiz",
+     "q": "Você venceu um 1 contra 1, está com 40 de vida, e a caixa está em campo aberto. Primeiro passo?",
+     "options": [
+      "Abrir a caixa e escolher com calma",
+      "Ir para cobertura e curar",
+      "Atirar para ver se há mais alguém"
+     ],
+     "answer": 1,
+     "why": "O lugar da briga é para onde todos estão olhando. Cobertura e cura vêm antes do loot."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-third-party"
+     },
+     {
+      "id": "my-endgame-circle"
+     },
+     {
+      "id": "my-flanking"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/regiao-cercada",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Sair de uma região cercada",
+   "subtitle": "Três equipes em volta e a zona chegando",
+   "summary": "Uma ordem de decisões para não sair correndo para o lado errado.",
+   "keywords": [
+    "cercado",
+    "cercada",
+    "cercados",
+    "presos",
+    "fuga",
+    "escapar",
+    "fugir",
+    "três",
+    "squads",
+    "equipes",
+    "sair",
+    "região",
+    "atacado",
+    "lados",
+    "flanqueado",
+    "cercar"
+   ],
+   "data": {
+    "group": "rotacao",
+    "related": [
+     "guia/rotacoes",
+     "guia/contra-varios",
+     "arma/smoke-grenade",
+     "guia/mochila"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Em ordem",
+     "items": [
+      "Pare de atirar. Cada tiro mostra onde você está.",
+      "Conte de onde vêm os tiros e qual lado está calado há mais tempo.",
+      "Veja o tempo da zona: quem está do lado de fora vai ter de se mexer antes de você.",
+      "Se duas equipes brigam entre si, saia nessa hora.",
+      "Escolha a próxima cobertura, não o destino final.",
+      "Jogue a fumaça entre você e o atirador, espere abrir e vá de uma vez.",
+      "Mudou de lugar? Pare, cure e recomece a leitura."
+     ],
+     "why": "O perigo não é a distância, é levar tiro de dois lados. Parar de atirar e esperar os outros brigarem reduz para um lado só."
+    },
+    {
+     "t": "table",
+     "title": "Qual saída escolher",
+     "cols": [
+      "Saída",
+      "Use quando",
+      "Evite quando"
+     ],
+     "rows": [
+      [
+       "Esperar",
+       "A cobertura é sólida e a zona pressiona os outros",
+       "A zona pressiona você"
+      ],
+      [
+       "Fumaça e corrida",
+       "A próxima cobertura está perto",
+       "O campo é longo demais para as fumaças que você tem"
+      ],
+      [
+       "Carro",
+       "É longe e há terreno para quebrar a visão",
+       "O carro já solta fumaça ou os pneus foram"
+      ],
+      [
+       "Forçar um lado",
+       "Uma equipe está ferida ou separada",
+       "As três podem atirar em você"
+      ]
+     ],
+     "why": "A saída certa depende de quanto tempo a zona dá e de quanto campo aberto há até a próxima cobertura."
+    },
+    {
+     "t": "list",
+     "title": "Em squad",
+     "items": [
+      "Uma pessoa decide a direção e todos vão juntos.",
+      "Quem fica por último cobre e sai com a segunda fumaça.",
+      "Se alguém cair no caminho, leve para a cobertura antes de reviver."
+     ],
+     "why": "Um grupo que se separa cercado vira duas brigas em desvantagem."
+    },
+    {
+     "t": "quiz",
+     "q": "Três equipes em volta, duas começam a brigar entre si, e você tem duas fumaças. O que fazer?",
+     "options": [
+      "Atirar nas duas",
+      "Aproveitar e trocar de cobertura",
+      "Ficar parado até acabar"
+     ],
+     "answer": 1,
+     "why": "Enquanto brigam, elas olham uma para a outra. É a hora mais barata para sair."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-clutch-1vx"
+     },
+     {
+      "id": "my-third-party"
+     },
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-vehicle-combat"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "A ordem de decisões foi montada pelo Atlas a partir dos guias listados. Não é um dado oficial."
+   }
+  },
+  {
+   "id": "guia/ultimos-circulos",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Últimos círculos",
+   "subtitle": "Chegar primeiro vale mais que mirar melhor",
+   "summary": "Onde ficar, quando se mexer e quando não atirar.",
+   "keywords": [
+    "fim",
+    "final",
+    "endgame",
+    "último",
+    "círculo",
+    "top",
+    "10",
+    "últimos",
+    "posição",
+    "deitado",
+    "prone",
+    "ganhar",
+    "vencer",
+    "vitória",
+    "partidas"
+   ],
+   "data": {
+    "group": "posicao",
+    "related": [
+     "guia/leitura-de-zona",
+     "guia/terceira-equipe",
+     "guia/mochila"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "A cada círculo novo",
+     "items": [
+      "Escolha dois ou três pedaços de terreno que valem a pena.",
+      "Vá para o melhor antes que alguém chegue.",
+      "Entre pela borda, com a zona nas costas.",
+      "Pare onde só um lado consegue ver você.",
+      "Guarde fumaça para a próxima mudança."
+     ],
+     "why": "O espaço diminui e todos precisam se mexer. Quem chega antes escolhe a cobertura; quem chega depois atravessa a mira dos outros."
+    },
+    {
+     "t": "list",
+     "title": "Regras simples",
+     "items": [
+      "Quem atira primeiro mostra a posição para todos.",
+      "Deixe duas equipes brigarem e mantenha a sua mira no caminho de fuga delas.",
+      "Não troque cobertura boa por um ângulo melhor sem precisar.",
+      "Deitar funciona em dobra de terreno. Em campo plano, quem está no alto vê você.",
+      "Energia cheia antes de a zona andar."
+     ],
+     "why": "No fim, ser visto por duas equipes ao mesmo tempo é o que mais mata. Tudo aqui serve para mostrar menos."
+    },
+    {
+     "t": "list",
+     "title": "Em squad",
+     "items": [
+      "Dois olham para dentro e dois para fora.",
+      "Fiquem perto o bastante para dividir a mesma fumaça.",
+      "Combinem quem joga a fumaça e quem corre primeiro."
+     ],
+     "why": "Com todos olhando para o mesmo lado, uma equipe calada chega pelas costas."
+    },
+    {
+     "t": "quiz",
+     "q": "Restam três equipes. Uma atravessa o campo à sua frente e ainda não viu você. A terceira está calada. O melhor começo?",
+     "options": [
+      "Atirar na hora",
+      "Esperar ela se comprometer e localizar a terceira",
+      "Correr para o centro"
+     ],
+     "answer": 1,
+     "why": "Atirar cedo avisa a equipe calada. Quando você sabe onde estão as duas, escolhe a hora."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-endgame-circle"
+     },
+     {
+      "id": "my-zone-prediction"
+     },
+     {
+      "id": "my-third-party"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/pouso-e-loot",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Pouso e rota de loot",
+   "subtitle": "Do paraquedas até sair com o essencial",
+   "summary": "Como escolher o prédio, a ordem do que pegar e a hora de ir embora.",
+   "keywords": [
+    "pouso",
+    "loot",
+    "rota",
+    "lotear",
+    "prédio",
+    "ordem",
+    "hot",
+    "drop",
+    "disputado",
+    "cair",
+    "casa",
+    "caminho"
+   ],
+   "data": {
+    "group": "rotacao",
+    "related": [
+     "aula/cair-mais-rapido",
+     "aula/pulos-estrategicos",
+     "construcoes/erangel",
+     "guia/mochila"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "No ar",
+     "items": [
+      "Escolha o prédio, não a cidade.",
+      "Conte os paraquedas que vão para o mesmo lugar. Se houver muitos, vá para o vizinho.",
+      "Em squad, cada um diz qual prédio pega, e ninguém fica a mais de um ou dois prédios do outro.",
+      "Tenha um segundo lugar combinado."
+     ],
+     "why": "Dentro da cidade, quem chega primeiro a um prédio pega a arma. Dividir o prédio com muita gente troca loot por sorte."
+    },
+    {
+     "t": "steps",
+     "title": "No chão",
+     "items": [
+      "Primeira arma que aparecer.",
+      "Munição dela.",
+      "Colete, capacete e mochila.",
+      "Cura.",
+      "Só então troca de arma e acessórios."
+     ],
+     "why": "Sem arma você não se defende, e sem munição a arma não serve. Acessório melhora uma luta que você já consegue ter."
+    },
+    {
+     "t": "steps",
+     "title": "Desenhar a rota",
+     "items": [
+      "Comece no ponto mais longe do círculo e venha na direção dele.",
+      "Ligue prédios que se protegem, sem voltar pelo mesmo caminho.",
+      "Termine perto de um carro ou de uma saída coberta.",
+      "Pare quando tiver arma, colete, cura e fumaça."
+     ],
+     "why": "Vindo de fora para dentro, cada parada deixa você mais perto do círculo, e a zona empurra a favor."
+    },
+    {
+     "t": "note",
+     "title": "Faça no mapa",
+     "text": "Em Mapas, use Traçar rota para salvar o seu caminho e ligue as camadas Carros e Mais construções. Em Drops, veja onde sair do avião."
+    },
+    {
+     "t": "quiz",
+     "q": "Você pousou e há uma pistola na sua frente e um fuzil a duas salas. Alguém entrou no prédio. O que pegar?",
+     "options": [
+      "O fuzil",
+      "A pistola",
+      "O colete no andar de cima"
+     ],
+     "answer": 1,
+     "why": "Com alguém no prédio, a primeira arma ganha tempo. O fuzil vem depois."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-hot-drop"
+     },
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-09-04",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/squad",
+   "type": "guide",
+   "area": "estrategias",
+   "title": "Jogar em squad",
+   "subtitle": "Quatro armas na mesma briga",
+   "summary": "Decidir junto, falar o necessário e trocar cada queda.",
+   "keywords": [
+    "squad",
+    "equipe",
+    "time",
+    "esquadrão",
+    "comunicação",
+    "callout",
+    "trade",
+    "troca",
+    "crossfire",
+    "funções",
+    "duo",
+    "dupla",
+    "estratégia"
+   ],
+   "data": {
+    "group": "equipe",
+    "schemes": [
+     {
+      "name": "Fogo cruzado",
+      "use": "O inimigo está atrás de uma cobertura só.",
+      "plus": "Ele não consegue se esconder dos dois lados.",
+      "minus": "Exige avisar quem atira e quem anda.",
+      "you": [
+       24,
+       80
+      ],
+      "paths": [
+       [
+        [
+         24,
+         80
+        ],
+        [
+         30,
+         66
+        ]
+       ],
+       [
+        [
+         24,
+         80
+        ],
+        [
+         60,
+         82
+        ],
+        [
+         76,
+         62
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        52,
+        30
+       ]
+      ],
+      "walls": [
+       [
+        45,
+        36,
+        16,
+        4
+       ],
+       [
+        24,
+        60,
+        12,
+        4
+       ],
+       [
+        72,
+        56,
+        10,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         30,
+         58
+        ],
+        [
+         52,
+         30
+        ]
+       ],
+       [
+        [
+         76,
+         54
+        ],
+        [
+         52,
+         30
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Todos no mesmo muro",
+      "use": "Quase nunca. É o hábito que o fogo cruzado corrige.",
+      "plus": "É fácil de comunicar.",
+      "minus": "Uma granada acerta todos, e o inimigo só precisa vigiar um lado.",
+      "you": [
+       30,
+       70
+      ],
+      "paths": [],
+      "foes": [
+       [
+        52,
+        30
+       ]
+      ],
+      "walls": [
+       [
+        45,
+        36,
+        16,
+        4
+       ],
+       [
+        22,
+        60,
+        20,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         30,
+         58
+        ],
+        [
+         52,
+         30
+        ]
+       ]
+      ]
+     }
+    ],
+    "related": [
+     "guia/derrubado",
+     "guia/mochila",
+     "guia/flanco"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Um trabalho para cada um",
+     "cols": [
+      "Função",
+      "Faz",
+      "Leva a mais"
+     ],
+     "rows": [
+      [
+       "Quem decide",
+       "Dá a palavra final em rotação, avanço e recuo",
+       "O que faltar ao grupo"
+      ],
+      [
+       "Quem entra",
+       "Abre a briga e pega o primeiro ângulo",
+       "Arma de perto, frag e atordoante"
+      ],
+      [
+       "Quem apoia",
+       "Segue de perto, troca a queda e revive",
+       "Cura e fumaça"
+      ],
+      [
+       "Quem observa",
+       "Segura o ângulo longo e avisa terceiros",
+       "DMR ou sniper"
+      ]
+     ],
+     "why": "Com o trabalho dividido, ninguém olha para o mesmo lugar que o outro."
+    },
+    {
+     "t": "list",
+     "title": "Aviso que ajuda",
+     "items": [
+      "Direção pela bússola, distância e estado: \"dois, norte, 80 metros, um caído\".",
+      "Avise quando recarregar, curar ou cair.",
+      "No avanço, só uma pessoa fala.",
+      "Marque no mapa em vez de explicar."
+     ],
+     "why": "Direção, distância e estado bastam para o colega agir sem perguntar."
+    },
+    {
+     "t": "list",
+     "title": "Trocar a queda",
+     "items": [
+      "Quem derrubou seu amigo acabou de se mostrar. Mire nele primeiro.",
+      "Reviva depois da ameaça, com fumaça.",
+      "Quem cai diz onde está o inimigo antes de qualquer outra coisa."
+     ],
+     "why": "Uma troca imediata mantém a briga em número igual. Se demora, vira três contra quatro."
+    },
+    {
+     "t": "note",
+     "title": "Fogo cruzado",
+     "text": "Dois lados separados por um ângulo valem mais que quatro pessoas no mesmo muro. O inimigo só consegue se esconder de um."
+    },
+    {
+     "t": "quiz",
+     "q": "Seu companheiro caiu do outro lado do muro. Primeira ação?",
+     "options": [
+      "Correr para reviver",
+      "Mirar em quem atirou",
+      "Recuar sozinho"
+     ],
+     "answer": 1,
+     "why": "O inimigo que atirou está exposto agora. Reviver com ele vivo costuma derrubar mais um."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-reviving-dbno"
+     },
+     {
+      "id": "my-flanking"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/distancias",
+   "type": "guide",
+   "area": "combate",
+   "title": "Combate por distância",
+   "subtitle": "Perto, médio e longe",
+   "summary": "O que muda em cada alcance e quando fugir da distância errada.",
+   "keywords": [
+    "perto",
+    "médio",
+    "longo",
+    "alcance",
+    "cqb",
+    "distância",
+    "curta",
+    "longa",
+    "média",
+    "arma",
+    "usar"
+   ],
+   "data": {
+    "group": "distancia",
+    "related": [
+     "guia/mira",
+     "guia/peek",
+     "guia/recoil",
+     "guia/mochila"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "O que fazer em cada distância",
+     "cols": [
+      "Distância",
+      "Prioridade",
+      "Erro comum"
+     ],
+     "rows": [
+      [
+       "Perto",
+       "Som, mira já na altura da cabeça e primeiro movimento",
+       "Parar na porta"
+      ],
+      [
+       "Média",
+       "Cobertura sólida, rajadas curtas e trocar de lugar depois de aparecer",
+       "Aparecer duas vezes no mesmo ponto"
+      ],
+      [
+       "Longa",
+       "Mira de aumento, um tiro por aparição e paciência",
+       "Trocar tiro por minutos e chamar uma terceira equipe"
+      ]
+     ],
+     "why": "Cada tipo de arma perde eficiência fora do alcance dela. Mudar a distância vale mais que insistir."
+    },
+    {
+     "t": "list",
+     "title": "Escolher a dupla de armas",
+     "items": [
+      "Uma arma para perto e outra para longe cobre mais situações que duas iguais.",
+      "Dois fuzis do mesmo calibre gastam a mesma munição.",
+      "Compare as armas na área Armas. O Atlas não elege uma melhor para cada distância, porque isso depende também do seu controle."
+     ],
+     "why": "A briga nem sempre acontece na distância que você quer. Duas armas de alcances diferentes cobrem isso."
+    },
+    {
+     "t": "steps",
+     "title": "Trazer a briga para a sua distância",
+     "items": [
+      "Veja o que você tem na mão.",
+      "Se o outro leva vantagem no alcance, quebre a visão.",
+      "Aproxime-se por dobras do terreno ou com fumaça.",
+      "Se for você quem prefere longe, recue para onde ele precise cruzar campo aberto."
+     ],
+     "why": "Quem escolhe a distância escolhe a arma que está em vantagem."
+    },
+    {
+     "t": "quiz",
+     "q": "Você tem uma submetralhadora e leva tiro de sniper em campo aberto. E agora?",
+     "options": [
+      "Responder com rajadas",
+      "Quebrar a visão e mudar de distância",
+      "Deitar no lugar"
+     ],
+     "answer": 1,
+     "why": "Responder a essa distância favorece o outro. Primeiro cobertura ou fumaça, depois aproximação."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-movement-positioning"
+     },
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "my-third-party"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/construcoes",
+   "type": "guide",
+   "area": "combate",
+   "title": "Dentro de construções",
+   "subtitle": "Entrar, limpar e defender",
+   "summary": "A maioria das mortes em casa vem de um ângulo que ninguém olhou.",
+   "keywords": [
+    "construção",
+    "prédio",
+    "casa",
+    "invadir",
+    "entrar",
+    "limpar",
+    "defender",
+    "escada",
+    "porta",
+    "urbano",
+    "cqb",
+    "sala",
+    "apartamento",
+    "cidade"
+   ],
+   "data": {
+    "group": "terreno",
+    "related": [
+     "guia/peek",
+     "arma/stun-grenade",
+     "arma/frag-grenade",
+     "guia/som"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Entrar",
+     "items": [
+      "Pare fora e escute. Olhe portas e janelas.",
+      "Decida se vale entrar. Às vezes não vale.",
+      "Chegue pelo lado da porta, nunca de frente.",
+      "Abra a sala em fatias, com a mira na altura da cabeça.",
+      "Se alguém está pronto para você, volte e faça ele vir.",
+      "Dentro, vá até uma cobertura. Não pare no meio da sala."
+     ],
+     "why": "Quem está dentro já tem a mira pronta. Som e granada tiram essa vantagem antes de você aparecer."
+    },
+    {
+     "t": "list",
+     "title": "Em squad",
+     "items": [
+      "Um olha, outro anda. Sempre há uma arma apontada.",
+      "Combine o ângulo de cada um antes de abrir a porta.",
+      "Um fica de olho na outra saída e na rua."
+     ],
+     "why": "Cada ângulo sem dono é por onde alguém cai."
+    },
+    {
+     "t": "table",
+     "title": "Que granada usar",
+     "cols": [
+      "Problema",
+      "Granada"
+     ],
+     "rows": [
+      [
+       "Alguém parado atrás de móvel ou no topo da escada",
+       "Frag, rolada ou por baixo"
+      ],
+      [
+       "Sala pequena que você vai invadir",
+       "Atordoante, e entre em seguida"
+      ],
+      [
+       "Canto que você não alcança",
+       "Molotov"
+      ],
+      [
+       "Sair ou reviver com ângulo aberto",
+       "Fumaça"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Defender",
+     "items": [
+      "Escolha um lugar que veja a escada e tenha para onde recuar.",
+      "Mude de cômodo depois de ser visto.",
+      "Porta fechada avisa quando abre.",
+      "Quem se mexe em segundo costuma levar vantagem."
+     ],
+     "why": "Quem sobe a escada aparece primeiro. Você só precisa estar esperando."
+    },
+    {
+     "t": "quiz",
+     "q": "Você ouve passos no andar de cima e está ao pé da escada. O que fazer?",
+     "options": [
+      "Subir correndo",
+      "Segurar o ângulo ou usar granada",
+      "Ficar no meio da sala, olhando para cima"
+     ],
+     "answer": 1,
+     "why": "A escada favorece quem está em cima. Faça ele descer ou tire ele do lugar."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-compound-clearing"
+     },
+     {
+      "id": "my-throwables-utility"
+     },
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/campo-e-montanha",
+   "type": "guide",
+   "area": "combate",
+   "title": "Campo aberto e montanha",
+   "subtitle": "Quando não há parede",
+   "summary": "Usar o relevo, atravessar sem cobertura e brigar no morro.",
+   "keywords": [
+    "campo",
+    "aberto",
+    "montanha",
+    "morro",
+    "crista",
+    "descampado",
+    "árvore",
+    "pedra",
+    "cobertura",
+    "elevação"
+   ],
+   "data": {
+    "group": "terreno",
+    "related": [
+     "guia/movimentacao",
+     "arma/smoke-grenade",
+     "guia/complexos"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Para a bala ou só esconde",
+     "cols": [
+      "Para a bala",
+      "Só esconde"
+     ],
+     "rows": [
+      [
+       "Morro, vala e barranco",
+       "Arbusto e mato"
+      ],
+      [
+       "Pedra e concreto",
+       "Fumaça"
+      ],
+      [
+       "Parede de prédio",
+       "Vidro"
+      ],
+      [
+       "Tronco grosso",
+       "Cerca com vãos"
+      ],
+      [
+       "Motor do carro",
+       "Porta do carro"
+      ]
+     ],
+     "note": "Em Karakin há paredes finas que a bala atravessa e que a Sticky Bomb derruba."
+    },
+    {
+     "t": "steps",
+     "title": "Pego em campo aberto",
+     "items": [
+      "Mexa-se para a dobra de terreno mais próxima, mesmo que pequena.",
+      "Fumaça entre você e quem atira, não em cima de você.",
+      "Não pare dentro da fumaça para curar.",
+      "Só responda quando algo parar as balas."
+     ],
+     "why": "Parado e sem nada que pare as balas, você só perde vida. A distância até a cobertura é o que decide."
+    },
+    {
+     "t": "list",
+     "title": "No morro",
+     "items": [
+      "Quem está em cima vê primeiro e se esconde com um passo para trás.",
+      "Não fique no topo: sua silhueta aparece contra o céu.",
+      "Não suba de frente contra quem já está lá. Dê a volta ou use fumaça.",
+      "Troque de ponto na crista a cada aparição."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Mato engana",
+     "text": "O jogo só desenha o capim até certa distância. Perto, ele esconde. De longe, você aparece deitado no chão limpo."
+    },
+    {
+     "t": "quiz",
+     "q": "Você está atrás de um arbusto e começa a levar tiro. O que o arbusto faz?",
+     "options": [
+      "Para parte das balas",
+      "Nada: só escondia enquanto não sabiam de você",
+      "Diminui o dano"
+     ],
+     "answer": 1,
+     "why": "Esconderijo só funciona antes de ser visto. Vá para algo sólido."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-cover-concealment"
+     },
+     {
+      "id": "my-movement-positioning"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-30",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/contra-varios",
+   "type": "guide",
+   "area": "combate",
+   "title": "Contra vários inimigos",
+   "subtitle": "De 1 contra 2 até 1 contra 4",
+   "summary": "Ninguém vence três de uma vez. Dá para vencer um, três vezes.",
+   "keywords": [
+    "clutch",
+    "1v2",
+    "1v3",
+    "1v4",
+    "vários",
+    "inimigos",
+    "desvantagem",
+    "sozinho",
+    "isolar",
+    "último",
+    "vivo",
+    "solo",
+    "contra",
+    "squad"
+   ],
+   "data": {
+    "group": "desvantagem",
+    "schemes": [
+     {
+      "name": "Usar um gargalo",
+      "use": "Há uma porta, escada ou vão entre você e eles.",
+      "plus": "Eles só passam um por vez.",
+      "minus": "Se houver uma segunda entrada, você precisa saber dela antes.",
+      "you": [
+       78,
+       60
+      ],
+      "paths": [],
+      "foes": [
+       [
+        20,
+        32
+       ],
+       [
+        30,
+        24
+       ],
+       [
+        36,
+        40
+       ]
+      ],
+      "walls": [
+       [
+        48,
+        8,
+        5,
+        34
+       ],
+       [
+        48,
+        54,
+        5,
+        38
+       ]
+      ],
+      "shots": [
+       [
+        [
+         78,
+         60
+        ],
+        [
+         36,
+         43
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Recuar e recomeçar",
+      "use": "Dois deles conseguem ver você.",
+      "plus": "Eles perdem sua posição e se separam para procurar.",
+      "minus": "Só funciona se a próxima cobertura já estava escolhida.",
+      "you": [
+       52,
+       60
+      ],
+      "paths": [
+       [
+        [
+         52,
+         60
+        ],
+        [
+         66,
+         70
+        ],
+        [
+         82,
+         58
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        24,
+        40
+       ],
+       [
+        34,
+        22
+       ]
+      ],
+      "walls": [
+       [
+        46,
+        54,
+        10,
+        4
+       ],
+       [
+        76,
+        50,
+        10,
+        5
+       ]
+      ],
+      "smoke": [
+       [
+        44,
+        46,
+        7
+       ]
+      ]
+     }
+    ],
+    "related": [
+     "guia/regiao-cercada",
+     "guia/peek",
+     "arma/smoke-grenade"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "A ordem",
+     "items": [
+      "Pare de atirar e quebre a visão.",
+      "Conte: quantos são, de onde vêm e quem está ferido.",
+      "Vá para um lugar onde só um consegue ver você por vez.",
+      "Deixe que eles venham. Quem empurra se expõe.",
+      "Derrubou um? Mude de lugar ou segure o resgate.",
+      "Se dois conseguem atirar em você, volte."
+     ],
+     "why": "Contra três ao mesmo tempo o dano deles triplica. Cobertura no meio transforma isso em três brigas de um."
+    },
+    {
+     "t": "table",
+     "title": "Quanto dá para esperar",
+     "cols": [
+      "Situação",
+      "Plano"
+     ],
+     "rows": [
+      [
+       "1 contra 2",
+       "Dá para vencer. Pegue um separado do outro"
+      ],
+      [
+       "1 contra 3",
+       "Paciência e gargalo: porta, escada ou quina"
+      ],
+      [
+       "1 contra 4",
+       "Use a zona e a cobertura para não enfrentar todos. Sobreviver já é ganhar posição"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Granadas valem mais agora",
+     "items": [
+      "Fumaça corta a visão de parte deles.",
+      "Frag separa quem está junto.",
+      "Atordoante ganha a primeira aparição."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que perde a briga",
+     "items": [
+      "Brigar no aberto.",
+      "Finalizar o caído com os amigos dele olhando.",
+      "Lugar com uma saída só."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você derrubou um, e outros dois estão perto. Qual a melhor opção?",
+     "options": [
+      "Correr para finalizar",
+      "Segurar o ângulo do resgate",
+      "Curar no mesmo lugar em que atirou"
+     ],
+     "answer": 1,
+     "why": "O resgate obriga outro a parar. É a chance de transformar 1 contra 2 em 1 contra 1."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-clutch-1vx"
+     },
+     {
+      "id": "my-cover-concealment"
+     },
+     {
+      "id": "my-throwables-utility"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/flanco",
+   "type": "guide",
+   "area": "combate",
+   "title": "Flanco",
+   "subtitle": "Atirar de onde ninguém espera",
+   "summary": "Vale o tempo que custa? Três condições antes de dar a volta.",
+   "keywords": [
+    "flanco",
+    "flanquear",
+    "lado",
+    "volta",
+    "pinça",
+    "lateral",
+    "costas"
+   ],
+   "data": {
+    "group": "desvantagem",
+    "schemes": [
+     {
+      "name": "Pinça",
+      "use": "Em dupla ou squad, com o inimigo parado.",
+      "plus": "Ele precisa escolher para qual lado virar.",
+      "minus": "Quem dá a volta fica sozinho por um tempo.",
+      "you": [
+       30,
+       82
+      ],
+      "paths": [
+       [
+        [
+         30,
+         82
+        ],
+        [
+         14,
+         60
+        ],
+        [
+         12,
+         36
+        ],
+        [
+         28,
+         24
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        52,
+        28
+       ]
+      ],
+      "walls": [
+       [
+        45,
+        36,
+        14,
+        4
+       ],
+       [
+        24,
+        72,
+        12,
+        4
+       ],
+       [
+        24,
+        16,
+        6,
+        5
+       ]
+      ],
+      "shots": [
+       [
+        [
+         30,
+         70
+        ],
+        [
+         52,
+         28
+        ]
+       ],
+       [
+        [
+         28,
+         24
+        ],
+        [
+         52,
+         28
+        ]
+       ]
+      ]
+     }
+    ],
+    "related": [
+     "guia/terceira-equipe",
+     "guia/som",
+     "guia/squad"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Só dê a volta se",
+     "items": [
+      "O inimigo estiver ocupado com outra coisa.",
+      "Houver caminho coberto até lá.",
+      "A zona der tempo."
+     ],
+     "why": "Enquanto você dá a volta, o time briga com um a menos."
+    },
+    {
+     "t": "steps",
+     "title": "Fazer",
+     "items": [
+      "Deixe alguém prendendo a atenção na frente.",
+      "Saia de vista antes de mudar de direção.",
+      "Chegue a mais ou menos 90 graus de onde ele olha.",
+      "Pare em cobertura e só então atire.",
+      "Terminou? Olhe para trás: alguém pode estar fazendo o mesmo."
+     ],
+     "why": "O flanco só funciona se eles continuarem olhando para o outro lado."
+    },
+    {
+     "t": "quiz",
+     "q": "Você quer dar a volta, mas há um campo aberto no meio e nenhuma fumaça. O que fazer?",
+     "options": [
+      "Correr abaixado",
+      "Não ir por ali",
+      "Ir de carro até ele"
+     ],
+     "answer": 1,
+     "why": "Flanco sem cobertura é só um alvo andando. Procure outro caminho ou mantenha a pressão da frente."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-flanking"
+     },
+     {
+      "id": "my-third-party"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "guia/combate-veiculos",
+   "type": "guide",
+   "area": "combate",
+   "title": "Veículos em combate",
+   "subtitle": "Transporte, cobertura e bomba",
+   "summary": "Dirigir sob tiro, usar o carro como escudo e saber a hora de pular fora.",
+   "keywords": [
+    "carro",
+    "veículo",
+    "drive",
+    "by",
+    "atropelar",
+    "explosão",
+    "pneu",
+    "cobertura",
+    "motor",
+    "estacionar"
+   ],
+   "data": {
+    "group": "terreno",
+    "related": [
+     "guia/rotacoes",
+     "carros/erangel",
+     "aula/escolher-veiculo"
+    ]
+   },
+   "body": [
+    {
+     "t": "list",
+     "title": "Sob tiro",
+     "items": [
+      "Não siga em linha reta: mude de direção.",
+      "Ponha um morro ou prédio entre você e o atirador.",
+      "Dirija na direção dele ou para longe, para mostrar menos pneus.",
+      "Observe a vida do carro, não só a sua."
+     ],
+     "why": "Alvo em linha reta é fácil de acertar, e o carro pode explodir com você dentro."
+    },
+    {
+     "t": "list",
+     "title": "Como cobertura",
+     "items": [
+      "Só o bloco do motor para as balas com segurança.",
+      "Fique agachado, atrás da roda da frente ou do motor.",
+      "Saiu fumaça? Afaste-se. Sem vida, ele pega fogo e explode uns 5 segundos depois."
+     ],
+     "why": "O carro para tiros enquanto tem vida. Quando acaba, vira explosão."
+    },
+    {
+     "t": "list",
+     "title": "Atirar em movimento",
+     "items": [
+      "O motorista não atira. Passageiros atiram.",
+      "Funciona melhor com velocidade constante e arma automática.",
+      "Sozinho, parar para atirar transforma o carro em alvo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Estacionar",
+     "items": [
+      "De frente para a saída.",
+      "Atrás de um muro ou morro, longe da casa em que você está.",
+      "Pare antes do trecho final: o motor avisa sua chegada."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Seu carro começa a soltar fumaça sob tiro, a 50 m da cobertura. O que fazer?",
+     "options": [
+      "Seguir até o fim e sair no último segundo",
+      "Parar com o carro entre você e o atirador e correr para a cobertura",
+      "Ficar atrás dele curando"
+     ],
+     "answer": 1,
+     "why": "O carro ainda bloqueia a visão por um instante, mas pode explodir. Use e saia de perto."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-vehicle-combat"
+     },
+     {
+      "id": "my-cover-concealment"
+     },
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  }
+ ]
+}

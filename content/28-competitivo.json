@@ -1,0 +1,2816 @@
+{
+ "id": "competitivo",
+ "version": 1,
+ "entries": [
+  {
+   "id": "guia/funcoes",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Funções da equipe",
+   "subtitle": "Oito papéis, quatro jogadores",
+   "summary": "O que cada função faz, onde fica, o que fala e o erro que mais custa.",
+   "keywords": [
+    "funções",
+    "função",
+    "igl",
+    "líder",
+    "capitão",
+    "entry",
+    "fragger",
+    "support",
+    "suporte",
+    "scout",
+    "dmr",
+    "sniper",
+    "flex",
+    "coringa",
+    "anchor",
+    "âncora",
+    "papel",
+    "roles",
+    "estruturar",
+    "montar",
+    "equipe",
+    "squad",
+    "competitiva"
+   ],
+   "data": {
+    "group": "equipe",
+    "related": [
+     "guia/ordem-e-voz",
+     "guia/squad",
+     "aula/comunicacao-e-funcoes"
+    ],
+    "roles": [
+     {
+      "id": "igl",
+      "name": "Quem decide",
+      "en": "IGL",
+      "does": [
+       "Escolhe onde pousar e quando sair",
+       "Manda avançar, segurar ou recuar",
+       "Acompanha o mapa e o tempo da zona o tempo todo"
+      ],
+      "place": "No meio da formação. Não entra primeiro: se cair, a equipe perde a voz.",
+      "says": "A decisão e o destino, em uma frase. \"Saímos agora, pela esquerda, morro de pedra.\"",
+      "carry": "Fuzil e mira de média distância, cura completa.",
+      "wrong": "Discutir a ordem durante a briga. A discussão é depois, no replay.",
+      "fits": "Quem lê bem a partida e fala com calma, mesmo sem ser a melhor mira.",
+      "atlas": false
+     },
+     {
+      "id": "entry",
+      "name": "Quem entra",
+      "en": "Entry Fragger",
+      "does": [
+       "Pega o primeiro ângulo",
+       "Abre a porta e a briga quando a ordem vem",
+       "Segura o lado mais perigoso"
+      ],
+      "place": "Na frente, com alguém perto o bastante para trocar a queda.",
+      "says": "O que vê ao entrar. \"Um embaixo, um na escada, ferido.\"",
+      "carry": "Fuzil com SMG ou outra arma de perto, frag e atordoante.",
+      "wrong": "Avançar sem ordem. A equipe vai atrás e entra mal.",
+      "fits": "Quem tem a melhor mira de perto e aceita cair primeiro às vezes.",
+      "atlas": false
+     },
+     {
+      "id": "support",
+      "name": "Quem apoia",
+      "en": "Support",
+      "does": [
+       "Segue quem entra e responde à queda",
+       "Decide a hora de reviver",
+       "Costuma dirigir e dividir cura e munição"
+      ],
+      "place": "Um passo atrás, cobrindo as costas da equipe.",
+      "says": "O estado do grupo. \"Reviver só depois da fumaça. Tenho três kits.\"",
+      "carry": "A maior reserva de cura e fumaça do squad.",
+      "wrong": "Reviver na hora errada e virar a segunda queda.",
+      "fits": "Quem é regular e joga para os outros.",
+      "atlas": false
+     },
+     {
+      "id": "scout",
+      "name": "Quem observa",
+      "en": "Scout",
+      "does": [
+       "Vigia o lado que ninguém está olhando",
+       "Avisa da terceira equipe",
+       "Olha o próximo lugar antes de a equipe ir"
+      ],
+      "place": "Afastado por pouco tempo, com caminho de volta coberto.",
+      "says": "Direção, distância e estado. \"Squad ao norte, 80 metros, atrás do muro.\"",
+      "carry": "Fuzil, mira de aumento e fumaça para voltar.",
+      "wrong": "Brigar sozinho. O trabalho é trazer informação.",
+      "fits": "Quem ouve bem, enxerga cedo e sabe não atirar.",
+      "atlas": false
+     },
+     {
+      "id": "dmr",
+      "name": "DMR",
+      "en": "DMR Player",
+      "does": [
+       "Machuca e obriga a curar a média distância",
+       "Trava a travessia do inimigo",
+       "Pune quem abre duas vezes no mesmo lugar"
+      ],
+      "place": "Num ângulo diferente de quem entra, com visão do mesmo alvo.",
+      "says": "Dano e janela. \"Sem capacete, curando. Podem ir.\"",
+      "carry": "DMR com mira de aumento e um fuzil para quando a distância encurta.",
+      "wrong": "Atirar por atirar. Tiro sem plano só entrega onde você está.",
+      "fits": "Quem acerta tiro seguido e tem paciência.",
+      "atlas": true
+     },
+     {
+      "id": "sniper",
+      "name": "Sniper",
+      "en": "Sniper",
+      "does": [
+       "Derruba ou espanta de longe",
+       "Descobre perigo antes de a equipe sair",
+       "Abre a vantagem de um para o avanço"
+      ],
+      "place": "Alto e afastado do grupo, com uma segunda posição já escolhida.",
+      "says": "Quem caiu e onde. \"Um caído, pedra da direita. Restam três.\"",
+      "carry": "Rifle de precisão, a mira mais longa que sobrar e uma arma de perto.",
+      "wrong": "Ficar longe demais para ajudar quando a briga chega.",
+      "fits": "Quem erra pouco no primeiro tiro. Muitas equipes juntam com quem observa.",
+      "atlas": false
+     },
+     {
+      "id": "flex",
+      "name": "Coringa",
+      "en": "Flex Player",
+      "does": [
+       "Cobre o buraco: a função de quem caiu ou o que o mapa pede",
+       "Troca de arma conforme a distância da partida",
+       "Vai com qualquer dupla na divisão 2 e 2"
+      ],
+      "place": "Onde faltar. Muda de lado quando a formação muda.",
+      "says": "O que vai assumir. \"Eu fico com as costas, pode entrar.\"",
+      "carry": "Equipamento equilibrado, sem depender de uma arma.",
+      "wrong": "Não avisar a troca. Dois fazem o mesmo e um lado fica vazio.",
+      "fits": "Quem joga bem em mais de uma função.",
+      "atlas": true
+     },
+     {
+      "id": "anchor",
+      "name": "Âncora",
+      "en": "Anchor",
+      "does": [
+       "Segura a posição que a equipe não pode perder",
+       "Fica vivo para a equipe ter para onde voltar",
+       "Cobre a saída enquanto os outros se movem"
+      ],
+      "place": "Na cobertura mais forte, de costas para a zona ou para um muro.",
+      "says": "Se o lugar ainda é seguro. \"Casa limpa, porta sul fechada. Podem voltar.\"",
+      "carry": "Fuzil, fumaça e cura para aguentar sozinho.",
+      "wrong": "Abandonar o lugar por um abate.",
+      "fits": "Quem tem disciplina para não ir atrás. Alguns guias chamam de âncora o próprio líder.",
+      "atlas": false
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Dividir as oito entre quatro",
+     "items": [
+      "Escolham primeiro quem decide. Só um.",
+      "Depois quem entra e quem apoia. Os dois andam perto um do outro.",
+      "A quarta pessoa observa e fica com a arma de longe.",
+      "Âncora e coringa são situações: quem segura a casa hoje pode mudar na próxima partida.",
+      "Joguem semanas com a mesma divisão antes de trocar."
+     ],
+     "why": "São quatro pessoas para oito trabalhos. Se ninguém é dono da decisão, todos falam e ninguém age."
+    },
+    {
+     "t": "table",
+     "title": "Sinais de que falta uma função",
+     "cols": [
+      "O que acontece",
+      "O que falta"
+     ],
+     "rows": [
+      [
+       "Todo mundo fala o destino ao mesmo tempo",
+       "Uma pessoa que decide"
+      ],
+      [
+       "Ninguém abre a briga e a zona expulsa vocês",
+       "Quem entra"
+      ],
+      [
+       "Quem cai fica no chão",
+       "Quem apoia"
+      ],
+      [
+       "Vocês sempre tomam tiro pelas costas",
+       "Quem observa"
+      ]
+     ],
+     "why": "O mesmo erro que se repete costuma ter o mesmo trabalho sem dono."
+    },
+    {
+     "t": "quiz",
+     "q": "Quem decide deve ser o primeiro a entrar na casa?",
+     "options": [
+      "Sim, para dar o exemplo",
+      "Não, porque sem ele a equipe perde a voz",
+      "Tanto faz"
+     ],
+     "answer": 1,
+     "why": "Quem decide cai menos quando fica no meio. A primeira porta é de quem entra, com apoio logo atrás."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "go-roles"
+     },
+     {
+      "id": "gg-roles"
+     },
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-05-13",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Os nomes mudam de equipe para equipe. DMR e coringa quase não aparecem nas fontes para PC: essas duas descrições são organização do Atlas."
+   }
+  },
+  {
+   "id": "guia/ordem-e-voz",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Quem decide o quê",
+   "subtitle": "Ordem e comunicação",
+   "summary": "Uma palavra final por assunto e um jeito só de avisar.",
+   "keywords": [
+    "comunicação",
+    "ordem",
+    "decisão",
+    "callout",
+    "voz",
+    "igl",
+    "comando",
+    "hierarquia",
+    "discussão"
+   ],
+   "data": {
+    "group": "equipe",
+    "related": [
+     "guia/funcoes",
+     "treino/avisos-completos"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "A palavra final",
+     "cols": [
+      "Assunto",
+      "Quem decide",
+      "Os outros"
+     ],
+     "rows": [
+      [
+       "Rotação, avanço e recuo",
+       "Quem lidera",
+       "Cumprem agora e discutem depois"
+      ],
+      [
+       "Onde está o inimigo",
+       "Quem observa",
+       "Só repetem se virem algo diferente"
+      ],
+      [
+       "O primeiro tiro",
+       "Quem entra, depois da ordem",
+       "Esperam o sinal"
+      ],
+      [
+       "Hora de reviver",
+       "Quem apoia",
+       "Cobrem o ângulo de quem derrubou"
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Um aviso completo",
+     "items": [
+      "Direção pela bússola.",
+      "Distância em metros.",
+      "Quantos e em que estado.",
+      "O que você vai fazer, se for fazer algo."
+     ],
+     "why": "O colega precisa agir sem perguntar de volta."
+    },
+    {
+     "t": "list",
+     "title": "Silêncio também é combinado",
+     "items": [
+      "Na briga, fala quem vê o inimigo.",
+      "Quem caiu diz onde está quem atirou e para de falar.",
+      "Opinião sobre a jogada fica para o replay."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "No meio da troca, você acha que a ordem foi ruim. O que fazer?",
+     "options": [
+      "Propor outra ideia na hora",
+      "Cumprir e anotar para rever depois",
+      "Fazer do seu jeito"
+     ],
+     "answer": 1,
+     "why": "Quatro pessoas em um plano médio costumam ir melhor que duas em cada plano. O replay mostra quem tinha razão."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "go-roles"
+     },
+     {
+      "id": "my-squad"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-05-13",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo"
+   }
+  },
+  {
+   "id": "guia/pouso-de-equipe",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Pouso e loot de equipe",
+   "subtitle": "Drop fixo, rota e disputa",
+   "summary": "Como escolher um lugar para chamar de seu e o que fazer quando outra equipe quer o mesmo.",
+   "keywords": [
+    "drop",
+    "pouso",
+    "loot",
+    "rota",
+    "equipe",
+    "disputa",
+    "contestado",
+    "contest",
+    "competitivo",
+    "strategies",
+    "routes"
+   ],
+   "data": {
+    "group": "estrategia",
+    "related": [
+     "guia/pouso-e-loot",
+     "aula/cair-mais-rapido",
+     "guia/estudar-partidas"
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Escolher o pouso da equipe",
+     "items": [
+      "Um lugar com loot para quatro e carro perto.",
+      "Um segundo lugar para quando o avião passar longe.",
+      "Um prédio por pessoa, combinado antes do salto.",
+      "Uma rota de saída para cada lado do mapa.",
+      "Treinem o mesmo lugar até saber o tempo que leva."
+     ],
+     "why": "Repetir o lugar ensina onde está cada coisa e deixa todos prontos mais cedo."
+    },
+    {
+     "t": "table",
+     "title": "Outra equipe caiu junto",
+     "cols": [
+      "Situação",
+      "O que tende a valer"
+     ],
+     "rows": [
+      [
+       "Vocês pousaram primeiro e têm arma",
+       "Brigar já, juntos"
+      ],
+      [
+       "Eles pousaram primeiro",
+       "Ir para o segundo lugar, sem parar no meio"
+      ],
+      [
+       "Empate, prédios separados",
+       "Lotear perto uns dos outros e decidir com quatro armados"
+      ],
+      [
+       "Alguém já caiu",
+       "Sair. Uma equipe viva ainda pontua"
+      ]
+     ],
+     "why": "No campeonato, cair cedo custa os pontos de colocação e os de abate da partida toda."
+    },
+    {
+     "t": "list",
+     "title": "Rota de loot",
+     "items": [
+      "Arma e colete primeiro, para todos.",
+      "Quem achar mira ou cura sobrando avisa e deixa marcado.",
+      "Tempo fixo: deu a hora combinada, a equipe sai com o que tem.",
+      "O carro fica virado para a saída."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Por que a disputa custa mais no campeonato",
+     "text": "Cair em 16º sem abates vale zero ponto. Dos 16 campeões analisados em 2026, seis não tiveram nenhuma partida zerada na final, e nenhum teve mais de duas."
+    },
+    {
+     "t": "quiz",
+     "q": "A equipe rival pousou antes no seu lugar fixo e já tem armas. E agora?",
+     "options": [
+      "Cair em cima para não perder o costume",
+      "Ir para o segundo lugar combinado",
+      "Separar dois para cada lado"
+     ],
+     "answer": 1,
+     "why": "Sem arma, a briga começa perdida. Zerar uma partida pesa mais do que lotear pior."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-hot-drop"
+     },
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "sy-kills"
+     },
+     {
+      "id": "sy-scrims"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-19",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "A tabela de disputa é orientação do Atlas a partir dos guias. Onde cada equipe profissional pousa não está aqui: o Atlas não achou essa lista para PC com fonte."
+   }
+  },
+  {
+   "id": "guia/rotacao-de-equipe",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Rotação e divisão",
+   "subtitle": "Juntos, 2 e 2, 1 e 3",
+   "summary": "Quando separar a equipe e até onde.",
+   "keywords": [
+    "rotação",
+    "split",
+    "2-2",
+    "2 e 2",
+    "dividir",
+    "divisão",
+    "separar",
+    "spread",
+    "duplas",
+    "equipe",
+    "rotations",
+    "full team"
+   ],
+   "data": {
+    "group": "estrategia",
+    "related": [
+     "guia/rotacoes",
+     "guia/dano-e-previsao",
+     "aula/controle-de-complexo"
+    ],
+    "schemes": [
+     {
+      "name": "Todos juntos",
+      "use": "O caminho é perigoso ou a comunicação está ruim.",
+      "plus": "Qualquer queda é respondida na hora.",
+      "minus": "Quatro pessoas no mesmo ângulo e uma visão só.",
+      "you": [
+       16,
+       76
+      ],
+      "paths": [
+       [
+        [
+         16,
+         76
+        ],
+        [
+         28,
+         62
+        ],
+        [
+         42,
+         50
+        ],
+        [
+         54,
+         42
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        78,
+        60
+       ]
+      ],
+      "now": [
+       50,
+       48,
+       44
+      ],
+      "next": [
+       58,
+       40,
+       22
+      ],
+      "walls": [
+       [
+        50,
+        36,
+        9,
+        5
+       ]
+      ]
+     },
+     {
+      "name": "2 e 2",
+      "use": "Dois pontos perto, um cobrindo o outro.",
+      "plus": "Visão de dois lados e fogo cruzado pronto.",
+      "minus": "Se uma dupla briga e a outra não alcança, são dois combates de 2 contra 4.",
+      "you": [
+       16,
+       76
+      ],
+      "paths": [
+       [
+        [
+         16,
+         76
+        ],
+        [
+         26,
+         56
+        ],
+        [
+         42,
+         36
+        ]
+       ],
+       [
+        [
+         16,
+         76
+        ],
+        [
+         44,
+         70
+        ],
+        [
+         62,
+         56
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        74,
+        24
+       ]
+      ],
+      "now": [
+       50,
+       48,
+       44
+      ],
+      "next": [
+       58,
+       40,
+       22
+      ],
+      "walls": [
+       [
+        38,
+        31,
+        8,
+        5
+       ],
+       [
+        60,
+        55,
+        8,
+        5
+       ]
+      ]
+     },
+     {
+      "name": "1 e 3",
+      "use": "Falta informação sobre o próximo lugar.",
+      "plus": "Um olha antes e a equipe não chega às cegas.",
+      "minus": "Quem vai sozinho precisa voltar vivo. Se for visto, volta em vez de brigar.",
+      "you": [
+       16,
+       76
+      ],
+      "paths": [
+       [
+        [
+         16,
+         76
+        ],
+        [
+         30,
+         74
+        ],
+        [
+         42,
+         68
+        ]
+       ],
+       [
+        [
+         16,
+         76
+        ],
+        [
+         24,
+         50
+        ],
+        [
+         46,
+         32
+        ],
+        [
+         60,
+         34
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        72,
+        46
+       ]
+      ],
+      "now": [
+       50,
+       48,
+       44
+      ],
+      "next": [
+       58,
+       40,
+       22
+      ],
+      "walls": [
+       [
+        37,
+        64,
+        9,
+        5
+       ],
+       [
+        57,
+        29,
+        8,
+        5
+       ]
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Antes de dividir",
+     "items": [
+      "Diga o destino e o ponto de reencontro.",
+      "Confirme que as duplas se veem, ou veem o mesmo inimigo.",
+      "Combine o que junta todos de novo: um tiro, uma queda ou um horário.",
+      "Quem lidera vai em uma dupla e a outra tem alguém para decidir."
+     ],
+     "why": "Dividir dá informação e segundo ângulo, mas deixa cada parte mais fraca se a briga começar."
+    },
+    {
+     "t": "list",
+     "title": "Sinais de que está longe demais",
+     "items": [
+      "Uma dupla não consegue atirar em quem ataca a outra.",
+      "O socorro precisa cruzar campo aberto.",
+      "Vocês falam de duas brigas ao mesmo tempo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Carros",
+     "items": [
+      "Dois carros dão cobertura e salvam a equipe se um estourar.",
+      "Parem separados, com o motor longe de vocês.",
+      "Não gastem os dois no mesmo caminho de tiro."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Na divisão 2 e 2, uma dupla começou a brigar atrás do morro. A outra não vê nada. O problema é:",
+     "options": [
+      "A mira da primeira dupla",
+      "A distância entre as duplas",
+      "A falta de granada"
+     ],
+     "answer": 1,
+     "why": "Dividir só vale enquanto uma dupla ajuda a outra. Sem visão do mesmo inimigo, virou 2 contra 4."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-squad"
+     },
+     {
+      "id": "my-blue-zone-rotation"
+     },
+     {
+      "id": "my-flanking"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-11-01",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Os desenhos são esquemas, não partidas reais."
+   }
+  },
+  {
+   "id": "guia/ataque-e-defesa",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Ataque, defesa e terceira equipe",
+   "subtitle": "Quatro formações",
+   "summary": "Segurar um complexo, tomar um, travar a passagem e entrar na briga dos outros.",
+   "keywords": [
+    "defesa",
+    "defensivo",
+    "ataque",
+    "ofensivo",
+    "compound",
+    "complexo",
+    "controle",
+    "gatekeeping",
+    "gatekeep",
+    "terceira",
+    "third",
+    "party",
+    "timing",
+    "setup",
+    "formação"
+   ],
+   "data": {
+    "group": "estrategia",
+    "related": [
+     "guia/complexos",
+     "guia/pontes-e-gargalos",
+     "guia/terceira-equipe",
+     "guia/construcoes"
+    ],
+    "schemes": [
+     {
+      "name": "Defender um complexo",
+      "use": "A equipe já está em um lugar forte dentro do círculo.",
+      "plus": "Cada um vigia um lado e todos se alcançam.",
+      "minus": "Se dois saírem atrás de abate, abre uma porta.",
+      "you": [
+       50,
+       46
+      ],
+      "paths": [
+       [
+        [
+         50,
+         46
+        ],
+        [
+         42,
+         38
+        ]
+       ],
+       [
+        [
+         50,
+         46
+        ],
+        [
+         60,
+         40
+        ]
+       ],
+       [
+        [
+         50,
+         46
+        ],
+        [
+         52,
+         57
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        18,
+        22
+       ],
+       [
+        84,
+        30
+       ],
+       [
+        50,
+        84
+       ]
+      ],
+      "walls": [
+       [
+        38,
+        34,
+        10,
+        4
+       ],
+       [
+        56,
+        34,
+        10,
+        4
+       ],
+       [
+        38,
+        34,
+        4,
+        20
+       ],
+       [
+        62,
+        34,
+        4,
+        20
+       ],
+       [
+        44,
+        58,
+        14,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         42,
+         36
+        ],
+        [
+         18,
+         22
+        ]
+       ],
+       [
+        [
+         62,
+         38
+        ],
+        [
+         84,
+         30
+        ]
+       ],
+       [
+        [
+         52,
+         60
+        ],
+        [
+         50,
+         84
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Atacar um complexo",
+      "use": "Há vantagem: um caído do outro lado, ou dano que obriga a curar.",
+      "plus": "Dois prendem a atenção e dois chegam pelo lado.",
+      "minus": "Demorou, a terceira equipe escuta.",
+      "you": [
+       20,
+       80
+      ],
+      "paths": [
+       [
+        [
+         20,
+         80
+        ],
+        [
+         28,
+         66
+        ]
+       ],
+       [
+        [
+         20,
+         80
+        ],
+        [
+         52,
+         84
+        ],
+        [
+         74,
+         64
+        ],
+        [
+         64,
+         48
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        50,
+        38
+       ],
+       [
+        58,
+        36
+       ]
+      ],
+      "walls": [
+       [
+        42,
+        32,
+        22,
+        4
+       ],
+       [
+        42,
+        32,
+        4,
+        14
+       ],
+       [
+        24,
+        60,
+        12,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         30,
+         58
+        ],
+        [
+         50,
+         38
+        ]
+       ]
+      ],
+      "smoke": [
+       [
+        66,
+        54,
+        5
+       ]
+      ]
+     },
+     {
+      "name": "Segurar a entrada",
+      "use": "O círculo obriga os outros a cruzar o seu lado, e a zona cobre suas costas.",
+      "plus": "Você briga com quem não pode parar.",
+      "minus": "A zona também anda para você. Quem fica demais vira o alvo.",
+      "you": [
+       22,
+       56
+      ],
+      "paths": [
+       [
+        [
+         22,
+         56
+        ],
+        [
+         30,
+         48
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        10,
+        78
+       ],
+       [
+        12,
+        30
+       ]
+      ],
+      "now": [
+       58,
+       48,
+       38
+      ],
+      "walls": [
+       [
+        27,
+        51,
+        8,
+        4
+       ],
+       [
+        29,
+        38,
+        7,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         29,
+         55
+        ],
+        [
+         10,
+         78
+        ]
+       ],
+       [
+        [
+         31,
+         37
+        ],
+        [
+         12,
+         30
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Terceira equipe",
+      "use": "Duas equipes brigam e uma delas acabou de perder gente.",
+      "plus": "Você entra contra quem está sem vida e sem munição.",
+      "minus": "Cedo demais, as duas viram para você. Tarde demais, já curaram.",
+      "you": [
+       16,
+       30
+      ],
+      "paths": [
+       [
+        [
+         16,
+         30
+        ],
+        [
+         34,
+         28
+        ],
+        [
+         50,
+         34
+        ]
+       ]
+      ],
+      "foes": [
+       [
+        62,
+        44
+       ],
+       [
+        74,
+        62
+       ]
+      ],
+      "walls": [
+       [
+        46,
+        30,
+        8,
+        4
+       ],
+       [
+        64,
+        50,
+        8,
+        4
+       ]
+      ],
+      "shots": [
+       [
+        [
+         62,
+         44
+        ],
+        [
+         74,
+         62
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Atacar ou deixar passar",
+     "cols": [
+      "Pergunta",
+      "Ataque",
+      "Deixe passar"
+     ],
+     "rows": [
+      [
+       "Há alguém caído do lado deles?",
+       "Sim, agora",
+       "Não, e estão em cobertura"
+      ],
+      [
+       "Você precisa daquele lugar?",
+       "A zona empurra você para lá",
+       "O seu já está dentro do círculo"
+      ],
+      [
+       "Quem mais ouve?",
+       "Ninguém por perto",
+       "Há outra equipe olhando"
+      ],
+      [
+       "Quanto tempo leva?",
+       "Menos que a próxima zona",
+       "Vai terminar com a zona nas costas"
+      ]
+     ],
+     "why": "Briga custa cura, munição e silêncio. Só compensa quando o lugar ou os pontos valem mais."
+    },
+    {
+     "t": "steps",
+     "title": "Entrar na briga dos outros",
+     "items": [
+      "Chegue perto antes de atirar. Tiro de longe só avisa as duas.",
+      "Espere a queda que decide a briga.",
+      "Ataque quem venceu, enquanto cura ou saqueia.",
+      "Saia do lugar logo depois. A próxima terceira equipe pode ser contra você."
+     ],
+     "why": "Cedo demais você vira alvo dos dois. Tarde demais eles já se curaram."
+    },
+    {
+     "t": "list",
+     "title": "Segurar sem se prender",
+     "items": [
+      "Dê um lado para cada um e não troque sem avisar.",
+      "Guarde duas fumaças para a saída.",
+      "Decida antes em que fase vocês vão embora."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Duas equipes trocam tiros a 200 metros e ninguém caiu ainda. O melhor é:",
+     "options": [
+      "Atirar nas duas",
+      "Aproximar em silêncio e esperar a queda",
+      "Ir embora sempre"
+     ],
+     "answer": 1,
+     "why": "Antes da primeira queda, as duas têm quatro armas e cura. O momento bom é logo depois."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-compound-clearing"
+     },
+     {
+      "id": "my-third-party"
+     },
+     {
+      "id": "my-bridge-crossing"
+     },
+     {
+      "id": "my-clutch-1vx"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Os desenhos são esquemas, não partidas reais."
+   }
+  },
+  {
+   "id": "guia/dano-e-previsao",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Zona do competitivo",
+   "subtitle": "Dano por fase e previsão",
+   "summary": "Os números do regulamento e o que dá para prever do próximo círculo.",
+   "keywords": [
+    "zona",
+    "círculo",
+    "previsão",
+    "prever",
+    "dano",
+    "dps",
+    "fase",
+    "shrink",
+    "competitivo",
+    "ranqueada",
+    "zone",
+    "prediction"
+   ],
+   "data": {
+    "group": "estrategia",
+    "related": [
+     "guia/zona-azul",
+     "guia/leitura-de-zona",
+     "aula/zona-segura"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Dano da zona por fase",
+     "cols": [
+      "Fase",
+      "DPS no regulamento",
+      "Espera",
+      "Fecha em"
+     ],
+     "rows": [
+      [
+       "1",
+       "0,6",
+       "180 s",
+       "240 s"
+      ],
+      [
+       "2",
+       "0,8",
+       "60 s",
+       "120 s"
+      ],
+      [
+       "3",
+       "1",
+       "60 s",
+       "120 s"
+      ],
+      [
+       "4",
+       "3",
+       "60 s",
+       "120 s"
+      ],
+      [
+       "5",
+       "5",
+       "60 s",
+       "120 s"
+      ],
+      [
+       "6",
+       "8",
+       "60 s",
+       "120 s"
+      ],
+      [
+       "7",
+       "10",
+       "60 s",
+       "90 s"
+      ],
+      [
+       "8",
+       "14",
+       "60 s",
+       "60 s"
+      ],
+      [
+       "9",
+       "18",
+       "10 s",
+       "120 s"
+      ]
+     ],
+     "status": "oficial",
+     "note": "Vale para o modo de esports, que o regulamento diz ser igual à ranqueada. É igual em Erangel, Miramar, Taego, Vikendi e Rondo. O documento não explica como o valor se soma ao aumento por tempo dentro da zona, que existe desde a 42.1."
+    },
+    {
+     "t": "list",
+     "title": "O que é certo",
+     "items": [
+      "O próximo círculo cabe inteiro no atual.",
+      "O maior salto de dano está entre as fases 3 e 4: de 1 para 3.",
+      "Os tempos são os mesmos nos quatro mapas do competitivo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que é palpite",
+     "items": [
+      "Para que lado o círculo vai. Quem diz ter certeza está chutando.",
+      "Por isso a posição boa é a que serve para mais de um círculo seguinte."
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Prever como equipe",
+     "items": [
+      "Marque dois próximos lugares: um se o círculo puxar para lá, outro se puxar para cá.",
+      "Veja quais equipes vão ter que cruzar o seu caminho.",
+      "Decida a hora de sair antes de o círculo aparecer.",
+      "Apareceu? Siga o plano que já existe, sem reunião."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Em qual destas fases ficar fora começa a custar muito mais?",
+     "options": [
+      "Fase 2",
+      "Fase 4",
+      "Só na fase 9"
+     ],
+     "answer": 1,
+     "why": "No regulamento, o valor triplica da fase 3 para a 4: de 1 para 3."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "super-603"
+     },
+     {
+      "id": "n10280"
+     },
+     {
+      "id": "my-zone-prediction"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-26",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Ranqueada e esports",
+    "notes": "Tabela oficial. A parte de como planejar é orientação de guias da comunidade."
+   }
+  },
+  {
+   "id": "guia/fim-competitivo",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Fim de partida por pontos",
+   "subtitle": "O que cada lugar vale",
+   "summary": "Nos últimos círculos do campeonato, a pergunta não é só como vencer, é quanto cada risco paga.",
+   "keywords": [
+    "fim",
+    "final",
+    "endgame",
+    "late",
+    "game",
+    "último",
+    "círculo",
+    "decisão",
+    "pontos",
+    "colocação",
+    "risco",
+    "competitivo"
+   ],
+   "data": {
+    "group": "estrategia",
+    "related": [
+     "guia/ultimos-circulos",
+     "guia/pontuacao",
+     "aula/fim-de-partida"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Subir de lugar vale quantos abates?",
+     "cols": [
+      "De",
+      "Para",
+      "Ganha"
+     ],
+     "rows": [
+      [
+       "9º ao 16º",
+       "8º",
+       "1 ponto"
+      ],
+      [
+       "8º ou 7º",
+       "6º",
+       "1 ponto"
+      ],
+      [
+       "6º",
+       "5º",
+       "1 ponto"
+      ],
+      [
+       "5º",
+       "4º",
+       "1 ponto"
+      ],
+      [
+       "4º",
+       "3º",
+       "1 ponto"
+      ],
+      [
+       "3º",
+       "2º",
+       "1 ponto"
+      ],
+      [
+       "2º",
+       "1º",
+       "4 pontos"
+      ]
+     ],
+     "status": "oficial",
+     "note": "Conta do Atlas sobre a tabela oficial. Um abate vale 1 ponto."
+    },
+    {
+     "t": "list",
+     "title": "O que a tabela ensina",
+     "items": [
+      "Até o segundo lugar, cada degrau vale um abate.",
+      "A vitória vale quatro abates a mais que o segundo. É onde o risco paga.",
+      "Entre 16º e 9º, esperar não rende nada: ou você sobe para o 8º, ou pontua com abates."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Decidir com a equipe viva",
+     "cols": [
+      "Situação",
+      "Tende a valer"
+     ],
+     "rows": [
+      [
+       "Quatro vivos, 5 equipes restantes",
+       "Posição para o último círculo, abate só se for barato"
+      ],
+      [
+       "Dois vivos, 9 equipes",
+       "Sobreviver a mais uma queda alheia: o 8º já pontua"
+      ],
+      [
+       "Um vivo, sem saída",
+       "Um abate certo vale tanto quanto subir um lugar"
+      ],
+      [
+       "Última equipe rival brigando com outra",
+       "Esperar a queda e entrar"
+      ]
+     ],
+     "note": "Orientação do Atlas a partir da pontuação. O placar do campeonato pode mudar a escolha."
+    },
+    {
+     "t": "quiz",
+     "q": "Você está sozinho em 4º, com duas equipes brigando perto. O que rende mais?",
+     "options": [
+      "Atirar já nas duas",
+      "Esperar uma cair e tentar o abate depois",
+      "Sair correndo para a zona"
+     ],
+     "answer": 1,
+     "why": "A queda da outra equipe já dá o 3º. O abate depois soma em cima."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "super-603"
+     },
+     {
+      "id": "my-endgame-circle"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-26",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "A pontuação é oficial. As recomendações são conta e leitura do Atlas."
+   }
+  },
+  {
+   "id": "guia/como-se-vence",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Como os títulos são ganhos",
+   "subtitle": "Abates, colocação e regularidade",
+   "summary": "O que 16 finais e mais de mil partidas oficiais de 2026 mostram.",
+   "keywords": [
+    "abates",
+    "kills",
+    "colocação",
+    "placement",
+    "campeão",
+    "campeões",
+    "estatística",
+    "mapas",
+    "erangel",
+    "taego",
+    "miramar",
+    "rondo",
+    "análise"
+   ],
+   "data": {
+    "group": "analise",
+    "related": [
+     "guia/equipes-2026",
+     "guia/pontuacao",
+     "guia/estudar-partidas"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Os 16 campeões de 2026",
+     "cols": [
+      "O campeão liderou a final em",
+      "Finais"
+     ],
+     "rows": [
+      [
+       "Abates e colocação",
+       "9"
+      ],
+      [
+       "Só abates",
+       "3"
+      ],
+      [
+       "Só colocação",
+       "2"
+      ],
+      [
+       "Nenhum dos dois",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "A média de um campeão",
+     "cols": [
+      "Medida",
+      "Média",
+      "Do menor ao maior"
+     ],
+     "rows": [
+      [
+       "Partidas entre os 8 primeiros",
+       "67%",
+       "47% a 87%"
+      ],
+      [
+       "Lugar médio por partida",
+       "6,4º",
+       "4,7º a 7,8º"
+      ],
+      [
+       "Pontos vindos de abates",
+       "64%",
+       "51% a 74%"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Regularidade",
+     "text": "Nem campeão vence todo círculo. O que se repete nos 16 é ter poucas partidas ruins."
+    },
+    {
+     "t": "table",
+     "title": "O que muda em cada mapa",
+     "cols": [
+      "Mapa",
+      "Partidas oficiais",
+      "Abates por partida",
+      "Abates de quem vence",
+      "Quem venceu liderou em abates"
+     ],
+     "rows": [
+      [
+       "Erangel",
+       "395",
+       "59,2",
+       "10,4",
+       "62%"
+      ],
+      [
+       "Taego",
+       "265",
+       "60,3",
+       "9,4",
+       "47%"
+      ],
+      [
+       "Miramar",
+       "242",
+       "59,0",
+       "9,2",
+       "51%"
+      ],
+      [
+       "Rondo",
+       "225",
+       "59,6",
+       "9,9",
+       "54%"
+      ]
+     ],
+     "note": "As três últimas colunas vêm de 199 partidas de torneios globais, só 35 em Rondo. Mostram tendência, não regra."
+    },
+    {
+     "t": "quiz",
+     "q": "O que os 16 campeões têm em comum?",
+     "options": [
+      "Todos lideraram em abates e colocação",
+      "Poucas partidas ruins",
+      "Todos terminaram sempre entre os 8 primeiros"
+     ],
+     "answer": 1,
+     "why": "Nenhum teve mais de duas partidas zeradas. Só nove lideraram nas duas contas, e o mais regular dos 16 ficou entre os 8 em 87% das partidas."
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "sy-kills"
+     },
+     {
+      "id": "sy-maps"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-19",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Contagem do SEE YOUR GAME sobre dados oficiais das partidas. Não inclui o PGC de dezembro."
+   }
+  },
+  {
+   "id": "guia/equipes-2026",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Equipes para estudar",
+   "subtitle": "Seis estilos, em números",
+   "summary": "Seis campanhas de 2026 e o que os dados permitem dizer de cada uma.",
+   "keywords": [
+    "equipes",
+    "times",
+    "profissional",
+    "profissionais",
+    "pro",
+    "twisted",
+    "minds",
+    "falcons",
+    "virtus",
+    "gen.g",
+    "four",
+    "angry",
+    "men",
+    "brasil",
+    "estilo",
+    "campeão",
+    "mundial"
+   ],
+   "data": {
+    "group": "analise",
+    "related": [
+     "guia/estudar-partidas",
+     "guia/como-se-vence",
+     "guia/pgc-2026"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Final a final",
+     "cols": [
+      "Equipe",
+      "Onde",
+      "Abates",
+      "Colocação",
+      "Total",
+      "Lugar"
+     ],
+     "rows": [
+      [
+       "Twisted Minds",
+       "PGC, 15 partidas",
+       "84",
+       "52",
+       "136",
+       "1º"
+      ],
+      [
+       "Four Angry Men",
+       "PGC, 15 partidas",
+       "63",
+       "58",
+       "121",
+       "2º"
+      ],
+      [
+       "Team Falcons",
+       "PGC, 15 partidas",
+       "84",
+       "24",
+       "108",
+       "4º"
+      ],
+      [
+       "Virtus.pro",
+       "Esports World Cup, 18 partidas",
+       "102",
+       "57",
+       "159",
+       "1º"
+      ],
+      [
+       "Brasil",
+       "Nations Cup, 15 partidas",
+       "85",
+       "39",
+       "124",
+       "1º"
+      ],
+      [
+       "Team Falcons nas Américas",
+       "PAS 2, Finais 1, 15 partidas",
+       "109",
+       "63",
+       "172",
+       "1º"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que os números mostram",
+     "items": [
+      "Twisted Minds: seis partidas grandes renderam 109 dos 136 pontos. Nas outras nove, 27.",
+      "Four Angry Men: mais vitórias (4) e mais pontos de colocação da final, com 21 abates a menos que o campeão.",
+      "Falcons no PGC: os mesmos 84 abates do campeão e o 4º lugar, com 24 pontos de colocação.",
+      "Virtus.pro: 91 pontos no primeiro dia da Copa do Mundo de Esports. O segundo dia foi ruim e não mudou o título.",
+      "Brasil: campeão com uma vitória só, e mais abates que todos.",
+      "Gen.G venceu a final do Circuito 3 do PGS por um ponto, sendo a sétima em abates e a primeira em colocação."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O que os números não mostram",
+     "text": "Onde cada equipe pousa, por onde gira e o que foi dito na hora. O Atlas não atribui rota nem estratégia sem ver a partida. Use o replay e o Diário para registrar isso você mesmo."
+    },
+    {
+     "t": "list",
+     "title": "Partidas para começar",
+     "items": [
+      "PGC 2026, final, partida 12, Miramar: a vitória com 14 abates que pôs a Twisted Minds na frente.",
+      "PGS, Final da Série do Circuito 3, partida 15: um ponto decidiu, com uma equipe caçando e outra protegendo o lugar.",
+      "PAS 2, Finais 2, partidas 7, 9 e 10: três vitórias da Falcons em quatro jogos.",
+      "Nations Cup, final, partida 2, Miramar: a vitória do Brasil."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "sy-final"
+     },
+     {
+      "id": "sy-stats"
+     },
+     {
+      "id": "sy-ewc"
+     },
+     {
+      "id": "sy-pnc"
+     },
+     {
+      "id": "sy-pas"
+     },
+     {
+      "id": "sy-kills"
+     },
+     {
+      "id": "sy-replay"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-15",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Números das partidas oficiais, reunidos pelo SEE YOUR GAME. A leitura de estilo é do Atlas e se limita a eles."
+   }
+  },
+  {
+   "id": "guia/estudar-partidas",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Estudar uma partida",
+   "subtitle": "Do replay ao diário",
+   "summary": "Um roteiro para assistir com pergunta na mão e guardar o que aprendeu.",
+   "keywords": [
+    "estudar",
+    "analisar",
+    "análise",
+    "partida",
+    "partidas",
+    "vod",
+    "replay",
+    "2d",
+    "diário",
+    "diario",
+    "linha",
+    "tempo",
+    "anotar",
+    "registrar",
+    "scrim"
+   ],
+   "data": {
+    "group": "analise",
+    "related": [
+     "aula/scrims-e-analise",
+     "aula/rever-partidas",
+     "guia/equipes-2026"
+    ],
+    "diary": true
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Assistir como analista",
+     "items": [
+      "Escolha uma equipe e uma pergunta. Por exemplo: ela sai cedo ou tarde?",
+      "Pause no avião e marque onde ela pousa.",
+      "A cada círculo, marque por onde ela foi e quando saiu.",
+      "Pare em cada queda e pergunte o que veio antes.",
+      "Repita com três ou quatro partidas antes de concluir algo."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Perguntas boas",
+     "cols": [
+      "Assunto",
+      "Pergunte"
+     ],
+     "rows": [
+      [
+       "Pouso",
+       "Muda quando o avião muda?"
+      ],
+      [
+       "Rotação",
+       "Em que fase ela sai, e por qual lado?"
+      ],
+      [
+       "Posição",
+       "Prefere borda ou centro?"
+      ],
+      [
+       "Briga",
+       "Ela procura ou espera?"
+      ],
+      [
+       "Fim",
+       "Com quantos vivos chega aos últimos círculos?"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Onde ver",
+     "items": [
+      "O site SEE YOUR GAME tem replay 2D das partidas oficiais, com rota do avião, círculos e mortes.",
+      "As suas partidas ficam no replay do próprio jogo. Partida pública antiga some: os dados ficam guardados por cerca de duas semanas."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "sy-replay"
+     },
+     {
+      "id": "my-replay"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-19",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo"
+   }
+  },
+  {
+   "id": "guia/scrims",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Scrims",
+   "subtitle": "Treino contra equipes",
+   "summary": "O que são, para que servem e como ler o resultado.",
+   "keywords": [
+    "scrim",
+    "scrims",
+    "treino",
+    "equipe",
+    "lobby",
+    "bloco",
+    "personalizada",
+    "custom",
+    "amistoso"
+   ],
+   "data": {
+    "group": "analise",
+    "related": [
+     "aula/scrims-e-analise",
+     "guia/estudar-partidas"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Scrim é uma partida personalizada entre equipes, com regras de campeonato e sem valer vaga. É onde se treina o que não dá para treinar sozinho."
+    },
+    {
+     "t": "list",
+     "title": "O que levar para uma scrim",
+     "items": [
+      "Um objetivo por bloco: o pouso, a rotação da fase 3 ou o fim de partida.",
+      "A mesma divisão de funções do começo ao fim.",
+      "Alguém para anotar o horário das decisões."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Como ler o resultado",
+     "items": [
+      "Equipe testando ideia nova pode ir mal de propósito.",
+      "A força do lobby muda de um dia para o outro.",
+      "Vale a tendência de semanas, não um dia bom."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Quanto se treina",
+     "cols": [
+      "Série de 2026",
+      "Período",
+      "Partidas registradas"
+     ],
+     "rows": [
+      [
+       "PEC Fall Scrims",
+       "27/07 a 26/08",
+       "518"
+      ],
+      [
+       "Europa Scrims",
+       "05/06 a 02/10",
+       "402"
+      ],
+      [
+       "PAS 2 Scrims (Américas)",
+       "27/07 a 28/08",
+       "288"
+      ],
+      [
+       "Arete Scrims",
+       "15/06 a 08/09",
+       "175"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "title": "Partidas combinadas não valem",
+     "text": "O regulamento proíbe cooperação entre equipes também em partidas de treino."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "sy-scrims"
+     },
+     {
+      "id": "super-603"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-10-27",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo"
+   }
+  },
+  {
+   "id": "guia/pontuacao",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Pontuação e desempate",
+   "subtitle": "Tabela oficial e calculadora",
+   "summary": "Quanto vale cada lugar, cada abate e o que decide um empate.",
+   "keywords": [
+    "pontuação",
+    "pontos",
+    "tabela",
+    "desempate",
+    "empate",
+    "abate",
+    "colocação",
+    "scoring",
+    "calculadora",
+    "calcular",
+    "smash",
+    "match",
+    "point"
+   ],
+   "data": {
+    "group": "campeonatos",
+    "related": [
+     "guia/regulamento",
+     "guia/formatos",
+     "guia/fim-competitivo"
+    ],
+    "scoring": true
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "Empatou? A ordem oficial",
+     "items": [
+      "Mais pontos de colocação somando todas as partidas.",
+      "Mais pontos na partida mais recente.",
+      "Melhor colocação na partida mais recente.",
+      "Mais dano na partida mais recente."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Vale saber",
+     "items": [
+      "Abate não tem limite: 10 abates e o 3º lugar dão 15 pontos.",
+      "Em 199 partidas globais de 2026, cerca de 65% dos pontos vieram de abates.",
+      "Em 20 dessas 199, quem mais pontuou não foi quem venceu a partida.",
+      "Torneios de comunidade podem usar outra tabela. Leia a regra antes."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Duas equipes terminam com 91 pontos. Quem fica na frente?",
+     "options": [
+      "A que tem mais abates",
+      "A que tem mais pontos de colocação",
+      "A que venceu mais partidas"
+     ],
+     "answer": 1,
+     "why": "O primeiro critério é a soma dos pontos de colocação. Em 2026, isso deu o 3º lugar à Virtus.pro sobre a Natus Vincere na Série 2 do Circuito 2 do PGS."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "super-603"
+     },
+     {
+      "id": "sy-pontos"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-26",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Tabela e desempate são do regulamento, seção 10. As contagens de partidas são do SEE YOUR GAME."
+   }
+  },
+  {
+   "id": "guia/regulamento",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Regulamento",
+   "subtitle": "O que o SUPER exige",
+   "summary": "As regras que valem nos campeonatos oficiais da KRAFTON.",
+   "keywords": [
+    "regulamento",
+    "regras",
+    "super",
+    "ruleset",
+    "idade",
+    "elenco",
+    "roster",
+    "coach",
+    "técnico",
+    "punição",
+    "teaming",
+    "configuração",
+    "inscrição"
+   ],
+   "data": {
+    "group": "campeonatos",
+    "related": [
+     "guia/pontuacao",
+     "guia/dano-e-previsao",
+     "guia/formatos"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "SUPER é o regulamento geral do PUBG Esports. Cada torneio pode somar regras próprias, e elas valem junto."
+    },
+    {
+     "t": "table",
+     "title": "Partida",
+     "cols": [
+      "Item",
+      "Regra"
+     ],
+     "rows": [
+      [
+       "Mapas",
+       "Erangel, Miramar, Taego e Rondo"
+      ],
+      [
+       "Câmera",
+       "Terceira pessoa (TPP)"
+      ],
+      [
+       "Lobby",
+       "64 jogadores, equipes de 4"
+      ],
+      [
+       "Clima",
+       "Ensolarado"
+      ],
+      [
+       "Demais ajustes",
+       "Iguais aos da ranqueada"
+      ],
+      [
+       "Carros",
+       "Além dos aleatórios, há pontos fixos marcados no regulamento"
+      ],
+      [
+       "Barcos",
+       "Sempre nos mesmos pontos"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Equipe",
+     "cols": [
+      "Item",
+      "Regra"
+     ],
+     "rows": [
+      [
+       "Idade",
+       "18 anos no primeiro dia, salvo exceção escrita"
+      ],
+      [
+       "Inscritos",
+       "Até 6: 4 ou 5 jogadores, no máximo 1 técnico, 1 ou 2 gerentes"
+      ],
+      [
+       "Técnico jogando",
+       "Pode substituir, decidido antes da primeira partida do dia"
+      ],
+      [
+       "Durante o dia",
+       "Os mesmos quatro do começo ao fim"
+      ],
+      [
+       "Emergência",
+       "Pode jogar com 3, se a organização aprovar"
+      ],
+      [
+       "Origem",
+       "Pelo menos metade dos jogadores da região em que se inscreve"
+      ],
+      [
+       "Mais de uma equipe",
+       "Proibido na mesma competição"
+      ],
+      [
+       "Nome",
+       "Apelido até 12 caracteres e sigla de 2 a 4"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "title": "O que dá punição",
+     "items": [
+      "Combinar qualquer coisa com outra equipe, inclusive em treino.",
+      "Usar bug ou falha do jogo de propósito.",
+      "Jogar na conta de outra pessoa.",
+      "Desconectar de propósito. A regra trata a queda causada pelo jogador como intencional.",
+      "Apostar em partidas de PUBG."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "As punições",
+     "items": [
+      "Advertência, multa, perda de partida, desclassificação e suspensão.",
+      "A falta de intenção não livra, mas pode pesar na decisão."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "super-603"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-08-26",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Resumo da versão 6.0.3, de 26 de agosto de 2026. O texto em inglês é o que vale. Pode sair uma versão nova para a temporada 2027."
+   }
+  },
+  {
+   "id": "guia/temporada-2027",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Temporada 2027",
+   "subtitle": "Calendário, vagas e pontos",
+   "summary": "Como uma equipe da América do Sul chega ao mundial.",
+   "keywords": [
+    "2027",
+    "temporada",
+    "calendário",
+    "vaga",
+    "vagas",
+    "classificar",
+    "classificação",
+    "pgs",
+    "pgc",
+    "pnc",
+    "psl",
+    "brasil",
+    "américa",
+    "sul",
+    "liga",
+    "regional",
+    "profissional",
+    "qualificatória"
+   ],
+   "data": {
+    "group": "campeonatos",
+    "related": [
+     "guia/formatos",
+     "guia/pgc-2026",
+     "guia/regulamento"
+    ],
+    "season": {
+     "year": 2027,
+     "note": "A KRAFTON publicou só partes de mês, como \"fim de março\". As barras são aproximadas e o calendário pode mudar.",
+     "events": [
+      {
+       "name": "Fase 1",
+       "from": "2027-03-21",
+       "to": "2027-05-10",
+       "when": "fim de março a início de maio",
+       "kind": "fase"
+      },
+      {
+       "name": "Fase 2",
+       "from": "2027-05-11",
+       "to": "2027-06-20",
+       "when": "meio de maio a meio de junho",
+       "kind": "fase"
+      },
+      {
+       "name": "Nations Cup",
+       "from": "2027-07-01",
+       "to": "2027-07-10",
+       "when": "início de julho",
+       "kind": "copa"
+      },
+      {
+       "name": "Fase 3",
+       "from": "2027-08-01",
+       "to": "2027-09-20",
+       "when": "início de agosto a meio de setembro",
+       "kind": "fase"
+      },
+      {
+       "name": "Fase 4",
+       "from": "2027-09-21",
+       "to": "2027-11-10",
+       "when": "fim de setembro a início de novembro",
+       "kind": "fase"
+      },
+      {
+       "name": "PGC",
+       "from": "2027-12-01",
+       "to": "2027-12-20",
+       "when": "dezembro",
+       "kind": "copa"
+      }
+     ]
+    }
+   },
+   "body": [
+    {
+     "t": "steps",
+     "title": "O caminho a partir do Brasil",
+     "items": [
+      "Liga da América do Sul (PSL): os resultados de cada fase valem vaga.",
+      "PGS: a liga manda 2 equipes por fase, entre 32.",
+      "PUBG Esports Points: só o PGS dá pontos, e eles somam no ano.",
+      "PGC, em dezembro: vai a melhor equipe de cada uma das 11 regiões e mais 21 pela soma de pontos."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Pontos de cada PGS",
+     "cols": [
+      "Lugar no PGS",
+      "PUBG Esports Points"
+     ],
+     "rows": [
+      [
+       "1º",
+       "1.000"
+      ],
+      [
+       "2º",
+       "780"
+      ],
+      [
+       "3º",
+       "640"
+      ],
+      [
+       "4º",
+       "540"
+      ],
+      [
+       "8º",
+       "340"
+      ],
+      [
+       "16º",
+       "130"
+      ],
+      [
+       "17º",
+       "80"
+      ],
+      [
+       "32º",
+       "5"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "A tabela saiu como imagem no anúncio oficial. O Atlas leu estes valores pela ESTNN, que não lista todos os lugares."
+    },
+    {
+     "t": "table",
+     "title": "Vagas por liga em cada PGS",
+     "cols": [
+      "Liga",
+      "Vagas"
+     ],
+     "rows": [
+      [
+       "China",
+       "5"
+      ],
+      [
+       "Coreia",
+       "4"
+      ],
+      [
+       "Ásia-Pacífico, Europa e Tailândia",
+       "3 cada"
+      ],
+      [
+       "Região ainda sem nome",
+       "3"
+      ],
+      [
+       "América do Sul, América do Norte, Eurásia, Índia e Oriente Médio e Norte da África",
+       "2 cada"
+      ],
+      [
+       "Região do último campeão",
+       "1 extra"
+      ]
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "list",
+     "title": "O que mudou de 2026",
+     "items": [
+      "De 12 PGS para 4, com 32 equipes em vez de 24.",
+      "Equipe parceira não tem mais vaga garantida.",
+      "As Américas foram divididas em Norte e Sul.",
+      "A vaga vale só para aquela fase. Na seguinte, começa de novo."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Ainda não anunciado",
+     "items": [
+      "Datas exatas, formato e inscrição da liga sul-americana.",
+      "A 11ª região.",
+      "Como cada região escolhe a sua melhor equipe para o PGC."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "esports-2027-dez"
+     },
+     {
+      "id": "esports-2027"
+     },
+     {
+      "id": "estnn-2027"
+     },
+     {
+      "id": "my-esports-2027"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-13",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Anúncios oficiais de 28 de outubro e 13 de dezembro de 2026. O Atlas não se atualiza sozinho: confira as datas no site oficial."
+   }
+  },
+  {
+   "id": "guia/formatos",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "Formatos de campeonato",
+   "subtitle": "Pontos corridos, vantagem e Smash",
+   "summary": "O que muda entre PGC, PGS, Copa do Mundo de Esports e ranqueada.",
+   "keywords": [
+    "formato",
+    "formatos",
+    "smash",
+    "rule",
+    "match",
+    "point",
+    "ewc",
+    "pgs",
+    "pgc",
+    "pnc",
+    "survival",
+    "stage",
+    "estrutura",
+    "torneio",
+    "ranqueada",
+    "diferença"
+   ],
+   "data": {
+    "group": "campeonatos",
+    "related": [
+     "guia/pontuacao",
+     "guia/pgc-2026",
+     "guia/temporada-2027"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Lado a lado, em 2026",
+     "cols": [
+      "Torneio",
+      "Equipes",
+      "Final",
+      "Como se vence"
+     ],
+     "rows": [
+      [
+       "PGC",
+       "32",
+       "15 partidas em 3 dias",
+       "Soma de pontos, sem trazer nada das fases anteriores"
+      ],
+      [
+       "PGS, Séries 1 e 2",
+       "24",
+       "10 partidas em 2 dias",
+       "Soma de pontos, com vantagem inicial para 8 equipes"
+      ],
+      [
+       "PGS, Final da Série",
+       "24",
+       "15 partidas em 3 dias",
+       "Soma de pontos, sem vantagem"
+      ],
+      [
+       "Esports World Cup",
+       "24",
+       "Até 18 partidas em 3 dias",
+       "Regra Smash"
+      ],
+      [
+       "Nations Cup",
+       "16 na final",
+       "15 partidas em 3 dias",
+       "Soma de pontos, por países"
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "Regra Smash",
+     "items": [
+      "Depois de 12 partidas, fixa-se uma marca: os pontos do líder mais 10.",
+      "Quem chega à marca fica apto a partir da partida seguinte.",
+      "Equipe apta que vence uma partida é campeã na hora.",
+      "Ninguém conseguiu até a 18ª? Vale a soma de pontos."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Vantagem no PGS",
+     "items": [
+      "Os 8 primeiros da fase anterior começam a final com 10, 6, 5, 4, 3, 2, 1 e 1 ponto.",
+      "Nas quatro séries analisadas, quem começou com 10 não foi campeão."
+     ]
+    },
+    {
+     "t": "table",
+     "title": "Ranqueada e campeonato",
+     "cols": [
+      "",
+      "Ranqueada",
+      "Campeonato"
+     ],
+     "rows": [
+      [
+       "Zona, loot e ajustes",
+       "Iguais",
+       "Iguais"
+      ],
+      [
+       "Objetivo",
+       "Seu rank",
+       "Pontos da equipe em várias partidas"
+      ],
+      [
+       "Mesmos rivais",
+       "Não",
+       "Sim, o dia todo"
+      ],
+      [
+       "Ordem dos mapas",
+       "Sorteada",
+       "Conhecida antes"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Na regra Smash, sua equipe passou da marca nesta partida e venceu a mesma partida. É campeã?",
+     "options": [
+      "Sim",
+      "Não, só fica apta a partir da próxima"
+     ],
+     "answer": 1,
+     "why": "A equipe precisa entrar na partida já apta. A vitória que decide é uma das seguintes."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "sy-pgs"
+     },
+     {
+      "id": "sy-ewc"
+     },
+     {
+      "id": "sy-pontos"
+     },
+     {
+      "id": "dot-pgc-2026"
+     },
+     {
+      "id": "sy-pnc"
+     },
+     {
+      "id": "sy-maps"
+     },
+     {
+      "id": "super-603"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-15",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Formatos de 2026. Os de 2027 ainda não foram detalhados."
+   }
+  },
+  {
+   "id": "guia/pgc-2026",
+   "type": "guide",
+   "area": "competitivo",
+   "title": "PGC 2026",
+   "subtitle": "O último mundial",
+   "summary": "Twisted Minds campeã em Istambul. Como foi o formato e a tabela final.",
+   "keywords": [
+    "pgc",
+    "2026",
+    "mundial",
+    "campeão",
+    "resultado",
+    "istambul",
+    "xangai",
+    "twisted",
+    "minds",
+    "premiação",
+    "classificação",
+    "tabela"
+   ],
+   "data": {
+    "group": "campeonatos",
+    "related": [
+     "guia/equipes-2026",
+     "guia/formatos",
+     "guia/temporada-2027"
+    ]
+   },
+   "body": [
+    {
+     "t": "table",
+     "title": "Final, 11 a 13 de dezembro",
+     "cols": [
+      "Lugar",
+      "Equipe",
+      "Colocação",
+      "Abates",
+      "Total"
+     ],
+     "rows": [
+      [
+       "1º",
+       "Twisted Minds",
+       "52",
+       "84",
+       "136"
+      ],
+      [
+       "2º",
+       "Four Angry Men",
+       "58",
+       "63",
+       "121"
+      ],
+      [
+       "3º",
+       "Geekay Esports",
+       "55",
+       "57",
+       "112"
+      ],
+      [
+       "4º",
+       "Team Falcons",
+       "24",
+       "84",
+       "108"
+      ],
+      [
+       "5º",
+       "Virtus.pro",
+       "37",
+       "70",
+       "107"
+      ],
+      [
+       "6º",
+       "Made in Thailand",
+       "38",
+       "57",
+       "95"
+      ],
+      [
+       "7º",
+       "Natus Vincere",
+       "24",
+       "65",
+       "89"
+      ],
+      [
+       "8º",
+       "JD Gaming",
+       "30",
+       "53",
+       "83"
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "title": "As três etapas",
+     "items": [
+      "Classificação: 16 equipes, 5 partidas, ninguém sai.",
+      "Sobrevivência: 4 dias. O melhor de cada dia vai à final, e mais 4 vagas saem no quinto dia.",
+      "Final: 16 equipes, 15 partidas, soma do zero."
+     ]
+    },
+    {
+     "t": "list",
+     "title": "Fatos",
+     "items": [
+      "32 equipes, 45 partidas, em Xangai e Istambul.",
+      "O campeão terminou a primeira etapa em 9º e jogou 40 partidas.",
+      "Os três do pódio vieram da etapa de sobrevivência.",
+      "Prêmio base de US$ 1,5 milhão, US$ 500 mil para o campeão.",
+      "Ordem dos mapas no dia: Erangel, Miramar, Taego, Rondo e Erangel. No segundo dia da final: Taego, Erangel, Rondo, Miramar e Taego."
+     ]
+    }
+   ],
+   "evidence": {
+    "status": "estimativa",
+    "sources": [
+     {
+      "id": "sy-final"
+     },
+     {
+      "id": "dot-pgc-2026"
+     },
+     {
+      "id": "sy-stats"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-15",
+    "gameVersion": null,
+    "platform": "PC",
+    "mode": "Competitivo",
+    "notes": "Resultados conferidos em duas publicações que concordam entre si."
+   }
+  }
+ ]
+}

@@ -1,0 +1,811 @@
+{
+ "id": "academia-fase2",
+ "version": 1,
+ "entries": [
+  {
+   "id": "aula/interface-e-inventario",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Interface e inventário",
+   "subtitle": "Aula de 5 minutos",
+   "summary": "Lotear rápido, equipar certo e não abrir a mochila na hora errada.",
+   "keywords": [
+    "interface",
+    "inventário",
+    "loot",
+    "mochila",
+    "iniciante"
+   ],
+   "data": {
+    "minutes": 5,
+    "level": 1,
+    "related": [
+     "guia/inventario",
+     "guia/controles"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Quem demora na mochila fica parado, e parado é alvo. A meta é decidir antes de abrir."
+    },
+    {
+     "t": "steps",
+     "title": "Uma rotina para cada casa",
+     "items": [
+      "Pegue arma e munição antes de qualquer outra coisa.",
+      "Vista colete e capacete na hora.",
+      "Deixe o jogo encaixar os acessórios sozinho.",
+      "Largue o que você substituiu.",
+      "Saia quando tiver arma, proteção e cura. O resto aparece no caminho."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Em uma partida normal, cronometre o seu loot da primeira casa até sair do conjunto.",
+      "Repita por três partidas com a meta de sair com arma, colete e cura.",
+      "Abra o inventário só atrás de cobertura e fora da janela."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você achou uma arma e um punho novo, mas nenhuma cura. O que falta para sair?",
+     "options": [
+      "Uma mira 4x",
+      "Colete e cura",
+      "Mais um fuzil"
+     ],
+     "answer": 1,
+     "why": "Proteção e cura mantêm você vivo na primeira troca. Mira melhor pode esperar."
+    },
+    {
+     "t": "quiz",
+     "q": "Qual tecla carrega um item do chão sem usar espaço na mochila?",
+     "options": [
+      "H",
+      "G",
+      "Alt"
+     ],
+     "answer": 0,
+     "why": "A função entrou na 43.1 e permite até jogar o item para um companheiro."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-looting-inventory"
+     },
+     {
+      "id": "sup-acessorios"
+     },
+     {
+      "id": "n11057"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/cura-e-protecao",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Cura, proteção e recursos",
+   "subtitle": "Aula de 6 minutos",
+   "summary": "Que item usar em cada momento e como chegar a 100 de vida.",
+   "keywords": [
+    "cura",
+    "proteção",
+    "boost",
+    "energia",
+    "colete",
+    "iniciante"
+   ],
+   "data": {
+    "minutes": 6,
+    "level": 1,
+    "related": [
+     "guia/cura-e-energia",
+     "guia/protecao"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "São duas barras. A vida volta com bandagem, primeiros socorros e kit médico. A energia vem de bebida, analgésico e adrenalina, e recupera vida aos poucos."
+    },
+    {
+     "t": "steps",
+     "title": "Escolha em segundos",
+     "items": [
+      "Muito ferido e escondido: primeiros socorros.",
+      "Pouco dano: bandagem, que é leve e rápida.",
+      "Já em 75: energia, para subir o resto.",
+      "Fim de partida com vida baixa: kit médico.",
+      "Antes de avançar: encha a energia."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "A conta que decide",
+     "text": "Um First Aid Kit leva cerca de 6 segundos para chegar a 75. De 39 a 75 são três bandagens, cerca de 9 segundos. Com pouco dano, a bandagem ganha."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "No treino, use cada item uma vez e sinta o tempo.",
+      "Tente se curar andando de uma cobertura a outra sem cancelar.",
+      "Em três partidas, chegue à fase 4 com a energia acima da metade."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você está com 75 de vida e tem bandagens e um energético. O que usar?",
+     "options": [
+      "Bandagem",
+      "Energético",
+      "Nada"
+     ],
+     "answer": 1,
+     "why": "A bandagem não passa de 75. A energia recupera o que falta."
+    },
+    {
+     "t": "quiz",
+     "q": "Seu colete nível 3 está quase quebrado e há um nível 2 novo no chão, no meio da briga. Troca?",
+     "options": [
+      "Sim",
+      "Não"
+     ],
+     "answer": 1,
+     "why": "A redução de 55% vale até a durabilidade zerar. Troque depois."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pw-cura"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "my-healing-boost"
+     },
+     {
+      "id": "my-armor-helmets"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/acessorios",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Acessórios e configurações",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Montar a arma pelo jeito que você atira.",
+   "keywords": [
+    "acessórios",
+    "configurações",
+    "compensador",
+    "empunhadura",
+    "coronha",
+    "montar",
+    "loadout"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 2,
+    "related": [
+     "acessorio/vertical-foregrip",
+     "acessorio/half-grip",
+     "acessorio/tilted-grip",
+     "acessorio/heavy-stock"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Todo acessório troca uma coisa por outra. Comece pela pergunta: vou segurar o gatilho, atirar aos poucos ou brigar de perto?"
+    },
+    {
+     "t": "table",
+     "title": "Três montagens para testar",
+     "cols": [
+      "Objetivo",
+      "Boca",
+      "Empunhadura",
+      "Coronha"
+     ],
+     "rows": [
+      [
+       "Rajada a média distância",
+       "Compensator ou Muzzle Brake",
+       "Vertical ou Half Grip",
+       "Heavy Stock"
+      ],
+      [
+       "Combate perto",
+       "Compensator",
+       "Thumb Grip",
+       "Tactical Stock"
+      ],
+      [
+       "Tiro a tiro com DMR",
+       "Suppressor",
+       "Lightweight Grip",
+       "Cheek Pad"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "Montagens sugeridas pelo Atlas a partir dos efeitos publicados. Teste antes de adotar."
+    },
+    {
+     "t": "steps",
+     "title": "Como decidir a empunhadura",
+     "items": [
+      "Atire um carregador na parede a 50 m.",
+      "Se a marca ficou alta, teste a Vertical (15% no vertical).",
+      "Se abriu para os lados, teste a Half Grip (16% no horizontal).",
+      "Se você perde o alvo com a tela tremendo, teste a Tilted Grip."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Escolha uma arma e mantenha o resto igual.",
+      "Troque só a empunhadura e atire cinco carregadores com cada uma.",
+      "Anote na página da arma qual agrupou melhor."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "A sua arma puxa para os lados. Qual empunhadura ataca isso?",
+     "options": [
+      "Vertical Foregrip",
+      "Half Grip",
+      "Thumb Grip"
+     ],
+     "answer": 1,
+     "why": "Ela tem o maior controle horizontal entre as empunhaduras: 16% desde a 41.1."
+    },
+    {
+     "t": "quiz",
+     "q": "A AKM aceita Tactical Stock?",
+     "options": [
+      "Sim",
+      "Não"
+     ],
+     "answer": 1,
+     "why": "Na ficha oficial, a AKM não tem encaixe de coronha nem de empunhadura."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "pubg-weapons"
+     },
+     {
+      "id": "n1730"
+     },
+     {
+      "id": "n7582"
+     },
+     {
+      "id": "n9926"
+     },
+     {
+      "id": "my-attachments"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "Os efeitos são oficiais. As montagens são sugestão do Atlas."
+   }
+  },
+  {
+   "id": "aula/granadas",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Granadas e utilitários",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Qual granada resolve cada problema e como cozinhar sem se matar.",
+   "keywords": [
+    "granadas",
+    "frag",
+    "fumaça",
+    "molotov",
+    "stun",
+    "utilitários",
+    "cozinhar",
+    "arremesso"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 2,
+    "related": [
+     "arma/frag-grenade",
+     "arma/smoke-grenade",
+     "arma/stun-grenade",
+     "arma/molotov-cocktail"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Granada resolve o que a arma não alcança. Pense no problema primeiro e escolha depois."
+    },
+    {
+     "t": "table",
+     "title": "Problema e resposta",
+     "cols": [
+      "Problema",
+      "Leve"
+     ],
+     "rows": [
+      [
+       "Inimigo atrás de pedra",
+       "Frag, cozida"
+      ],
+      [
+       "Companheiro caído",
+       "Fumaça"
+      ],
+      [
+       "Sala fechada",
+       "Stun e entrada imediata"
+      ],
+      [
+       "Canto que você não consegue abrir",
+       "Molotov"
+      ],
+      [
+       "Campo aberto",
+       "Duas fumaças em sequência"
+      ]
+     ],
+     "status": "comunidade"
+    },
+    {
+     "t": "steps",
+     "title": "Cozinhar uma frag",
+     "items": [
+      "Fique atrás de cobertura.",
+      "Puxe o pino e conte um ou dois segundos.",
+      "Jogue. Ela explode cinco segundos depois do pino, não depois de cair."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "No percurso de granadas do Camp Jackal, acerte cinco janelas seguidas.",
+      "Faça cinco frags explodirem até um segundo depois de tocar o chão.",
+      "Monte uma cortina de fumaça e atravesse sem sair dela."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você segurou a frag por 2 segundos antes de jogar. Quanto falta?",
+     "options": [
+      "5 segundos",
+      "3 segundos",
+      "1 segundo"
+     ],
+     "answer": 1,
+     "why": "O tempo total é de 5 segundos e começa no pino."
+    },
+    {
+     "t": "quiz",
+     "q": "Um carro atravessa a sua fumaça. O que acontece?",
+     "options": [
+      "Nada",
+      "Ela abre por um momento",
+      "Ela acaba"
+     ],
+     "answer": 1,
+     "why": "Desde a 42.1, veículos e explosões abrem a fumaça, que volta a fechar se ainda estiver ativa."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-throwables-utility"
+     },
+     {
+      "id": "pw-granadas"
+     },
+     {
+      "id": "n1713"
+     },
+     {
+      "id": "n10179"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  },
+  {
+   "id": "aula/zona-segura",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Ler a zona e sair na hora",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Calcular quando sair com os tempos oficiais de cada fase.",
+   "keywords": [
+    "zona",
+    "segura",
+    "sobrevivência",
+    "leitura",
+    "tempo",
+    "sair",
+    "fase"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "guia/zona-azul",
+     "guia/zonas-especiais"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Cada fase tem dois tempos: a espera, com a zona parada, e o fechamento, com ela andando. Quem sai na espera escolhe o caminho. Quem sai no fechamento aceita o que sobrar."
+    },
+    {
+     "t": "steps",
+     "title": "A decisão a cada círculo novo",
+     "items": [
+      "Você está dentro? Melhore a posição sem pressa.",
+      "Está fora? Meça a distância até a borda pela grade do mapa.",
+      "Estime o tempo do trajeto com folga para uma troca de tiros.",
+      "Marque a cobertura de chegada antes de sair."
+     ]
+    },
+    {
+     "t": "note",
+     "title": "O tempo aperta na fase 2",
+     "text": "Na ranqueada, a primeira espera dura 3 minutos. Da fase 2 à 8, só 1 minuto. Se você ainda está loteando longe quando a fase 2 começa, já está atrasado."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Abra a página Zona azul e veja em que minuto a fase 4 começa a fechar.",
+      "Em três partidas, saia sempre durante a espera.",
+      "Depois de cada morte, anote a fase e se você estava parado ou correndo da zona."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Como o dano da zona azul aumenta hoje?",
+     "options": [
+      "Com a distância até o círculo",
+      "Com o tempo que você fica nela",
+      "É sempre igual"
+     ],
+     "answer": 1,
+     "why": "A regra mudou na 42.1 e vale para todos os modos e mapas."
+    },
+    {
+     "t": "quiz",
+     "q": "Na ranqueada, quanto dura a espera da fase 2?",
+     "options": [
+      "60 segundos",
+      "80 segundos",
+      "3 minutos"
+     ],
+     "answer": 0,
+     "why": "São 60 segundos de espera e 120 de fechamento. Na normal, 80 e 100."
+    }
+   ],
+   "evidence": {
+    "status": "oficial",
+    "sources": [
+     {
+      "id": "n10280"
+     },
+     {
+      "id": "n10179"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Normal e ranqueada",
+    "notes": "Os tempos são oficiais. O método de decisão é do Atlas."
+   }
+  },
+  {
+   "id": "aula/controle-de-recoil",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Controle de recoil",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Do primeiro carregador na parede à rajada que fica no peito.",
+   "keywords": [
+    "recoil",
+    "recuo",
+    "spray",
+    "treino",
+    "parede",
+    "controle",
+    "rajada"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 2,
+    "related": [
+     "guia/recoil",
+     "aula/acessorios"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Segurar o recuo é repetir um gesto: puxar o mouse para baixo na mesma velocidade em que a arma sobe."
+    },
+    {
+     "t": "steps",
+     "title": "Escada de treino",
+     "items": [
+      "50 m, M416 completa: um carregador inteiro na parede. A meta é um grupo do tamanho de um tronco.",
+      "100 m: a mesma coisa, com rajadas de 4 a 6 tiros.",
+      "150 m: só rajadas curtas, esperando a mira voltar.",
+      "Troque a M416 pela Beryl ou pela AKM e recomece dos 50 m."
+     ],
+     "why": "Aumentar a distância só depois de acertar mostra qual parte falhou. Começar difícil mistura todos os erros."
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique, cinco minutos por dia",
+     "items": [
+      "Cinco carregadores a 50 m, começando sempre no peito.",
+      "Olhe a marca: linha para cima pede mais puxada; linha no chão pede menos.",
+      "Só avance de distância com quatro bons grupos em cinco.",
+      "Anote a data e o resultado na página da arma."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Os tiros formam uma linha subindo na parede. O que fazer?",
+     "options": [
+      "Puxar mais para baixo",
+      "Puxar menos",
+      "Trocar de mira"
+     ],
+     "answer": 0,
+     "why": "A arma sobe mais rápido do que você compensa."
+    },
+    {
+     "t": "quiz",
+     "q": "Alvo a 130 m. Como atirar?",
+     "options": [
+      "Carregador inteiro",
+      "Rajadas de 4 a 6 tiros"
+     ],
+     "answer": 1,
+     "why": "Acima de 100 m, a rajada longa sai do controle. Deixe a mira voltar."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-recoil-control"
+     },
+     {
+      "id": "my-training-mode"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": "2026-12-20",
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "As metas são de guias da comunidade."
+   }
+  },
+  {
+   "id": "aula/mira",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Mira: tracking, flick e pre-aim",
+   "subtitle": "Aula de 8 minutos",
+   "summary": "Treinar a posição da mira antes de treinar o reflexo.",
+   "keywords": [
+    "mira",
+    "tracking",
+    "flick",
+    "pre-aim",
+    "treino",
+    "cabeça"
+   ],
+   "data": {
+    "minutes": 8,
+    "level": 2,
+    "related": [
+     "guia/mira",
+     "guia/peek"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Quanto menos a mira precisa andar, mais rápido você acerta. Por isso o treino começa pela posição e só depois vai para a velocidade."
+    },
+    {
+     "t": "steps",
+     "title": "Uma sequência que funciona",
+     "items": [
+      "Pre-aim: ande por um prédio vazio com a mira sempre na altura da cabeça.",
+      "Flick: dois alvos próximos, um tiro em cada, sem pressa. Acerto antes de velocidade.",
+      "Tracking: siga um alvo que se move com a mira no peito, sem atirar, e depois atirando."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Passe por dez portas no Camp Jackal. Conte em quantas a mira já estava na altura certa.",
+      "Use o Aim Lab do modo de treino e guarde o resultado: ele mostra os últimos 10, 50 e 100 registros.",
+      "Em três mortes, veja o replay e anote onde estava a sua mira um segundo antes."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você vai subir uma escada. Onde fica a mira?",
+     "options": [
+      "No primeiro degrau",
+      "Na altura da cabeça acima do último degrau",
+      "No corrimão"
+     ],
+     "answer": 1,
+     "why": "É onde a cabeça de quem espera vai aparecer."
+    },
+    {
+     "t": "quiz",
+     "q": "O que treinar primeiro?",
+     "options": [
+      "Velocidade do flick",
+      "Posição da mira"
+     ],
+     "answer": 1,
+     "why": "Mira bem posicionada transforma o flick em um ajuste curto."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-crosshair-placement"
+     },
+     {
+      "id": "my-settings-sensitivity"
+     },
+     {
+      "id": "n6453"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale",
+    "notes": "O Aim Lab é oficial, da 24.2. A sequência é da comunidade."
+   }
+  },
+  {
+   "id": "aula/movimentacao-e-peek",
+   "type": "lesson",
+   "area": "academia",
+   "title": "Movimentação e peek",
+   "subtitle": "Aula de 7 minutos",
+   "summary": "Abrir ângulos mostrando pouco e atravessar terreno com plano.",
+   "keywords": [
+    "movimentação",
+    "peek",
+    "inclinar",
+    "jiggle",
+    "ângulo",
+    "cobertura"
+   ],
+   "data": {
+    "minutes": 7,
+    "level": 3,
+    "related": [
+     "guia/peek",
+     "guia/movimentacao"
+    ]
+   },
+   "body": [
+    {
+     "t": "p",
+     "text": "Todo peek troca exposição por informação. A pergunta é sempre a mesma: quanto de mim aparece para eu ver o que preciso?"
+    },
+    {
+     "t": "steps",
+     "title": "Abrir uma quina",
+     "items": [
+      "Fique um passo atrás da parede.",
+      "Coloque a mira na altura da cabeça, no ponto em que alguém estaria.",
+      "Incline para o lado da quina: E na direita, Q na esquerda.",
+      "Atirou ou viu? Volte e mude de lugar ou de altura."
+     ]
+    },
+    {
+     "t": "exercise",
+     "title": "Pratique",
+     "items": [
+      "Abra as portas de um prédio inteiro, uma fatia de cada vez.",
+      "Com um amigo no treino, faça dez jiggles sem ser atingido.",
+      "Atravesse 200 m escolhendo cada cobertura antes de sair da anterior."
+     ]
+    },
+    {
+     "t": "quiz",
+     "q": "Você abriu a janela e errou o tiro. E agora?",
+     "options": [
+      "Abrir de novo no mesmo lugar",
+      "Mudar de janela ou de altura"
+     ],
+     "answer": 1,
+     "why": "O inimigo já está com a mira no lugar em que você apareceu."
+    },
+    {
+     "t": "quiz",
+     "q": "Qual destas para bala?",
+     "options": [
+      "Arbusto",
+      "Cerca fina",
+      "Pedra"
+     ],
+     "answer": 2,
+     "why": "As outras duas só escondem."
+    }
+   ],
+   "evidence": {
+    "status": "comunidade",
+    "sources": [
+     {
+      "id": "my-peeking"
+     },
+     {
+      "id": "my-movement-positioning"
+     }
+    ],
+    "consultedAt": "2026-12-31",
+    "sourceUpdatedAt": null,
+    "gameVersion": "44.2",
+    "platform": "PC",
+    "mode": "Battle Royale"
+   }
+  }
+ ]
+}
