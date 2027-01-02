@@ -1,3 +1,4 @@
+import { vehicleStat } from './vehicle'
 import type { AttachmentData, Block, Entry, EvidenceStatus, GuideData, MapData, Rotation, SpotsData, ThrowableData, UpdateData, VehicleData, WeaponData } from './types'
 import { AREAS } from './areas'
 import { flight, shoot, type Aim, type Ballistics, type HitZone } from './ballistics'
@@ -371,9 +372,9 @@ export function answer(k: Knowledge, question: string, detail: Detail, prev?: Co
     },
     veiculo() {
       const l = r.vehicles.map(i => get<VehicleData>(i)!); a.topic = l.map(v => v.title).join(' ou ')
-      const speed = (v: Entry<VehicleData>) => v.data.speedLand ?? v.data.speedWater ?? v.data.speedAir
-      a.lead = l.length === 1 ? l[0].summary : `${l.map(v => `${v.title}: ${speed(v) ?? '?'} km/h e ${v.data.seats} lugares`).join('. ')}.`
-      add({ nature: 'fato', title: 'Ficha oficial', table: { cols: ['', ...l.map(v => v.title)], rows: [['Velocidade', ...l.map(v => speed(v) ? `${speed(v)} km/h` : 'não informada')], ['Vida na ficha', ...l.map(v => v.data.health ? pt(v.data.health) : 'não informada')], ['Lugares', ...l.map(v => String(v.data.seats))], ['Mapas', ...l.map(v => v.data.allMaps ? 'Todos' : v.data.maps.map(m => mapOf(m)?.title ?? m).join(', '))]] }, from: l[0].id })
+      const speed = (v: Entry<VehicleData>) => vehicleStat(v.data, 'speedLand') ?? vehicleStat(v.data, 'speedWater') ?? vehicleStat(v.data, 'speedAir')
+      a.lead = l.length === 1 ? l[0].summary : `${l.map(v => `${v.title}: ${speed(v) ?? 'velocidade não informada'} e ${v.data.seats} lugares`).join('. ')}.`
+      add({ nature: 'fato', title: 'Números de hoje', table: { cols: ['', ...l.map(v => v.title)], rows: [['Velocidade', ...l.map(v => speed(v) ?? 'não informada')], ['Vida', ...l.map(v => vehicleStat(v.data, 'health') ?? 'não informada')], ['Lugares', ...l.map(v => String(v.data.seats))], ['Mapas', ...l.map(v => v.data.allMaps ? 'Todos' : v.data.maps.map(m => mapOf(m)?.title ?? m).join(', '))]] }, from: l[0].id })
       changes(l.map(v => v.id)); l.forEach(v => { use(v.id); page(v) }); a.missing.push('Consumo de combustível: não há fonte que dê para conferir.')
     },
     'melhor-veiculo'() {
@@ -382,8 +383,9 @@ export function answer(k: Knowledge, question: string, detail: Detail, prev?: Co
       if (!l.length) return search()
       l.sort((x, y) => by === 'health' ? (y.data.health ?? 0) - (x.data.health ?? 0) : by === 'seats' ? y.data.seats - x.data.seats || sp(y) - sp(x) : sp(y) - sp(x))
       const w = l[0]; a.topic = `Veículos ${by === 'health' ? 'mais resistentes' : by === 'seats' ? 'com mais lugares' : 'mais rápidos'}${map ? ` em ${map.title}` : ''}`
-      a.lead = `Pela ficha oficial, ${w.title}: ${by === 'health' ? `${pt(w.data.health ?? 0)} de vida` : by === 'seats' ? `${w.data.seats} lugares` : `${sp(w)} km/h`}.`
-      add({ nature: 'fato', title: 'Pelas fichas oficiais', table: { cols: ['Veículo', 'Velocidade', 'Vida', 'Lugares'], rows: l.slice(0, tech ? 12 : 5).map(v => [v.title, `${sp(v)} km/h`, v.data.health ? pt(v.data.health) : 'não informada', String(v.data.seats)]) }, from: w.id })
+      const sk = water ? 'speedWater' : 'speedLand'
+      a.lead = `Pelos números oficiais, ${w.title}: ${by === 'health' ? `${vehicleStat(w.data, 'health')} de vida` : by === 'seats' ? `${w.data.seats} lugares` : vehicleStat(w.data, sk)}.`
+      add({ nature: 'fato', title: 'Fichas e notas oficiais', table: { cols: ['Veículo', 'Velocidade', 'Vida', 'Lugares'], rows: l.slice(0, tech ? 12 : 5).map(v => [v.title, vehicleStat(v.data, sk)!, vehicleStat(v.data, 'health') ?? 'não informada', String(v.data.seats)]) }, from: w.id })
       if (by === 'health') changes(l.slice(0, 3).map(v => v.id))
       quote('guia/combate-veiculos', 'Sob tiro'); link('Abrir Veículos', 'veiculos'); if (map) a.follow = [`Onde achar carro em ${map.title}?`]
     },

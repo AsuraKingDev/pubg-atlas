@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react'
+import { topSpeed, vehicleStat } from '../../../shared/vehicle'
 import type { Entry, VehicleData, WeaponData, WeaponStats } from '../../../shared/types'
 import { areaById } from '../../../shared/areas'
 import { FavButton, PageHead, Pending, ReviewMark, Related } from '../components/ui'
@@ -48,14 +49,14 @@ export function Vehicles() {
   const [map, setMap] = useState(lastMap)
   const rows = useMemo(() => map === 'todos' ? all : all.filter(v => v.data.allMaps || v.data.maps.includes(map)), [all, map])
   const cols = useMemo<Col[]>(() => {
-    const sp = (d: VehicleData) => Math.max(d.speedLand ?? 0, d.speedWater ?? 0, d.speedAir ?? 0)
+    const sp = (d: VehicleData) => d[topSpeed(d)] ?? 0
     return [{ key: 'nome', name: 'Veículo', value: e => e.title }, { key: 'env', name: 'Anda em', value: e => e.data.env },
-      { key: 'speed', name: 'Velocidade máxima', bar: 180, value: e => sp(e.data), show: e => `${sp(e.data)} km/h` },
-      { key: 'health', name: 'Resistência', bar: 2500, value: e => e.data.health, show: e => e.data.health.toLocaleString('pt-BR') },
+      { key: 'speed', name: 'Velocidade máxima', bar: 180, value: e => sp(e.data), show: e => vehicleStat(e.data, topSpeed(e.data)) ?? '' },
+      { key: 'health', name: 'Resistência', bar: 2875, value: e => e.data.health, show: e => vehicleStat(e.data, 'health') ?? '' },
       { key: 'seats', name: 'Lugares', bar: 6, value: e => e.data.seats }]
   }, [])
   return <><PageHead title="Veículos">{areaById('veiculos')!.purpose}</PageHead>
     <Filter value={map} set={v => { lastMap = v; setMap(v) }} options={[['todos', 'Todos os mapas'], ...maps.map(m => [m.data.slug, m.title] as [string, string])]} />
-    <p className="legenda">Os mapas de cada veículo seguem a data da ficha oficial e podem ter mudado desde então.</p>
+    <p className="legenda">Números refeitos com as notas oficiais até a 44.2. “Cerca de” é conta do Atlas; “mais de” quer dizer que a nota aumentou sem publicar o valor.</p>
     <Table rows={rows} cols={cols} start="nome" /><Related title="Onde procurar no mapa" ids={['erangel', 'miramar', 'taego', 'rondo', 'vikendi', 'deston'].map(m => 'carros/' + m)} /><Pending area={areaById('veiculos')!} /></>
 }

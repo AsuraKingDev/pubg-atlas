@@ -99,8 +99,10 @@ export class ContentDb {
     const latest = updates[0]?.data.releasedAt
     return rows.map(r => {
       const e: Entry = { ...JSON.parse(r.json), review: [] }
-      const sheet = e.evidence.sourceUpdatedAt
-      if (!sheet || e.type === 'update') return e
+      const own = e.evidence.sourceUpdatedAt, done = e.evidence.reviewed?.at
+      if (!own || e.type === 'update') return e
+      // Uma conferência registrada vale como data da ficha, até a próxima atualização que a afete.
+      const sheet = done && done > own ? done : own
       for (const u of updates) if (u.data.affects.includes(e.id) && u.data.releasedAt > sheet)
         e.review.push(`A atualização ${u.data.version} é posterior à ficha. ${u.data.affectsWhy[e.id] ?? ''}`.trim())
       if (latest) {

@@ -30,10 +30,12 @@ export function EvidencePanel({ e }: { e: Entry }) {
       <dl>
         <dt>Consultado em</dt><dd>{fmtDay(v.consultedAt)}</dd>
         <dt>Ficha na fonte</dt><dd>{v.sourceUpdatedAt ? fmtDay(v.sourceUpdatedAt) : 'Sem data informada'}</dd>
+        {v.reviewed && <><dt>Conferida pelo Atlas</dt><dd>{fmtDay(v.reviewed.at)}, na {v.reviewed.version}</dd></>}
         <dt>Versão do jogo</dt><dd>{v.gameVersion ?? 'A fonte não informa'}</dd>
         <dt>Plataforma</dt><dd>{v.platform}</dd>
         <dt>Modo</dt><dd>{v.mode}</dd>
       </dl>
+      {v.reviewed && <p className="obs">{v.reviewed.text}</p>}
       {v.notes && <p className="obs">{v.notes}</p>}
     </section>
   )

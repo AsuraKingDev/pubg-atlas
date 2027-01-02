@@ -1,5 +1,22 @@
 # Mudanças
 
+## 1.1.1 (1º de janeiro de 2027): revisão das 59 fichas marcadas
+
+- As 59 fichas que pediam revisão foram conferidas com as notas oficiais de 2023 a 2026 e com fontes da comunidade que acompanham a 44.2. Cada uma mostra a data, a versão e o que foi conferido.
+- Veículos: a vida agora é a de hoje, refeita com as notas 42.3 e 44.1. Cada número diz se é conta do Atlas ("cerca de") ou um mínimo ("mais de").
+- Corrigido: o Pillar Security Car corre cerca de 162 km/h, não 180. A 34.1 tirou 10%, e o site oficial nunca mudou a ficha.
+- Corrigido: o Atlas estimava 2.875 de vida para o BRDM-2 sem contar o corte da 36.2. Agora diz que o valor atual não foi publicado.
+- Corrigido: o bote inflável chega a cerca de 60 km/h, não 50, e o motorista também pode atirar com pistola.
+- Armas: dano conferido em duas bases da 44.2, tabela de dano por distância da MP9 e lista do que mudou em cada uma.
+- Carros no mapa: os pontos continuam valendo depois da 43.2, que mudou só tipos e quantidades.
+- Fama de loot: entraram Pochinki e Yasnaya Polyana em Erangel.
+- Controles: entraram M, U, Y, R, F, B e o chute.
+
+### Limites conhecidos
+
+- Em 23 das 59 fichas ainda há um ponto em aberto, quase sempre um número que a KRAFTON mudou sem publicar. A lista está em Atualizações.
+- Nada foi testado dentro do jogo.
+
 ## 1.1.0 (1º de janeiro de 2027): atualização pelo próprio Atlas
 
 - Botão para atualizar: o Atlas procura a versão nova no GitHub, baixa, instala e abre de novo com os seus dados no lugar.

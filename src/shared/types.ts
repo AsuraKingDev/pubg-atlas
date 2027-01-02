@@ -21,6 +21,8 @@ export interface Evidence {
   platform: string
   mode: string
   notes?: string
+  /** Conferência do Atlas depois da data da ficha. `open` é o que nenhuma fonte publica. */
+  reviewed?: { at: string; version: string; text: string; open?: string }
 }
 export type Block =
   | { t: 'p'; text: string }
@@ -49,7 +51,10 @@ export interface VehicleData {
   env: string; seats: number; health: number | null
   speedLand: number | null; speedWater: number | null; speedAir: number | null
   maps: string[]; allMaps: boolean
+  /** Números que mudaram depois da ficha. conta: calculado pelo Atlas; mais: é maior que isto; oficial: nota posterior; incerto: só se conhece o antigo. */
+  now?: Partial<Record<VehicleStat, { sheet: number; q: 'conta' | 'mais' | 'oficial' | 'incerto'; why: string }>>
 }
+export type VehicleStat = 'health' | 'speedLand' | 'speedWater' | 'speedAir'
 export interface MapData {
   slug: string; apiName: string; extentCm: number
   pins: { x: number; y: number; name: string; approx?: boolean }[]

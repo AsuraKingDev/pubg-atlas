@@ -1,6 +1,6 @@
 {
  "id": "armas",
- "version": 1,
+ "version": 2,
  "entries": [
   {
    "id": "arma/m16a4",
@@ -956,7 +956,7 @@
      "damage": 49,
      "dps": 39,
      "rateOfFire": 33,
-     "velocity": 67,
+     "velocity": 70,
      "stability": 19,
      "range": 71
     },
@@ -968,12 +968,30 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "42.1: cerca de 10% menos recuo horizontal, menos desvio para a esquerda e bala de 840 para 870 m/s."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -981,7 +999,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Índice de velocidade refeito de 67 para 70 com os 870 m/s da 42.1, na mesma escala da ficha. Dano de 49 conferido em duas bases da 44.2.",
+     "open": "Falta o novo índice de estabilidade: o recuo horizontal caiu cerca de 10%, e a ficha ainda mostra o antigo."
+    }
    }
   },
   {
@@ -1196,12 +1220,34 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "30.1: passou a usar 9 mm e ficou com 5% menos recuo horizontal e 7% menos vertical.",
+      "38.1: precisão sem mirar cerca de 57% menor, desfazendo o ganho da 33.1."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7424"
+     },
+     {
+      "id": "n9273"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1209,7 +1255,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 40 bate com duas bases independentes da 44.2. A cadência, de 750 tiros por minuto, também."
+    }
    }
   },
   {
@@ -1306,12 +1357,34 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "30.1: 10% menos recuo horizontal e 15% menos vertical.",
+      "38.1: precisão sem mirar cerca de 57% menor, desfazendo o ganho da 33.1."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7424"
+     },
+     {
+      "id": "n9273"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1319,7 +1392,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 26 bate com duas bases independentes da 44.2. A cadência, de 1.250 tiros por minuto, também."
+    }
    }
   },
   {
@@ -1471,12 +1549,69 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "table",
+     "title": "Dano por distância na 44.2",
+     "cols": [
+      "Distância",
+      "Dano base",
+      "No peito, sem colete"
+     ],
+     "rows": [
+      [
+       "0 m",
+       "31",
+       "35,8"
+      ],
+      [
+       "25 m",
+       "28,6",
+       "33"
+      ],
+      [
+       "50 m",
+       "25,3",
+       "29,2"
+      ],
+      [
+       "100 m",
+       "21,1",
+       "24,4"
+      ],
+      [
+       "120 m",
+       "20,2",
+       "23,3"
+      ]
+     ],
+     "status": "comunidade",
+     "note": "Medido em partidas pelo pubgstatistics.com. Acima de 120 m não há medição."
+    },
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "30.1: menos dano de longe, sobretudo depois de 50 m, e movimento um pouco mais rápido.",
+      "38.1: precisão sem mirar cerca de 57% menor, desfazendo o ganho da 33.1."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "ps-mp9"
+     },
+     {
+      "id": "n7424"
+     },
+     {
+      "id": "n9273"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1484,7 +1619,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Dano de 31 e cadência de 1.000 batem com a medição da 44.2. O índice de alcance é anterior à 30.1, que reduziu o dano das submetralhadoras de longe: use a tabela por distância."
+    }
    }
   },
   {
@@ -1526,12 +1666,34 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "32.1: retícula maior e munição 5,7 mm mais pesada.",
+      "38.1: precisão sem mirar cerca de 28% menor."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7810"
+     },
+     {
+      "id": "n9273"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1539,7 +1701,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 35 bate com duas bases independentes da 44.2. A cadência, de 1.000 tiros por minuto, também."
+    }
    }
   },
   {
@@ -1813,12 +1980,30 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "Desde a 36.1, no chão só em Karakin."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n8725"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1826,7 +2011,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 66 bate com duas bases da 44.2: 65,6 medido a 120 m."
+    }
    }
   },
   {
@@ -1983,12 +2173,34 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "28.1: bagos 13% mais espalhados e bomba mais lenta.",
+      "34.1: bagos 10% menos espalhados e bomba de 0,61 para 0,55 s."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7038"
+     },
+     {
+      "id": "n8170"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1996,7 +2208,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 26 por bago bate com duas bases independentes da 44.2."
+    }
    }
   },
   {
@@ -2039,12 +2256,38 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nela",
+     "items": [
+      "28.1: bagos 14% mais espalhados.",
+      "34.1: bagos 12% menos espalhados.",
+      "42.2: saiu das salas secretas de Taego."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7038"
+     },
+     {
+      "id": "n8170"
+     },
+     {
+      "id": "n10459"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2052,7 +2295,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 26 por bago bate com duas bases independentes da 44.2."
+    }
    }
   },
   {
@@ -2153,12 +2401,30 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "Desde a 36.1, no chão de todos os mapas."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n8725"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2166,7 +2432,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 21 por bago bate com duas bases independentes da 44.2.",
+     "open": "Falta saber quantos bagos saem por tiro: uma base diz 9 e a outra mediu 8."
+    }
    }
   },
   {
@@ -2262,12 +2534,30 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "A 33.1 tirou esta arma do chão de Sanhok, na partida normal."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7988"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2275,7 +2565,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 23 bate com duas bases independentes da 44.2. A cadência, de 1.000 tiros por minuto, também."
+    }
    }
   },
   {
@@ -2321,6 +2616,12 @@
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2328,7 +2629,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 34 bate com duas bases independentes da 44.2."
+    }
    }
   },
   {
@@ -2368,12 +2674,30 @@
      "stock": 1
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "A 33.1 tirou esta arma do chão de Sanhok, na partida normal."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7988"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2381,7 +2705,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 22 bate com duas bases independentes da 44.2. A cadência, de 850 tiros por minuto, também."
+    }
    }
   },
   {
@@ -2421,12 +2750,30 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "A 27.2 tirou esta arma do chão de Rondo."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n6996"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2434,7 +2781,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 62 bate com duas bases independentes da 44.2."
+    }
    }
   },
   {
@@ -2474,12 +2826,30 @@
      "stock": 0
     }
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Onde encontrar",
+     "items": [
+      "A 33.1 tirou esta arma do chão de Sanhok, na partida normal."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "pw-dano"
+     },
+     {
+      "id": "ps-armas"
+     },
+     {
+      "id": "n7988"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2487,7 +2857,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto."
+    "notes": "O site oficial publica estes números como índices de 0 a 100. Eles servem para comparar armas entre si; não são metros, segundos nem disparos por minuto.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "O dano de 64 bate com duas bases independentes da 44.2."
+    }
    }
   },
   {
@@ -2517,12 +2892,39 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Execução",
+     "items": [
+      "41.2: dá para executar inimigo derrubado com ela. A animação não pode ser cancelada; só para se você morrer ou for deslocado.",
+      "44.2: basta tê-la no espaço de corpo a corpo, mesmo com outra arma na mão, e a execução ficou cerca de 20% mais curta."
+     ],
+     "status": "oficial"
+    },
+    {
+     "t": "list",
+     "title": "Em Vikendi",
+     "items": [
+      "A 40.2 trocou as portas que abriam com pé de cabra por portas comuns."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-41-2"
+     },
+     {
+      "id": "patch-44-2"
+     },
+     {
+      "id": "n9809"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2530,7 +2932,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Regras da execução conferidas nas notas 41.2 e 44.2. O site oficial não publica números para armas brancas."
+    }
    }
   },
   {
@@ -2558,12 +2965,28 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Execução",
+     "items": [
+      "41.2: dá para executar inimigo derrubado com ela. A animação não pode ser cancelada; só para se você morrer ou for deslocado.",
+      "44.2: basta tê-la no espaço de corpo a corpo, mesmo com outra arma na mão, e a execução ficou cerca de 20% mais curta."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-41-2"
+     },
+     {
+      "id": "patch-44-2"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2571,7 +2994,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Regras da execução conferidas nas notas 41.2 e 44.2. O site oficial não publica números para armas brancas."
+    }
    }
   },
   {
@@ -2599,12 +3027,28 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Execução",
+     "items": [
+      "41.2: dá para executar inimigo derrubado com ela. A animação não pode ser cancelada; só para se você morrer ou for deslocado.",
+      "44.2: basta tê-la no espaço de corpo a corpo, mesmo com outra arma na mão, e a execução ficou cerca de 20% mais curta."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-41-2"
+     },
+     {
+      "id": "patch-44-2"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2612,7 +3056,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Regras da execução conferidas nas notas 41.2 e 44.2. O site oficial não publica números para armas brancas."
+    }
    }
   },
   {
@@ -2640,12 +3089,28 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Execução",
+     "items": [
+      "41.2: dá para executar inimigo derrubado com ela. A animação não pode ser cancelada; só para se você morrer ou for deslocado.",
+      "44.2: basta tê-la no espaço de corpo a corpo, mesmo com outra arma na mão, e a execução ficou cerca de 20% mais curta."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "patch-41-2"
+     },
+     {
+      "id": "patch-44-2"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2653,7 +3118,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Regras da execução conferidas nas notas 41.2 e 44.2. O site oficial não publica números para armas brancas."
+    }
    }
   },
   {
@@ -2688,6 +3158,16 @@
      "items": [
       "Tem um movimento de execução exclusivo desde a 44.2."
      ]
+    },
+    {
+     "t": "list",
+     "title": "Para que serve",
+     "items": [
+      "Cava o terreno nos mapas com chão destrutível. Desde a 41.1 cava mais fundo por golpe.",
+      "Entrou em Rondo (29.1), Taego (35.2), Miramar (38.1) e Erangel (41.1). Saiu de Sanhok na 42.1.",
+      "44.2: ganhou execução própria contra inimigo derrubado."
+     ],
+     "status": "oficial"
     }
    ],
    "evidence": {
@@ -2698,6 +3178,21 @@
      },
      {
       "id": "patch-44-2"
+     },
+     {
+      "id": "n7172"
+     },
+     {
+      "id": "n8616"
+     },
+     {
+      "id": "n9273"
+     },
+     {
+      "id": "n9926"
+     },
+     {
+      "id": "n10179"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2705,7 +3200,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Mapas e execução conferidos nas notas 29.1 a 44.2. O site oficial não publica números para armas brancas."
+    }
    }
   },
   {
@@ -2889,12 +3389,24 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nele",
+     "items": [
+      "42.2: pode aparecer nas salas secretas de Taego."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "n10459"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -2902,7 +3414,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Continua no jogo na 44.2. Nenhuma nota desde a ficha mudou o funcionamento; o site oficial não publica números."
+    }
    }
   },
   {
@@ -2993,12 +3510,36 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nele",
+     "items": [
+      "24.1: passou a aparecer em todos os mapas.",
+      "42.1: a explosão abre a fumaça por um tempo.",
+      "42.2: pode aparecer nas salas secretas de Taego.",
+      "43.1: dá para montar direto do chão, segurando H, e recolher com H."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "n6359"
+     },
+     {
+      "id": "n10179"
+     },
+     {
+      "id": "n10459"
+     },
+     {
+      "id": "n11057"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -3006,7 +3547,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Continua no jogo na 44.2, e as mudanças desde a ficha estão listadas."
+    }
    }
   },
   {
@@ -3030,12 +3576,32 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "O que mudou nele",
+     "items": [
+      "24.1: passou a aparecer em todos os mapas.",
+      "29.1: sacar ganhou animação, então atira menos de surpresa.",
+      "38.1: com ele na mão não dá para correr, pular nem escalar. Quem está em veículo leva 20% menos dano, e o som de armar a mira vai mais longe."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "n6359"
+     },
+     {
+      "id": "n7172"
+     },
+     {
+      "id": "n9273"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -3043,7 +3609,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Continua no jogo na 44.2, e as mudanças desde a ficha estão listadas."
+    }
    }
   },
   {
@@ -3068,12 +3639,32 @@
     "stats": null,
     "slots": null
    },
-   "body": [],
+   "body": [
+    {
+     "t": "list",
+     "title": "Como funciona",
+     "items": [
+      "Até 3 usos. Atrapalha o movimento e a visão de quem é atingido.",
+      "35.1: aparece no chão de todos os mapas e entrou na ranqueada. O tiro ficou mais rápido e o alcance, menor.",
+      "42.2: pode aparecer nas salas secretas de Taego."
+     ],
+     "status": "oficial"
+    }
+   ],
    "evidence": {
     "status": "oficial",
     "sources": [
      {
       "id": "pubg-weapons"
+     },
+     {
+      "id": "n6939"
+     },
+     {
+      "id": "n8476"
+     },
+     {
+      "id": "n10459"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -3081,7 +3672,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O site oficial lista este item sem publicar números."
+    "notes": "O site oficial lista este item sem publicar números.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Continua no jogo na 44.2, com as regras das notas 27.1 e 35.1."
+    }
    }
   },
   {

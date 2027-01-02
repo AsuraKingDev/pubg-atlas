@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Check } from 'lucide-react'
-import type { AttachmentData, Entry, MapData, SpotsData, UpdateData, VehicleData, WeaponData } from '../../../shared/types'
+import type { AttachmentData, Entry, MapData, SpotsData, UpdateData, VehicleData, VehicleStat, WeaponData } from '../../../shared/types'
 import { currentRotation } from '../../../shared/rotation'
 import { Blocks, EvidencePanel, FavButton, Note, Related } from '../components/ui'
 import { MapViewer, type Mark } from '../components/MapViewer'
@@ -10,6 +10,7 @@ import { want } from '../lib/items'
 import { useStore } from '../lib/store'
 import { entryPath, go } from '../lib/router'
 import { fmtDay, km } from '../lib/format'
+import { vehicleStat } from '../../../shared/vehicle'
 import { STATS } from './Tables'
 import { AttachmentView, SLOTS, ThrowableView } from './Gear'
 import { ZoneView } from './Basics'
@@ -34,15 +35,13 @@ function Weapon({ e }: { e: Entry<WeaponData> }) {
 function Vehicle({ e }: { e: Entry<VehicleData> }) {
   const { byId, list } = useStore(); const d = e.data
   const maps = d.allMaps ? [] : d.maps.map(m => byId.get('mapa/' + m)!).filter(Boolean)
-  const top = Math.max(...list('vehicle').map(v => v.data.speedLand ?? 0))
+  const best = (k: VehicleStat) => Math.max(...(list('vehicle') as Entry<VehicleData>[]).map(v => v.data[k] ?? 0)), top = best('speedLand'), tough = best('health')
   const rows: [string, string, number][] = []
-  if (d.speedLand) rows.push(['Velocidade em terra', `${d.speedLand} km/h`, d.speedLand / top])
-  if (d.speedWater) rows.push(['Velocidade na água', `${d.speedWater} km/h`, d.speedWater / top])
-  if (d.speedAir) rows.push(['Velocidade no ar', `${d.speedAir} km/h`, d.speedAir / top])
-  if (d.health) rows.push(['Resistência', d.health.toLocaleString('pt-BR'), d.health / 2500])
+  for (const [k, name, max] of [['speedLand', 'Velocidade em terra', top], ['speedWater', 'Velocidade na água', top], ['speedAir', 'Velocidade no ar', top], ['health', 'Resistência', tough]] as const) if (d[k]) rows.push([name, vehicleStat(d, k)!, d[k]! / max])
+  const why = [...new Set(Object.values(d.now ?? {}).map(n => n.why))]
   rows.push(['Lugares', String(d.seats), d.seats / 6])
-  return <><section className="indices largo"><h2>Ficha oficial</h2>{rows.map(([n, v, f]) => <div key={n}><span>{n}</span><div className="regua"><i style={{ width: f * 100 + '%' }} /></div><b>{v}</b></div>)}
-    <p className="legenda">As barras comparam com o maior valor entre os veículos. {d.health === null && 'A fonte não informa resistência para este.'}</p></section>
+  return <><section className="indices largo"><h2>{why.length ? 'Números de hoje' : 'Ficha oficial'}</h2>{rows.map(([n, v, f]) => <div key={n}><span>{n}</span><div className="regua"><i style={{ width: f * 100 + '%' }} /></div><b>{v}</b></div>)}
+    <p className="legenda">As barras comparam com o maior valor entre os veículos. {d.health === null && 'A fonte não informa resistência para este.'}</p>{why.length > 0 && <ul className="contas">{why.map(w => <li key={w}>{w}</li>)}</ul>}</section>
     <section><h2>Onde aparece</h2>{d.allMaps ? <p>Em todos os mapas, segundo a ficha oficial.</p> : <p className="onde">{maps.map(m => <button key={m.id} className="chip" onClick={() => go(entryPath(m))}>{m.title}</button>)}</p>}</section></>
 }
 function MapView({ e }: { e: Entry<MapData> }) {
@@ -97,6 +96,7 @@ export function EntryPage({ id }: { id: string }) {
   return <article className={'entrada t-' + e.type + (e.data.kit || e.data.tool ? ' t-kit' : '')}>
     <header className="cabeca"><div><h1>{e.title}</h1><p>{e.subtitle}. {e.summary}</p></div><div className="guardar"><FavButton id={id} label /><Collect item={{ t: 'ficha', id }} name={e.title} /></div></header>
     {e.review.length > 0 && <div className="aviso"><b>Esta ficha pede revisão.</b> {e.review.join(' ')}</div>}
+    {!e.review.length && e.evidence.reviewed?.open && <div className="aviso neutro"><b>Conferida na {e.evidence.reviewed.version}, com um ponto em aberto.</b> {e.evidence.reviewed.open}</div>}
     {news && <div className="aviso"><b>Pode ter mudado.</b> A nota da {news.join(' e da ')} cita este item, e a base ainda não a tem. <button className="link" onClick={() => go('atualizacoes')}>Ver em Atualizações</button></div>}
     <div className="colunas"><div className="corpo">
       {e.type === 'weapon' && <><Weapon e={e} /><WeaponDamage e={e} /></>}{e.data.tool && <ToolView tool={e.data.tool} sim={e.data.sim} />}{e.type === 'vehicle' && <Vehicle e={e} />}{e.type === 'map' && <MapView e={e} />}{e.type === 'spots' && <Spots e={e} />}{e.type === 'drill' && <DrillView e={e} />}

@@ -28,6 +28,7 @@ export function validatePack(p: any, knownSources: Set<string>): string[] {
     if (!v.sources?.length) err.push(`${at}: sem fonte`)
     for (const s of v.sources ?? []) if (!sources.has(s.id)) err.push(`${at}: fonte desconhecida "${s.id}"`)
     if (!DATE.test(v.consultedAt)) err.push(`${at}: data de consulta inválida`)
+    if (v.reviewed && (!DATE.test(v.reviewed.at) || !v.reviewed.version || !v.reviewed.text)) err.push(`${at}: conferência incompleta`)
     if (v.sourceUpdatedAt && !DATE.test(v.sourceUpdatedAt)) err.push(`${at}: data da ficha inválida`)
   }
   return err

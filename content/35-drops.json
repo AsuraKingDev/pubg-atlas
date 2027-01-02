@@ -1,6 +1,6 @@
 {
  "id": "drops",
- "version": 1,
+ "version": 2,
  "sources": [
   {
    "id": "paraquedas",
@@ -43,12 +43,6 @@
    "title": "Patch Notes: Update 26.1",
    "publisher": "KRAFTON / pubg.com",
    "url": "https://pubg.com/en/news/6717"
-  },
-  {
-   "id": "patch-41-2",
-   "title": "Patch Notes: Update 41.2",
-   "publisher": "KRAFTON / pubg.com",
-   "url": "https://pubg.com/en/news/10080"
   },
   {
    "id": "patch-38-2",
@@ -1377,7 +1371,7 @@
    "type": "spots",
    "area": "drops",
    "title": "Fama de loot em Erangel",
-   "subtitle": "6 locais",
+   "subtitle": "8 locais",
    "summary": "Locais que guias e jogadores apontam como ricos, com o risco de cada um.",
    "keywords": [
     "loot",
@@ -1398,7 +1392,9 @@
     "Novorepnoye",
     "Georgopol",
     "Quarry",
-    "Mylta"
+    "Mylta",
+    "Pochinki",
+    "Yasnaya Polyana"
    ],
    "data": {
     "map": "erangel",
@@ -1408,37 +1404,49 @@
       "x": 0.5495,
       "y": 0.8059,
       "name": "Sosnovka Military Base",
-      "note": "Risco alto. Armas e coletes raros, mas difícil de sair da ilha."
+      "note": "Risco alto. Boa variedade de armas, longe do centro e só duas pontes para sair."
      },
      {
       "x": 0.5134,
       "y": 0.4078,
       "name": "School",
-      "note": "Risco alto. Boa chance de equipamento e briga imediata."
+      "note": "Risco alto. Briga imediata quando está perto da rota."
      },
      {
       "x": 0.7503,
       "y": 0.7473,
       "name": "Novorepnoye",
-      "note": "Risco alto. Muitos prédios, contêineres, carros e barcos."
+      "note": "Risco alto. Muitos prédios, contêineres, carros e barcos. Só em guia de 2022; não achamos confirmação recente."
      },
      {
       "x": 0.2259,
       "y": 0.3114,
       "name": "Georgopol",
-      "note": "Risco médio a alto. Citada por profissionais em 2018 pelo loot e pela quantidade de prédios. Reformada em 2023."
+      "note": "Risco médio. Cidade grande, com muitos prédios e cobertura. Reformada em 2023."
      },
      {
       "x": 0.2131,
       "y": 0.663,
       "name": "Quarry",
-      "note": "Risco médio. Chance razoável de itens raros em prédios isolados."
+      "note": "Risco médio. Chance razoável de itens raros em prédios isolados. Só em guia de 2022; não achamos confirmação recente."
      },
      {
       "x": 0.7527,
       "y": 0.5733,
       "name": "Mylta",
-      "note": "Citada como tranquila e suficiente para um squad. Reformada em 2023."
+      "note": "Mais tranquila, com a usina ao lado. Reformada em 2023."
+     },
+     {
+      "x": 0.4438,
+      "y": 0.4951,
+      "name": "Pochinki",
+      "note": "Risco muito alto. Muito loot perto do centro, e quase todo squad conhece."
+     },
+     {
+      "x": 0.6593,
+      "y": 0.2888,
+      "name": "Yasnaya Polyana",
+      "note": "Risco médio. Cidade grande, com poucos veículos para sair."
      }
     ]
    },
@@ -1454,6 +1462,9 @@
      },
      {
       "id": "patch-26-1"
+     },
+     {
+      "id": "my-landing"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1461,7 +1472,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "Opinião de guias antigos, não medição. O loot do jogo mudou várias vezes desde então."
+    "notes": "Opinião de guias e da comunidade, não medição. A KRAFTON não publica ranking de loot por cidade.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Base militar, School, Georgopol e Mylta seguem recomendadas em guia conferido na 43.2. Entraram Pochinki e Yasnaya Polyana.",
+     "open": "Novorepnoye e Quarry não aparecem em nenhum guia recente que encontramos."
+    }
    }
   },
   {
@@ -1499,7 +1516,7 @@
       "x": 0.5855,
       "y": 0.6551,
       "name": "Los Leones",
-      "note": "Muito loot e muita gente. O tamanho permite evitar briga cedo."
+      "note": "Maior cidade do mapa. O tamanho permite evitar briga cedo."
      },
      {
       "x": 0.2112,
@@ -1517,13 +1534,13 @@
       "x": 0.5269,
       "y": 0.2558,
       "name": "Water Treatment",
-      "note": "Muito loot no meio dos canos, com pouca cobertura."
+      "note": "A 25.1 refez o lugar e pôs prédios ricos em loot."
      },
      {
       "x": 0.4548,
       "y": 0.5281,
       "name": "Pecado",
-      "note": "Briga garantida. Serve mais para treinar combate do que para lootear."
+      "note": "Briga garantida, com loot bom no cassino e na arena."
      }
     ]
    },
@@ -1533,6 +1550,12 @@
     "sources": [
      {
       "id": "gr-miramar"
+     },
+     {
+      "id": "my-landing"
+     },
+     {
+      "id": "n6548"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1540,7 +1563,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "Opinião de guias antigos, não medição. O loot do jogo mudou várias vezes desde então."
+    "notes": "Opinião de guias e da comunidade, não medição. A KRAFTON não publica ranking de loot por cidade.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Pecado, Hacienda, Los Leones e El Pozo seguem recomendados em guia conferido na 43.2. Water Treatment foi confirmado pela nota oficial da 25.1."
+    }
    }
   },
   {

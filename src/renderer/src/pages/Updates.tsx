@@ -36,6 +36,7 @@ export function Updates() {
   const { list, byId, sources } = useStore(), [kind, setKind] = useState('')
   const ups = list('update') as Entry<UpdateData>[], all = [...byId.values()]
   const stale = all.filter(e => e.review.length), changed = stale.filter(e => e.review.some(r => r.startsWith('A atualização'))), old = stale.filter(e => !changed.includes(e))
+  const checked = all.filter(e => e.evidence.reviewed && !e.review.length), gaps = checked.filter(e => e.evidence.reviewed!.open)
   const group = (l: Entry[]) => <ul className="revisoes">{l.map(e => <li key={e.id}><button className="link" onClick={() => go(entryPath(e))}>{e.title}</button><span>{e.evidence.sourceUpdatedAt && `Ficha de ${fmtDay(e.evidence.sourceUpdatedAt)}`}</span></li>)}</ul>
   const part = (u: Entry) => (u.body as Block[]).find((b): b is Extract<Block, { items: string[] }> => 'items' in b && b.title === kind)
   const shown = kind ? ups.filter(u => part(u)) : ups
@@ -49,6 +50,8 @@ export function Updates() {
     <section className="lista-up">{shown.map(u => <article key={u.id}><button onClick={() => go(entryPath(u))}><b>{u.title}</b><small>{fmtDay(u.data.releasedAt)}</small></button>{kind ? <ul>{part(u)!.items.map(x => <li key={x}>{x}</li>)}</ul> : <p>{u.summary}</p>}</article>)}</section>
     <h2 className="sub">Conteúdo que pede revisão</h2><p className="legenda">Uma atualização posterior mexeu no assunto destas fichas. O aviso aparece também dentro de cada uma.</p>{changed.length ? group(changed) : <p className="vazio">Nenhuma.</p>}
     <h2 className="sub">Fichas com mais de dois anos</h2><p className="legenda">Os números podem continuar certos, mas a fonte não os revisa há mais de 24 meses.</p>{old.length ? group(old) : <p className="vazio">Nenhuma.</p>}
+    {checked.length > 0 && <><h2 className="sub">Conferidas pelo Atlas</h2><p className="legenda">{plural(checked.length, 'ficha antiga foi conferida', 'fichas antigas foram conferidas')} com notas oficiais e outras fontes. {gaps.length > 0 && `Em ${gaps.length} delas ainda há um ponto em aberto, porque nenhuma fonte que achamos responde:`}</p>
+      <ul className="revisoes lacunas">{gaps.map(e => <li key={e.id}><button className="link" onClick={() => go(entryPath(e))}>{e.title}</button><span>{e.evidence.reviewed!.open}</span></li>)}</ul></>}
     <h2 className="sub">De onde vêm as informações</h2><p className="legenda">São {all.length} fichas. A consulta mais antiga a uma fonte foi em {fmtDay(oldest)}.</p>
     <section className="indices largo procedencia">{counts.map(({ s, n }) => <div key={s}><span>{STATUS[s]}</span><div className="regua"><i style={{ width: n / top * 100 + '%' }} /></div><b>{n}</b></div>)}</section>
     <details className="lista-fontes"><summary>Ver as {uses.size} fontes</summary><ul>{[...uses].sort((a, b) => b[1] - a[1]).map(([id, n]) => { const f = sources.get(id); return f && <li key={id}><button className="link" onClick={() => window.atlas.openSource(f.url)}>{f.title}</button><small>{f.publisher}, {plural(n, 'ficha', 'fichas')}</small></li> })}</ul></details>

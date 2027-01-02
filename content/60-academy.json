@@ -1,6 +1,6 @@
 {
  "id": "academia",
- "version": 2,
+ "version": 3,
  "entries": [
   {
    "id": "aula/como-funciona-uma-partida",
@@ -447,15 +447,15 @@
    "body": [
     {
      "t": "p",
-     "text": "A ficha oficial traz três números que decidem a escolha: velocidade máxima, resistência e lugares."
+     "text": "Três números decidem a escolha: velocidade máxima, resistência e lugares."
     },
     {
      "t": "list",
-     "title": "Extremos nas fichas oficiais",
+     "title": "Extremos na 44.2",
      "items": [
-      "Mais rápido: Pillar Security Car, 180 km/h, em Deston.",
-      "Mais resistentes: BRDM-2, Van e Food Truck, com 2.500 de resistência.",
-      "Frágeis: motos, com 500."
+      "Mais rápido: Pillar Security Car, cerca de 162 km/h, em Deston. Depois, Coupe RB e Mirado, com 150.",
+      "Mais resistentes: Van e Food Truck, com cerca de 2.875 de vida.",
+      "Frágeis: motos, com cerca de 540."
      ]
     },
     {
@@ -489,14 +489,20 @@
     "sources": [
      {
       "id": "pubg-vehicles"
+     },
+     {
+      "id": "patch-44-1"
+     },
+     {
+      "id": "n8170"
      }
     ],
-    "consultedAt": "2026-12-31",
+    "consultedAt": "2027-01-01",
     "sourceUpdatedAt": null,
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "As datas das fichas variam por veículo; confira cada uma."
+    "notes": "Vida e velocidade do Pillar calculadas pelo Atlas com as porcentagens das notas 34.1 e 44.1."
    }
   }
  ],

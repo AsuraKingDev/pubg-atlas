@@ -4,10 +4,38 @@ Nada aqui está decidido. São ideias para pensar se entram ou não no PUBG Atla
 
 Situação de cada ideia: **em análise**, **aprovada**, **descartada** ou **feita**. Tamanho: pequeno, médio ou grande, em comparação com as fases anteriores.
 
+## O caminho em um diagrama
+
+Proposta de ordem, ainda sem aprovação. As setas mostram o que depende do quê.
+
+```mermaid
+flowchart TD
+  A["1.1.1: 59 fichas revisadas<br/>pronta"] --> B
+  subgraph B["Etapa 1: durante a partida"]
+    B1["7 Segunda tela"] --> B2["7b Relógio da zona<br/>7c Hora de sair"] --> B3["7h Avisos por voz"]
+  end
+  B --> C
+  subgraph C["Etapa 2: suas partidas"]
+    C1["4 Importar partidas"] --> C2["5 Rever no mapa"]
+    C1 --> C3["6 Calor dos pousos"]
+    C1 --> C4["13 Evolução por mês"]
+  end
+  C --> D
+  subgraph D["Etapa 3: squad e treino"]
+    D1["9 Compartilhar coleção"] ~~~ D2["10 Quadro tático"] ~~~ D3["11 Revisão espaçada"]
+  end
+  D --> E
+  subgraph E["Etapa 4: mais alcance"]
+    E1["3 Conteúdo sem reinstalar"] ~~~ E2["8 Ver no celular"] ~~~ E3["14 Inglês e espanhol"]
+  end
+```
+
+Sem etapa definida: 12 (falta a fórmula), 15 (é paga) e 16 (falta decidir quem responde).
+
 ## Minhas três primeiras
 
-1. Importar suas partidas (ideia 4): é a que mais muda o aplicativo, porque o treino passa a partir do que você joga.
-2. Modo segunda tela (ideia 7): deixa o Atlas útil durante a partida, e não só antes dela.
+1. Modo segunda tela (ideia 7): deixa o Atlas útil durante a partida, e não só antes dela. Vem primeiro porque quase tudo já está na base.
+2. Importar suas partidas (ideia 4): é a que mais muda o aplicativo, porque o treino passa a partir do que você joga. Precisa antes conferir as regras da API.
 3. Compartilhar coleção ou estratégia (ideia 9): pequena, e serve para o squad inteiro.
 
 ## Aplicativo

@@ -1,3 +1,4 @@
+import { topSpeed, vehicleStat } from '../src/shared/vehicle'
 import { answer, EXAMPLES, type Knowledge } from '../src/shared/assistant'
 import { isOfficial, joinNotes, mentionsIn, missingFrom, noteLines, pendingOf, readSite, readSteam, unreadBy, type CheckResult } from '../src/shared/updates'
 import { AREAS } from '../src/shared/areas'
@@ -5,7 +6,7 @@ import SITE_FALLOFF from './falloff.json'
 import { falloff, flight, shoot, type Aim, type Ballistics } from '../src/shared/ballistics'
 import { atLeastOne, cleanCollection, cleanLoadout, hasItem, MAX_ITEMS, moveItem, newCollection, toggleItem, cleanSample, cleanSquad, loadoutNotes, partsFor, PART_SLOTS, placesFor, squadNotes, swapGun, wilson } from '../src/shared/builds'
 import { nextCircle, options, run, stayOdds, wall } from '../src/shared/zonesim'
-import { mkdtempSync, readFileSync, readdirSync, writeFileSync, cpSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync, cpSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
@@ -45,15 +46,34 @@ describe('conteúdo', () => {
   it('recusa entrada sem fonte', () => {
     const p = JSON.parse(readFileSync('content/10-weapons.json', 'utf8'))
     p.entries[0].evidence.sources = []
-    expect(validatePack(p, new Set(['pubg-weapons', 'patch-44-2']))).toEqual(['arma/m16a4: sem fonte'])
+    expect(validatePack(p, content().sourceIds())).toEqual(['arma/m16a4: sem fonte'])
     expect(validatePack({ id: 'x' }, new Set())).toHaveLength(1)
   })
-  it('marca para revisão o que mudou depois da ficha e fichas antigas', () => {
+  it('nenhuma ficha da base fica sem conferência', () => {
+    const all = ['weapon', 'vehicle', 'spots', 'guide', 'lesson', 'map'].flatMap(t => content().entries(t as any))
+    expect(all.filter(e => e.review.length).map(e => e.id)).toEqual([])
+    expect(all.filter(e => e.evidence.reviewed)).toHaveLength(59)
+  })
+  it('sem conferência, ou com atualização posterior a ela, a ficha volta a pedir revisão', () => {
+    const edit = (file: string, fn: (p: any) => void) => { const p = JSON.parse(readFileSync('content/' + file, 'utf8')); fn(p); mkdirSync(join(dir, 'packs'), { recursive: true }); writeFileSync(join(dir, 'packs', file), JSON.stringify(p)) }
+    edit('10-weapons.json', p => { for (const e of p.entries) if (['arma/pickaxe', 'arma/mp9'].includes(e.id)) delete e.evidence.reviewed })
+    edit('50-updates.json', p => { const u = structuredClone(p.entries[0]); u.id = 'atualizacao/45-1'; u.data.version = '45.1'; u.data.releasedAt = '2027-02-01'; u.data.affects = ['veiculo/uaz']; u.data.affectsWhy = { 'veiculo/uaz': 'Mudou.' }; p.entries.unshift(u) })
     const c = content()
     expect(c.entry('arma/pickaxe')!.review[0]).toContain('44.2')
-    expect(c.entry('arma/crossbow')!.review).toEqual([])
-    expect(c.entry('arma/m416')!.review).toEqual([])
     expect(c.entry('arma/mp9')!.review[0]).toContain('24 meses')
+    expect(c.entry('veiculo/uaz')!.review).toEqual(['A atualização 45.1 é posterior à ficha. Mudou.'])
+    expect(c.entry('veiculo/rony')!.review).toEqual([])
+  })
+  it('veículos: a vida segue as porcentagens da 44.1 e o texto diz o grau de certeza', () => {
+    const c = content(), d = (id: string) => c.entry('veiculo/' + id)!.data
+    expect(['uaz', 'dacia', 'buggy', 'van', 'pico-bus', 'tukshai'].map(i => d(i).health)).toEqual([1320, 1100, 810, 2875, 2070, 1100])
+    expect(vehicleStat(d('uaz'), 'health')).toBe('cerca de 1.320'); expect(vehicleStat(d('uaz'), 'speedLand')).toBe('mais de 107 km/h')
+    expect(vehicleStat(d('pillar'), 'speedLand')).toBe('cerca de 162 km/h'); expect(vehicleStat(d('brdm-2'), 'health')).toBe('2.500 (antigo)')
+    expect(vehicleStat(d('coupe-rb'), 'speedLand')).toBe('150 km/h'); expect(vehicleStat(d('boat'), 'speedLand')).toBeNull(); expect(topSpeed(d('airboat'))).toBe('speedWater')
+  })
+  it('armas conferidas têm o mesmo dano na ficha e na calculadora', () => {
+    const c = content(), guns = c.document('ballistics').guns
+    for (const e of c.entries('weapon')) { const g = guns[e.id]; if (e.evidence.reviewed && e.data.stats && g && g.pellets === 1) expect(g.damage, e.id).toBe(e.data.stats.damage) }
   })
   it('pacote instalado substitui o original e reconstrói o banco', async () => {
     const c = content()
@@ -257,9 +277,9 @@ describe('locais da Fase 3', () => {
     const p = content().entries('spots').filter(s => s.id.startsWith('planadores/')); expect(p).toHaveLength(6)
     for (const s of p) { expect(s.data.points.filter((x: any) => x.tag === 'fixo'), s.id).toHaveLength(2); expect(s.data.points.filter((x: any) => x.level === 2), s.id).toHaveLength(20) }
   })
-  it('carros avisam que a 43.2 veio depois do guia; nenhum ponto é repetido', () => {
+  it('carros dizem que os pontos foram conferidos depois da 43.2; nenhum ponto é repetido', () => {
     const c = content(); for (const s of c.entries('spots').filter(s => /^(carros|postos|barcos|salas|tuneis)/.test(s.id))) {
-      if (s.id.startsWith('carros')) expect(s.review.join(), s.id).toContain('43.2')
+      if (s.id.startsWith('carros')) expect(s.evidence.reviewed!.text, s.id).toContain('43.2')
       expect(new Set(s.data.points.map((p: any) => `${p.x} ${p.y}`)).size, s.id).toBe(s.data.points.length)
       for (const r of s.data.related ?? []) expect(c.entry(r), r).not.toBeNull()
     }

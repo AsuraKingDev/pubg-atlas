@@ -1,6 +1,6 @@
 {
  "id": "fundamentos",
- "version": 1,
+ "version": 2,
  "entries": [
   {
    "id": "guia/zona-azul",
@@ -805,6 +805,18 @@
       [
        "Olhar em volta sem virar",
        "Alt"
+      ],
+      [
+       "Abrir o mapa",
+       "M"
+      ],
+      [
+       "Missões",
+       "U"
+      ],
+      [
+       "Registro da partida",
+       "Y"
       ]
      ]
     },
@@ -855,13 +867,29 @@
       [
        "Usar item do chão",
        "Segurar H"
+      ],
+      [
+       "Recarregar",
+       "R"
+      ],
+      [
+       "Interagir e pegar",
+       "F"
+      ],
+      [
+       "Trocar modo de tiro",
+       "B"
+      ],
+      [
+       "Chutar",
+       "Botão direito, desarmado"
       ]
      ]
     },
     {
      "t": "note",
      "title": "Confira no seu jogo",
-     "text": "A lista oficial de comandos é de 2020; só as funções de H são da 43.1 (2026). Se você mudou alguma tecla, vale a sua configuração."
+     "text": "Conferida com listas de outubro e dezembro de 2026 e com as notas oficiais. M, U e Y são da 42.2; H e o chute, da 43.1. Se você mudou alguma tecla, vale a sua configuração."
     }
    ],
    "evidence": {
@@ -875,6 +903,15 @@
      },
      {
       "id": "n11057"
+     },
+     {
+      "id": "ogc-teclas"
+     },
+     {
+      "id": "dor-teclas"
+     },
+     {
+      "id": "n10459"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -882,7 +919,12 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Todos",
-    "notes": "Lista do suporte oficial, sem revisão desde 2020. O Atlas não conferiu tecla por tecla dentro do jogo."
+    "notes": "A lista do suporte oficial é de 2020. As teclas dela batem com dois guias revisados no fim de 2026. O Atlas não conferiu tecla por tecla dentro do jogo.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "As teclas de 2020 continuam as mesmas em duas listas do fim de 2026. Entraram as que faltavam: M, U, Y, R, F, B e o chute."
+    }
    }
   },
   {

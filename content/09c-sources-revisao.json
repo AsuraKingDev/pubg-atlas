@@ -1,0 +1,72 @@
+{
+ "id": "fontes-revisao-44-2",
+ "version": 1,
+ "sources": [
+  {
+   "id": "ps-armas",
+   "title": "Weapon Data, medições da 44.2",
+   "publisher": "pubgstatistics.com",
+   "url": "https://pubgstatistics.com/weapons"
+  },
+  {
+   "id": "ps-mp9",
+   "title": "MP9: dano por distância na 44.2",
+   "publisher": "pubgstatistics.com",
+   "url": "https://pubgstatistics.com/weapons/mp9"
+  },
+  {
+   "id": "pubgmaps-notas",
+   "title": "Updates & Changelog",
+   "publisher": "PUBGMAPS",
+   "url": "https://pubgmaps.gg/updates"
+  },
+  {
+   "id": "senseos-veiculos",
+   "title": "PUBG vehicles list (conferida na 44.1)",
+   "publisher": "SenseOS",
+   "url": "https://senseos.gg/guides/pubg-battlegrounds/vehicles/"
+  },
+  {
+   "id": "my-landing",
+   "title": "Best PUBG Landing Spots: Erangel and Miramar",
+   "publisher": "Mythras",
+   "url": "https://gamertagmythras.com/blog/pubg-battlegrounds/best-pubg-landing-spots"
+  },
+  {
+   "id": "dor-teclas",
+   "title": "Best PUBG Keybinds for PC (out/2026)",
+   "publisher": "DOR",
+   "url": "https://clip.dor.gg/en/blog/pubg-keybinds"
+  },
+  {
+   "id": "ogc-teclas",
+   "title": "PUBG Keyboard Controls (rev. dez/2026)",
+   "publisher": "Online Game Commands",
+   "url": "https://www.onlinegamecommands.com/default-pubg-keyboard-controls/"
+  },
+  {
+   "id": "n7424",
+   "title": "Patch Notes - Update 30.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/7424"
+  },
+  {
+   "id": "n9273",
+   "title": "Patch Notes - Update 38.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/9273"
+  },
+  {
+   "id": "n6939",
+   "title": "Patch Notes - Update 27.1",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/6939"
+  },
+  {
+   "id": "patch-41-2",
+   "title": "Patch Notes: Update 41.2",
+   "publisher": "KRAFTON / pubg.com",
+   "url": "https://pubg.com/en/news/10080"
+  }
+ ]
+}

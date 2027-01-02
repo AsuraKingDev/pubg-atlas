@@ -1,6 +1,6 @@
 {
  "id": "locais-fase3",
- "version": 1,
+ "version": 2,
  "entries": [
   {
    "id": "carros/erangel",
@@ -254,6 +254,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -261,7 +264,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "O guia chama estes pontos de veículos garantidos, mas o ícone usado aqui não está na legenda do mapa. O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "O guia chama estes pontos de veículos garantidos, mas o ícone usado aqui não está na legenda do mapa. O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais veículos e quantos nascem em cada ponto: a KRAFTON não publica."
+    }
    }
   },
   {
@@ -820,6 +829,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -827,7 +839,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "A legenda do mapa diz \"100% vehicle (esports)\": o ponto fixo vale para partidas de esports. O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "A legenda do mapa diz \"100% vehicle (esports)\": o ponto fixo vale para partidas de esports. O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais veículos e quantos nascem em cada ponto: a KRAFTON não publica."
+    }
    }
   },
   {
@@ -1503,6 +1521,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -1510,7 +1531,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "A legenda do mapa separa garagens e veículos 100%, os dois com a marca \"esports\". O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "A legenda do mapa separa garagens e veículos 100%, os dois com a marca \"esports\". O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais garagens saíram do jogo: o PUBGMAPS removeu algumas neste mapa em dezembro, sem dizer quais. E a KRAFTON não publica os pontos."
+    }
    }
   },
   {
@@ -3582,6 +3609,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -3589,7 +3619,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "A legenda separa veículos 100%, garagens e pontos que nem sempre têm carro. O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "A legenda separa veículos 100%, garagens e pontos que nem sempre têm carro. O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais garagens saíram do jogo: o PUBGMAPS removeu algumas neste mapa em dezembro, sem dizer quais. E a KRAFTON não publica os pontos."
+    }
    }
   },
   {
@@ -4240,6 +4276,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -4247,7 +4286,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "A legenda separa garagens e veículos 100%. O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "A legenda separa garagens e veículos 100%. O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais veículos e quantos nascem em cada ponto: a KRAFTON não publica."
+    }
    }
   },
   {
@@ -4751,6 +4796,9 @@
      },
      {
       "id": "patch-43-2"
+     },
+     {
+      "id": "pubgmaps-notas"
      }
     ],
     "consultedAt": "2026-12-31",
@@ -4758,7 +4806,13 @@
     "gameVersion": null,
     "platform": "PC",
     "mode": "Battle Royale",
-    "notes": "A legenda marca todos como veículo 100%. O guia é de julho de 2026 e a atualização 43.2, de outubro, rebalanceou os veículos; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida."
+    "notes": "A legenda marca todos como veículo 100%. O guia é de julho de 2026 e a 43.2, de outubro, mudou tipos e quantidades; por isso o Atlas não chama nenhum ponto de garantido. Medimos os marcadores na imagem do guia, com margem de algumas dezenas de metros, e não conferimos em partida.",
+    "reviewed": {
+     "at": "2027-01-01",
+     "version": "44.2",
+     "text": "Os pontos continuam valendo: o PUBGMAPS, que se atualiza a cada versão do jogo, registra que carros, motos e barcos não mudaram de lugar na 43.2 nem na 44.2. A 43.2 mudou tipos e quantidades, iguais agora na normal e na ranqueada.",
+     "open": "Não se sabe quais veículos e quantos nascem em cada ponto: a KRAFTON não publica."
+    }
    }
   },
   {

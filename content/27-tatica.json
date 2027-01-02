@@ -1,6 +1,6 @@
 {
  "id": "tatica",
- "version": 1,
+ "version": 2,
  "entries": [
   {
    "id": "guia/mochila",
@@ -2958,7 +2958,7 @@
      "t": "list",
      "title": "Atirar em movimento",
      "items": [
-      "O motorista não atira. Passageiros atiram.",
+      "O motorista só usa pistola e arremessáveis, com ângulo limitado e mais dispersão. Os passageiros atiram com tudo, com o corpo todo para fora.",
       "Funciona melhor com velocidade constante e arma automática.",
       "Sozinho, parar para atirar transforma o carro em alvo."
      ]
@@ -2995,6 +2995,15 @@
      },
      {
       "id": "my-squad"
+     },
+     {
+      "id": "n7172"
+     },
+     {
+      "id": "n8725"
+     },
+     {
+      "id": "n10885"
      }
     ],
     "consultedAt": "2026-12-31",

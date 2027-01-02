@@ -71,6 +71,10 @@ Uma entrada é marcada para revisão quando:
 1. uma atualização posterior à ficha declara que a afeta (`affects`); ou
 2. a ficha na fonte tem mais de 24 meses em relação à última atualização cadastrada.
 
+Para tirar a marca, confira a ficha em fontes e registre `evidence.reviewed`: `at` (data), `version` (versão do jogo), `text` (o que foi conferido) e, se algo ficou sem resposta, `open`. A conferência vale até a próxima atualização que declare afetar a ficha; aí a marca volta sozinha. Nunca registre uma conferência que não foi feita.
+
+Nos veículos, `data.now` diz de onde vem cada número diferente da ficha: `conta`, `mais`, `oficial` ou `incerto` (`src/shared/vehicle.ts`).
+
 ## Tipos de conteúdo
 
 | Tipo | Pacote | Dados próprios (`src/shared/types.ts`) |
