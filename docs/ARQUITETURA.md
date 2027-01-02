@@ -156,3 +156,12 @@ A ordem dentro de cada fase é: definir fonte, importar, validar, só então cri
 2. **Rumo ao competitivo**: recoil, mira, movimentação, posicionamento, sobrevivência e jogo em equipe.
 
 Uma aula pode aparecer nas duas; concluir em uma conclui na outra.
+
+## Partidas importadas
+
+- `src/main/matches.ts` fala com a API (`api.pubg.com`) e baixa o registro da partida só de `telemetry-cdn.pubg.com`. A chave vai apenas nas consultas de jogador e de amostra, e fica em `chave-pubg.bin`, cifrada pelo sistema.
+- `src/main/reader.ts` lê o registro em outro processo leve, porque são dezenas de MB.
+- `src/shared/flight.ts` acha a rota e agrupa. A rota é a reta que passa pelas posições de quem estava em `TransportAircraft` antes do primeiro círculo. Sem pontos suficientes em linha reta, a partida fica sem rota.
+- Duas rotas são a mesma quando nunca se afastam mais de 10% do lado do mapa (`SAME`). A linha desenhada é uma rota que aconteceu, a que tem mais parecidas; nunca uma média.
+- A tabela `flown` do `user.db` guarda as partidas. Elas ficam fora de `state()` e a tela recebe só um resumo.
+- Nos testes, `ATLAS_PUBG_API` troca o endereço, e só aceita `127.0.0.1`.

@@ -6,6 +6,8 @@ import { UserDb } from './db/user'
 import { registerIpc } from './ipc'
 import { initLog, log } from './log'
 import { Updater } from './update'
+import { Importer } from './matches'
+import type { Entry, MapData } from '../shared/types'
 import { registerScheme, serveTiles } from './tiles'
 
 registerScheme()
@@ -59,9 +61,10 @@ else {
       log('info', `Bancos prontos em ${Math.round(performance.now() - t)} ms, ${content.count()} entradas`)
       content.errors.forEach(e => log('erro', `Pacote: ${e}`))
       const updater = new Updater(join(dataDir, 'atualizacao'), () => user.backup('antes-de-instalar'))
-      registerIpc({ content, user, dataDir, packDir, updater })
+      const importer = new Importer(dataDir, user, () => content.entries('map') as Entry<MapData>[])
+      registerIpc({ content, user, dataDir, packDir, updater, importer })
       session.defaultSession.setPermissionRequestHandler((_w, p, cb) => cb(p === 'fullscreen'))
-      app.on('will-quit', () => { user.close(); content.close() })
+      app.on('will-quit', () => { importer.cancel(); user.close(); content.close() })
       createWindow(dataDir, user.state().settings.scale)
     } catch (e) {
       log('erro', 'Falha ao iniciar', e)

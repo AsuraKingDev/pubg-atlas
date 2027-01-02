@@ -7,13 +7,14 @@ import { FavButton, PageHead, Pending, Status } from '../components/ui'
 import { useStore } from '../lib/store'
 import { entryPath, go } from '../lib/router'
 import { DiaryTab } from './Diary'
+import { ImportTab } from './Import'
 import { Filter } from './Tables'
 
 const GROUPS: [string, string][] = [['equipe', 'Montar a equipe'], ['estrategia', 'Jogar em equipe'], ['campeonatos', 'Disputar campeonatos'], ['analise', 'Aprender com quem vence']]
 export function Competitive({ tab = 'estudar', id }: { tab?: string; id?: string }) {
   const { list, byId } = useStore(), a = areaById('competitivo')!, all = (list('guide') as Entry<GuideData>[]).filter(e => e.area === a.id), season = byId.get('guia/temporada-2027')?.data.season as Season | undefined
-  return <>{!id && <><PageHead title={a.name}>{a.purpose}</PageHead><Filter value={tab} set={t => go(t === 'diario' ? 'competitivo/diario' : 'competitivo')} options={[['estudar', 'Estudar'], ['diario', 'Diário de partidas']]} /></>}
-    <div className="aba">{tab === 'diario' ? <DiaryTab id={id} /> : <>{season && <SeasonView s={season} link />}
+  return <>{!id && <><PageHead title={a.name}>{a.purpose}</PageHead><Filter value={tab} set={t => go(t === 'estudar' ? 'competitivo' : 'competitivo/' + t)} options={[['estudar', 'Estudar'], ['diario', 'Diário de partidas'], ['importar', 'Importar partidas']]} /></>}
+    <div className="aba">{tab === 'diario' ? <DiaryTab id={id} /> : tab === 'importar' ? <ImportTab /> : <>{season && <SeasonView s={season} link />}
       <div className="temas">{GROUPS.map(([k, n]) => <section key={k}><h2>{n}</h2><ul>{all.filter(e => e.data.group === k).map(e =>
         <li key={e.id}><button onClick={() => go(entryPath(e))}><b>{e.title}</b><span>{e.summary}</span></button><Status e={e} /><FavButton id={e.id} /></li>)}</ul></section>)}</div>
       <Pending area={a} /></>}</div></>

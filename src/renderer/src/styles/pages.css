@@ -557,3 +557,9 @@ td i { display: block; height: 3px; background: var(--campo); margin-top: 2px; m
 .revisoes.lacunas { columns: 2 380px; } .revisoes.lacunas li { border-bottom: 1px solid #1f3b47; } .revisoes.lacunas .link { flex: none; text-align: left; } .revisoes.lacunas span { text-align: right; max-width: 42ch; }
 .contas { margin-top: 10px; display: grid; gap: 5px; font-size: .87rem; color: var(--nevoa); max-width: 90ch; list-style: disc; padding-left: 18px; }
 .t-vehicle .indices.largo > div { grid-template-columns: 172px minmax(0, 1fr) 160px; } .t-vehicle .indices b { white-space: nowrap; } td.num { white-space: nowrap; }
+/* Importar partidas e rotas reais */
+.importar { display: grid; gap: 26px; max-width: 980px; } .importar > * { margin: 0; } .importar > p { max-width: 74ch; } .importar section > h2 { margin-bottom: 8px; } .importar .aviso { margin: 0; } .importar [role=status]:empty { display: none; }
+.passos { list-style: decimal; padding-left: 22px; margin: 4px 0 16px; display: grid; gap: 4px; } .chave-api { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; } .chave-api .campo { flex: 1 1 260px; }
+.campo input[type=password] { width: 100%; background: var(--mar-2); border: 1px solid var(--linha); border-radius: 6px; padding: 7px 10px; color: var(--giz); font: inherit; }
+.linha-importar { align-items: end; } .linha-importar > div:first-child { flex: 1; } .dois { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 12px; margin-top: 12px; max-width: 480px; }
+.salvas li button > b { min-width: 1.6em; text-align: right; color: var(--caixa); font-size: 1.15rem; } .salvas .acoes { align-items: center; margin: 10px 0 6px; }

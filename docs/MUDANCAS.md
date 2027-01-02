@@ -1,5 +1,19 @@
 # Mudanças
 
+## 1.2.0 (1º de janeiro de 2027): importar partidas e rotas reais do avião
+
+- Competitivo, Importar partidas: busca na API oficial as suas partidas dos últimos 14 dias e partidas de amostra de outros jogadores. Cada pessoa usa a própria chave, grátis.
+- Drops: rotas parecidas viram uma linha só, com a contagem de quantas vezes aconteceram. Clicar nela escolhe a rota e calcula o salto.
+- O mesmo caminho no sentido contrário usa a mesma linha, com contagem separada.
+- Suas partidas: lugar, abates e quantos adversários pousaram a até 200 m de você.
+- A chave fica cifrada pelo Windows, fora dos backups e da exportação. Nenhum nome de outro jogador é guardado.
+
+### Limites conhecidos
+
+- Os testes automáticos usam partidas inventadas. A importação real foi vista funcionando em Taego.
+- As rotas mostram o que já aconteceu. Não dizem qual será a próxima.
+- Caminho, abates no mapa e pousos já são guardados, mas ainda não têm tela.
+
 ## 1.1.1 (1º de janeiro de 2027): revisão das 59 fichas marcadas
 
 - As 59 fichas que pediam revisão foram conferidas com as notas oficiais de 2023 a 2026 e com fontes da comunidade que acompanham a 44.2. Cada uma mostra a data, a versão e o que foi conferido.

@@ -10,8 +10,10 @@ import { checkUpdates } from './check'
 import { isOfficial } from '../shared/updates'
 import { RELEASE_PAGE } from '../shared/release'
 import type { Updater } from './update'
+import { KEY_SITE, type Importer } from './matches'
+import { SAMPLE_SIZES, toRow } from '../shared/flight'
 
-export interface Context { content: ContentDb; user: UserDb; dataDir: string; packDir: string; updater: Updater }
+export interface Context { content: ContentDb; user: UserDb; dataDir: string; packDir: string; updater: Updater; importer: Importer }
 
 const str = (x: unknown, max = 200) => { if (typeof x !== 'string' || !x || x.length > max) throw new Error('Parâmetro inválido'); return x }
 
@@ -76,6 +78,17 @@ export function registerIpc(c: Context) {
   on('updateCancel', () => up.cancel())
   on('updateInstall', () => up.install())
   on('openRelease', () => shell.openExternal(RELEASE_PAGE))
+
+  const im = c.importer
+  const flights = () => { const size = new Map(c.content.entries('map').map(m => [m.data.slug as string, m.data.extentCm as number])); return c.user.flown().filter(f => size.has(f.map)).map(f => toRow(f, size.get(f.map)!)) }
+  on('importState', () => im.state())
+  on('importKey', k => im.setKey(typeof k === 'string' ? k.slice(0, 4000) : ''))
+  on('importForget', () => im.clearKey())
+  on('importStart', q => { const s = c.user.state().settings; return im.start({ own: q?.own === true, map: typeof q?.map === 'string' ? q.map.slice(0, 30) : '', size: SAMPLE_SIZES.includes(q?.size) ? q.size : SAMPLE_SIZES[0], player: s.player, shard: s.shard }) })
+  on('importCancel', () => im.cancel())
+  on('openKeySite', () => shell.openExternal(KEY_SITE))
+  on('flights', flights)
+  on('clearFlights', () => { c.user.clearFlown(); return flights() })
 
   on('backups', () => c.user.backups())
   action('backupNow', () => { c.user.backup(); return 'Backup criado.' })

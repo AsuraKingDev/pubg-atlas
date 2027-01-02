@@ -1,6 +1,6 @@
 // Teste do aplicativo real: navegação, busca, persistência, backup e desempenho.
 // Uso: node tests/e2e.mjs [caminho do .exe empacotado]
-// Roda onze partes independentes, cinco por vez, cada uma com seus próprios dados: 1 leitura, 2 dados do jogador e mapas, 3 treino, 4 competitivo, 5 ferramentas, 6 assistente e atualizações, 7 coleções, teclado e janela, 8 a 10 revisão de todas as telas em três tamanhos, 11 atualização do Atlas.
+// Roda doze partes independentes, cinco por vez, cada uma com seus próprios dados: 1 leitura, 2 dados do jogador e mapas, 3 treino, 4 competitivo, 5 ferramentas, 6 assistente e atualizações, 7 coleções, teclado e janela, 8 a 10 revisão de todas as telas em três tamanhos, 11 atualização do Atlas.
 import assert from 'node:assert/strict'
 import { execFileSync, spawn } from 'node:child_process'
 import { createHash } from 'node:crypto'
@@ -9,13 +9,15 @@ import { createServer } from 'node:http'
 import { DatabaseSync } from 'node:sqlite'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { gzipSync } from 'node:zlib'
 import { _electron } from 'playwright-core'
 import electronPath from 'electron'
+import { telemetry } from './partida.mjs'
 
 const exe = process.argv[2], part = +(process.env.ATLAS_PART ?? 0)
 if (!part) {
   const run = n => new Promise(ok => { let out = ''; const c = spawn(process.execPath, process.argv.slice(1), { env: { ...process.env, ATLAS_PART: String(n) } }); for (const o of [c.stdout, c.stderr]) o.on('data', d => { out += d }); c.on('close', code => { console.log(`parte ${n}\n${out}`); ok(code) }) })
-  const queue = [7, 11, 2, 3, 4, 5, 6, 8, 9, 10, 1]; let bad = 0
+  const queue = [7, 12, 11, 2, 3, 4, 5, 6, 8, 9, 10, 1]; let bad = 0
   // Cinco janelas por vez: mais que isso disputa o processador e atrapalha as medidas de tempo.
   await Promise.all(Array.from({ length: 5 }, async () => { while (queue.length) if (await run(queue.shift()) !== 0) bad = 1 })); process.exit(bad)
 }
@@ -48,8 +50,29 @@ if (part === 11) {
     if (gh.mode !== 'lento') return r.end(fake); let at = 0; const t = setInterval(() => { r.write(fake.subarray(at, at += 100_000)); if (at >= fake.length) { clearInterval(t); r.end() } }, 200); r.on('close', () => clearInterval(t))
   }); await new Promise(ok => hub.listen(0, '127.0.0.1', ok))
 }
+// Parte 12: o mesmo para a API do PUBG, com partidas inventadas no formato documentado.
+const pubg = { mode: 'ok', auth: [], open: 0 }, KEY = 'teste.chave.local'; let game
+if (part === 12) {
+  const own = Array.from({ length: 6 }, (_, i) => `minha-00${i}`), other = Array.from({ length: 40 }, (_, i) => `amostra-${i}`), rel = l => ({ matches: { data: l.map(id => ({ type: 'match', id })) } })
+  game = createServer((q, r) => {
+    const me = `http://127.0.0.1:${game.address().port}`, u = new URL(q.url, me), id = u.pathname.split('/').pop(), send = o => r.end(JSON.stringify(o)), n = +id.match(/\d+$/)?.[0]
+    const limited = /players|samples/.test(u.pathname); if (limited) pubg.auth.push(q.headers.authorization); else if (q.headers.authorization) pubg.open++
+    if (pubg.mode === 'chave') { r.statusCode = 401; return send({}) }
+    if (pubg.mode === 'espera' && limited) { pubg.mode = 'ok'; r.statusCode = 429; r.setHeader('X-RateLimit-Reset', String(Math.floor(Date.now() / 1000) + 1)); return r.end() }
+    if (u.pathname.endsWith('/players')) { if (u.searchParams.get('filter[playerNames]') !== 'Jogador_1') { r.statusCode = 404; return send({}) } return send({ data: [{ id: 'account.eu', relationships: rel(own) }] }) }
+    if (u.pathname.endsWith('/samples')) return send({ data: { type: 'sample', relationships: rel(other) } })
+    if (u.pathname.includes('/matches/')) return send({ data: { id, attributes: { mapName: id === 'minha-005' ? 'Mapa_Novo' : n % 10 === 9 ? 'Desert_Main' : 'Baltic_Main', matchType: 'official', gameMode: 'squad', isCustomMatch: false, createdAt: `2026-12-${String(10 + n % 20).padStart(2, '0')}T20:00:00Z` } },
+      included: [{ type: 'asset', attributes: { name: 'telemetry', URL: `${me}/tel/${id}` } }, { type: 'participant', attributes: { stats: { playerId: 'account.eu', winPlace: 4, kills: 2, damageDealt: 210.4, timeSurvived: 900 } } }] })
+    if (u.pathname.startsWith('/tel/')) {
+      if (pubg.mode === 'quebra') return r.end('{"x":')
+      const k = n % 4, w = (n % 7 - 3) * .006, [from, to] = k < 2 ? [[0, .2 + w], [1, .8 + w]] : k === 2 ? [[1, .8 + w], [0, .2 + w]] : [[.5 + w, 1], [.5, 0]]
+      r.setHeader('Content-Encoding', 'gzip'); const body = gzipSync(JSON.stringify(telemetry({ from, to, me: id.startsWith('minha') ? 'account.eu' : null }))); return setTimeout(() => r.end(body), pubg.mode === 'lento' ? 1500 : 5)
+    }
+    r.statusCode = 404; r.end()
+  }); await new Promise(ok => game.listen(0, '127.0.0.1', ok))
+}
 async function open() {
-  const env = { ...process.env, ATLAS_USER_DATA: data, ATLAS_UPDATE_API: hub ? `http://127.0.0.1:${hub.address().port}/latest` : 'http://127.0.0.1:9/', ...(at && { ATLAS_CHECK_SITE: at + '/lista', ATLAS_CHECK_STEAM: at + '/steam' }) }; delete env.ELECTRON_RUN_AS_NODE
+  const env = { ...process.env, ATLAS_USER_DATA: data, ATLAS_PUBG_API: game ? `http://127.0.0.1:${game.address().port}` : 'http://127.0.0.1:9', ATLAS_UPDATE_API: hub ? `http://127.0.0.1:${hub.address().port}/latest` : 'http://127.0.0.1:9/', ...(at && { ATLAS_CHECK_SITE: at + '/lista', ATLAS_CHECK_STEAM: at + '/steam' }) }; delete env.ELECTRON_RUN_AS_NODE
   const app = await _electron.launch({ executablePath: exe ?? electronPath, args: exe ? [] : ['.'], env })
   const page = await app.firstWindow()
   page.setDefaultTimeout(8000)
@@ -461,7 +484,7 @@ try {
     assert.ok(Math.abs(await page.evaluate(() => innerWidth) - width) <= 2); assert.deepEqual(await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].getSize()), [1100, 700]); assert.equal((await page.evaluate(() => window.atlas.user())).collections[0].name, 'Ranqueada em Miramar')
     await page.keyboard.press('Control+0'); await page.waitForTimeout(200); assert.equal((await page.evaluate(() => window.atlas.user())).settings.scale, 100)
   })
-  const PAGES = ['painel', 'enciclopedia', 'fundamentos', 'mapas', 'mapas/mapa/erangel', 'drops', 'mochila', 'estrategias', 'estrategias/guia/rotacoes', 'armas', 'armas/arma/m416', 'acessorios', 'granadas', 'veiculos', 'combate', 'academia', 'competitivo', 'competitivo/diario', 'ferramentas', 'ferramentas/guia/comparador', 'ferramentas/guia/recuo-por-arma', 'ferramentas/guia/loadout', 'ferramentas/guia/planejador-de-squad', 'ferramentas/guia/simulador-de-zona', 'assistente', 'favoritos', 'atualizacoes', 'configuracoes']
+  const PAGES = ['painel', 'enciclopedia', 'fundamentos', 'mapas', 'mapas/mapa/erangel', 'drops', 'mochila', 'estrategias', 'estrategias/guia/rotacoes', 'armas', 'armas/arma/m416', 'acessorios', 'granadas', 'veiculos', 'combate', 'academia', 'competitivo', 'competitivo/diario', 'ferramentas', 'ferramentas/guia/comparador', 'ferramentas/guia/recuo-por-arma', 'ferramentas/guia/loadout', 'ferramentas/guia/planejador-de-squad', 'ferramentas/guia/simulador-de-zona', 'assistente', 'favoritos', 'competitivo/importar', 'atualizacoes', 'configuracoes']
   /** Confere em cada tela: nada cortado, todo controle com nome, texto legível sobre o fundo. */
   const audit = async tag => { await page.evaluate(() => window.atlas.setFavorite('arma/m416', true).then(() => window.atlas.setNote('arma/m416', 'Nota comprida o bastante para quebrar a linha em qualquer janela.'))); const bad = []; for (const h of PAGES) { await page.evaluate(h => { location.hash = '#/' + h }, h); await page.waitForTimeout(260); await shot(page, `${tag}-${h.replaceAll('/', '_')}`); bad.push(...(await page.evaluate(() => {
     const m = document.querySelector('main'), out = [], vis = e => e.checkVisibility({ opacityProperty: true, visibilityProperty: true }) && e.getBoundingClientRect().width > 2
@@ -504,7 +527,40 @@ try {
     ;({ app, page } = await open()); await page.waitForSelector('main h1'); await page.getByText('A instalação da versão 9.9.9 não terminou').waitFor(); const u = await page.evaluate(() => window.atlas.user()); assert.equal(u.favorites.length, 1); assert.equal(await phase(), 'parado')
     await app.close(); ({ app, page } = await open()); await page.waitForSelector('main h1'); await page.waitForTimeout(600); assert.equal(await page.getByText('não terminou').count(), 0)
   })
+  group = 12
+  const to = async h => { await page.evaluate(h => { location.hash = '#/' + h }, h); await page.waitForTimeout(500) }, imp = n => page.getByRole('button', { name: n }), flights = () => page.evaluate(() => window.atlas.flights())
+  await step('importar: chave estranha é recusada, a boa fica cifrada e fora da exportação', async () => {
+    await to('drops'); await page.getByText('Importe partidas terminadas para ver').waitFor(); await to('competitivo/importar'); await shot(page, 'importar-sem-chave')
+    await page.getByLabel('Sua chave').fill('qualquer coisa'); await imp('Guardar chave').click(); await page.getByText('não parece uma chave').waitFor()
+    await page.getByLabel('Sua chave').fill(KEY); await imp('Guardar chave').click(); await page.getByText('Chave guardada').waitFor()
+    assert.ok(!readFileSync(join(data, 'chave-pubg.bin')).includes(KEY), 'a chave ficou legível no disco'); assert.ok(!JSON.stringify(await page.evaluate(async () => [await window.atlas.user(), await window.atlas.importState()])).includes(KEY))
+  })
+  await step('importar: nome errado, chave recusada e registro quebrado explicam o que houve', async () => {
+    assert.ok(await imp('Importar as minhas').isDisabled()); await page.getByLabel('Seu nome no jogo').fill('jogador_1'); await imp('Importar as minhas').click(); await page.getByText('A API não achou jogador_1').waitFor()
+    pubg.mode = 'chave'; await imp('Importar as minhas').click(); await page.getByText('A API recusou a chave').waitFor(); pubg.mode = 'quebra'; await page.getByLabel('Seu nome no jogo').fill('Jogador_1'); await imp('Importar as minhas').click(); await page.getByText('A importação falhou').waitFor(); assert.equal((await flights()).length, 0); pubg.mode = 'espera'
+  })
+  await step('importar: as minhas entram com lugar, abates e quem caiu perto, mesmo após a espera da API', async () => {
+    await imp('Importar as minhas').click(); await page.getByText('5 partidas importadas.').waitFor({ timeout: 15000 }); const f = await flights(); assert.equal(f.length, 5); assert.deepEqual(f[0].me, { place: 4, kills: 2, land: [.5, .5], near: 5 })
+    assert.ok(pubg.auth.every(a => a === 'Bearer ' + KEY)); assert.equal(pubg.open, 0, 'mandou a chave para onde não precisa'); await imp('Importar as minhas').click(); await page.getByText('Nenhuma partida nova').waitFor(); assert.equal((await flights()).length, 5)
+  })
+  await step('importar: amostra pode parar no meio e continua depois, só do mapa pedido', async () => {
+    await page.locator('.dois select').nth(1).selectOption('erangel'); pubg.mode = 'lento'; await imp('Importar amostra').click(); await page.getByText(/^[1-9]\d* de 25/).waitFor(); await shot(page, 'importar-andamento'); await imp('Parar').click(); await page.getByText('Importação interrompida').waitFor(); const n = (await flights()).length; assert.ok(n > 5 && n < 30, String(n))
+    pubg.mode = 'ok'; await imp('Importar amostra').click(); await page.getByText(/partidas importadas\./).waitFor({ timeout: 15000 }); const f = await flights(); assert.ok(f.length > n && f.every(x => x.map === 'erangel' && x.a)); await imp('Importar amostra').click(); await page.getByText(/partidas importadas\.|Nenhuma partida nova/).waitFor(); await page.waitForTimeout(300)
+    assert.equal((await flights()).length, 41); await shot(page, 'importar-pronto')
+  })
+  await step('drops: rotas repetidas viram poucas linhas, e escolher uma calcula o salto', async () => {
+    await imp('Erangel').click(); await page.waitForTimeout(700); const li = page.locator('.salvas li'); assert.equal(await li.count(), 3, 'dois caminhos, um deles nos dois sentidos'); await page.getByText('De 41 partidas com rota').waitFor(); await shot(page, 'rotas-salvas'); await page.locator('.salvas').scrollIntoViewIfNeeded(); await page.evaluate(() => document.querySelector('.salvas').scrollIntoView()); await page.waitForTimeout(200); await shot(page, 'rotas-lista'); await page.evaluate(() => document.querySelector('main').scrollTo(0, 0))
+    const lines = () => page.locator('.visor-mapa path.leaflet-interactive').count(); assert.equal(await lines(), 2); await page.getByLabel('Mostrar rotas salvas').uncheck(); await page.waitForTimeout(150); assert.equal(await lines(), 0); await page.getByLabel('Mostrar rotas salvas').check(); await page.waitForTimeout(150)
+    await li.first().getByRole('button').click(); await page.waitForTimeout(300); assert.equal(await lines(), 0); await page.getByLabel('Quero cair em').selectOption('Pochinki'); await page.locator('.veredito').waitFor(); assert.match(await page.locator('.veredito').textContent(), /Pochinki/); await shot(page, 'rota-real-escolhida')
+    await page.locator('.salvas li').nth(1).getByRole('button').click(); await page.waitForTimeout(200); assert.equal(await page.locator('.salvas [aria-pressed=true]').count(), 2); await imp('Ver todas no mapa').click(); await page.waitForTimeout(200); assert.equal(await lines(), 2)
+    await page.locator('.visor-mapa path.leaflet-interactive').first().dispatchEvent('click'); await page.waitForTimeout(250); assert.equal(await page.locator('.veredito').count(), 1, 'clicar na linha escolhe a rota')
+    await imp('Só as minhas').click(); await page.getByText('De 5 partidas com rota').waitFor(); await page.getByLabel('O avião vai').selectOption('2'); await page.waitForTimeout(150); assert.equal(await page.locator('.salvas li [aria-pressed=true]').count(), 0)
+  })
+  await step('importar: tudo volta ao reabrir, e apagar guarda um backup antes', async () => {
+    await app.close(); ({ app, page } = await open()); await page.waitForSelector('main h1'); await page.waitForSelector('.boot', { state: 'detached' }); assert.equal((await flights()).length, 41); await to('competitivo/importar'); await page.getByText('Chave guardada').waitFor()
+    await imp('Apagar partidas importadas').click(); await imp('Apagar 41 partidas').click(); await page.waitForTimeout(400); assert.equal((await flights()).length, 0); assert.ok(readdirSync(join(data, 'backups')).some(f => f.endsWith('antes-de-apagar-partidas.db'))); await imp('Apagar chave').click(); await page.getByLabel('Sua chave').waitFor(); assert.ok(!existsSync(join(data, 'chave-pubg.bin')))
+  })
   assert.deepEqual(errors, [], 'erros no console')
   console.log('Tudo certo. Telas em', shots)
 } catch (e) { await shot(page, 'falha-' + part).catch(() => {}); console.error('FALHOU', e, errors, shots); process.exitCode = 1 }
-finally { await app.close().catch(() => {}); if (server) server.close(); if (hub) { hub.closeAllConnections(); hub.close() } }
+finally { await app.close().catch(() => {}); if (server) server.close(); if (hub) { hub.closeAllConnections(); hub.close() } if (game) { game.closeAllConnections(); game.close() } }

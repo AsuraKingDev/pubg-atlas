@@ -1,3 +1,4 @@
+import type { FlownRow, ImportState } from './flight'
 import type { UpdateState } from './release'
 import type { Build, BuildKind, Collection, Loadout, Sample, Squad } from './builds'
 import type { SimData } from './zonesim'
@@ -102,9 +103,9 @@ export interface Pack {
 
 export interface SearchHit { id: string; kind: EntryType | 'topic' | 'collection'; area: string; title: string; subtitle: string; summary: string }
 
-export interface Settings { region: string; intro: 'completa' | 'curta' | 'desligada'; motion: boolean; level: 'iniciante' | 'intermediario' | 'avancado' | 'competitivo'; kit: KitChoice | null; /** Procurar notas novas ao abrir, no máximo uma vez por dia. */ autoCheck: boolean; /** Procurar versão nova do Atlas ao abrir. */ autoApp: boolean; /** Tamanho da interface, em porcentagem. */ scale: number }
+export interface Settings { region: string; intro: 'completa' | 'curta' | 'desligada'; motion: boolean; level: 'iniciante' | 'intermediario' | 'avancado' | 'competitivo'; kit: KitChoice | null; /** Procurar notas novas ao abrir, no máximo uma vez por dia. */ autoCheck: boolean; /** Procurar versão nova do Atlas ao abrir. */ autoApp: boolean; /** Tamanho da interface, em porcentagem. */ scale: number; /** Nome no jogo e plataforma, para importar partidas. */ player: string; shard: 'steam' | 'kakao' }
 export const SCALES = [90, 100, 110, 125]
-export const DEFAULT_SETTINGS: Settings = { region: 'SA', intro: 'completa', motion: true, level: 'iniciante', kit: null, autoCheck: false, autoApp: true, scale: 100 }
+export const DEFAULT_SETTINGS: Settings = { region: 'SA', intro: 'completa', motion: true, level: 'iniciante', kit: null, autoCheck: false, autoApp: true, scale: 100, player: '', shard: 'steam' }
 
 export interface MapMark { id: string; map: string; kind: MarkKind; x: number; y: number; name: string; note: string; at: string }
 export interface MapRoute { id: string; map: string; kind: RouteKind; points: { x: number; y: number }[]; name: string; note: string; at: string }
@@ -172,6 +173,15 @@ export interface AtlasApi {
   updateCancel(): Promise<UpdateState>
   updateInstall(): Promise<UpdateState>
   openRelease(): Promise<void>
+  /** Partidas terminadas, pela API oficial. A chave nunca volta para a tela. */
+  importState(): Promise<ImportState>
+  importKey(key: string): Promise<ImportState>
+  importForget(): Promise<ImportState>
+  importStart(q: { own: boolean; map: string; size: number }): Promise<ImportState>
+  importCancel(): Promise<void>
+  openKeySite(): Promise<void>
+  flights(): Promise<FlownRow[]>
+  clearFlights(): Promise<FlownRow[]>
   backups(): Promise<BackupInfo[]>
   backupNow(): Promise<ActionResult>
   restore(name: string): Promise<ActionResult>

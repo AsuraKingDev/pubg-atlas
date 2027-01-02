@@ -8,6 +8,7 @@ import { cleanPlan, cleanResult, type TrainPlan, type TrainResult } from '../../
 import { cleanMatch, type MatchLog } from '../../shared/diary'
 import { CLEAN, type Build, type BuildKind } from '../../shared/builds'
 import type { CheckResult } from '../../shared/updates'
+import { cleanFlown, PLAYER, type Flown } from '../../shared/flight'
 import { log } from '../log'
 
 /** Nunca edite uma migração publicada: acrescente outra no fim. */
@@ -26,6 +27,7 @@ export const MIGRATIONS = [
   `CREATE TABLE builds(id TEXT PRIMARY KEY, kind TEXT NOT NULL, json TEXT NOT NULL, at TEXT NOT NULL);`,
   `CREATE TABLE questions(q TEXT PRIMARY KEY, at TEXT NOT NULL);
    CREATE TABLE checks(at TEXT PRIMARY KEY, json TEXT NOT NULL);`,
+  `CREATE TABLE flown(id TEXT PRIMARY KEY, map TEXT NOT NULL, origin TEXT NOT NULL, json TEXT NOT NULL, at TEXT NOT NULL);`,
 ]
 const KEEP = 10, KEEP_QUESTIONS = 20
 const NAME = /^user-[\w-]+\.db$/
@@ -146,6 +148,14 @@ export class UserDb {
     this.db.prepare(`DELETE FROM questions WHERE q NOT IN (SELECT q FROM questions ORDER BY at DESC, rowid DESC LIMIT ${KEEP_QUESTIONS})`).run()
   }
   clearQuestions() { this.db.exec('DELETE FROM questions') }
+  /** Partidas importadas ficam fora de `state`: são muitas e a tela as pede quando precisa. */
+  flown(): Flown[] { return (this.db.prepare('SELECT json FROM flown ORDER BY at DESC, id').all() as any[]).map(r => JSON.parse(r.json)) }
+  flownIds() { return new Map((this.db.prepare('SELECT id, origin FROM flown').all() as any[]).map(r => [r.id as string, r.origin as Flown['origin']])) }
+  saveFlown(x: unknown) {
+    const f = cleanFlown(x); if (!f) throw new Error('Partida inválida')
+    this.db.prepare('INSERT OR REPLACE INTO flown VALUES(?,?,?,?,?)').run(f.id, f.map, f.origin, JSON.stringify(f), f.at)
+  }
+  clearFlown() { this.backup('antes-de-apagar-partidas'); this.db.exec('DELETE FROM flown') }
   saveCheck(c: CheckResult) { this.db.exec('DELETE FROM checks'); this.db.prepare('INSERT INTO checks VALUES(?,?)').run(c.at, JSON.stringify(c)) }
   visit(id: string) { this.db.prepare('INSERT OR REPLACE INTO history VALUES(?,?)').run(id, this.now()) }
 
@@ -200,11 +210,13 @@ export class UserDb {
       for (const m of Array.isArray(u.matches) ? u.matches : []) { const v = cleanMatch(m); if (v) this.keep('matches', v) }
       for (const [kind, rows] of [['loadout', u.loadouts], ['squad', u.squads], ['sample', u.samples], ['collection', u.collections]] as const) for (const x of Array.isArray(rows) ? rows : []) if (CLEAN[kind](x)) this.saveBuild(kind, x)
       for (const r of Array.isArray(u.questions) ? u.questions : []) if (typeof r?.q === 'string' && r.q.length <= 300 && typeof r.at === 'string') this.db.prepare('INSERT OR REPLACE INTO questions VALUES(?,?)').run(r.q, r.at)
+      const mine = this.flownIds()
+      for (const x of Array.isArray(data.flown) ? data.flown : []) { const f = cleanFlown(x); if (f && !(f.origin === 'amostra' && mine.get(f.id) === 'minha')) this.saveFlown(f) }
       this.saveSettings(cleanSettings(u.settings))
       this.db.exec('COMMIT')
     } catch (e) { this.db.exec('ROLLBACK'); throw e }
   }
-  export() { return { format: 'pubg-atlas', version: 1, exportedAt: this.now(), user: this.state() } }
+  export() { return { format: 'pubg-atlas', version: 1, exportedAt: this.now(), user: this.state(), flown: this.flown() } }
   close() { this.db.close() }
 }
 
@@ -218,6 +230,8 @@ export function cleanSettings(s: any): Partial<Settings> {
   if (typeof s?.autoCheck === 'boolean') o.autoCheck = s.autoCheck
   if (SCALES.includes(s?.scale)) o.scale = s.scale
   if (typeof s?.autoApp === 'boolean') o.autoApp = s.autoApp
+  if (typeof s?.player === 'string' && (s.player === '' || PLAYER.test(s.player))) o.player = s.player
+  if (['steam', 'kakao'].includes(s?.shard)) o.shard = s.shard
   if (typeof s?.motion === 'boolean') o.motion = s.motion
   return o
 }

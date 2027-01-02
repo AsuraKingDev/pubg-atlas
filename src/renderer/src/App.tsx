@@ -26,7 +26,7 @@ import { Competitive } from './pages/Competitive'
 import { Tools } from './pages/Tools'
 import { SettingsPage } from './pages/SettingsPage'
 
-const PAGES: Record<string, () => ReactNode> = { painel: Dashboard, enciclopedia: Encyclopedia, mapas: Maps, drops: Drops, fundamentos: Basics, estrategias: Strategies, combate: Combat, mochila: () => <EntryPage id="guia/mochila" />, armas: Weapons, acessorios: Attachments, granadas: Throwables, veiculos: Vehicles, academia: () => <Academy />, competitivo: () => <Competitive />, ferramentas: Tools, assistente: Assistant, favoritos: Favorites, atualizacoes: Updates, configuracoes: SettingsPage }
+const PAGES: Record<string, () => ReactNode> = { painel: Dashboard, enciclopedia: Encyclopedia, mapas: Maps, drops: () => <Drops />, fundamentos: Basics, estrategias: Strategies, combate: Combat, mochila: () => <EntryPage id="guia/mochila" />, armas: Weapons, acessorios: Attachments, granadas: Throwables, veiculos: Vehicles, academia: () => <Academy />, competitivo: () => <Competitive />, ferramentas: Tools, assistente: Assistant, favoritos: Favorites, atualizacoes: Updates, configuracoes: SettingsPage }
 
 class Guard extends Component<{ children: ReactNode }, { err: Error | null }> {
   state = { err: null as Error | null }
@@ -72,7 +72,7 @@ function Shell() {
       </div>
       <main id="conteudo" tabIndex={-1}><Guard key={route}>
         {info.recovered && first === 'painel' && <p className="aviso">{info.recovered}</p>}
-        {first === 'academia' && rest.length === 1 && isTab(rest[0]) ? <Academy tab={rest[0]} /> : first === 'competitivo' && rest[0] === 'diario' ? <Competitive tab="diario" id={rest[1]} /> : first === 'favoritos' && rest[0] === 'colecao' ? <CollectionPage id={rest[1]} /> : rest.length ? <EntryPage id={rest.join('/')} /> : Page ? <Page /> : <div className="fatal"><h1>Página não encontrada</h1><button className="btn" onClick={() => go('painel')}>Voltar ao painel</button></div>}
+        {first === 'academia' && rest.length === 1 && isTab(rest[0]) ? <Academy tab={rest[0]} /> : first === 'competitivo' && rest[0] === 'diario' ? <Competitive tab="diario" id={rest[1]} /> : first === 'competitivo' && rest[0] === 'importar' ? <Competitive tab="importar" /> : first === 'drops' && rest[0] === 'rotas' ? <Drops start={rest[1]} /> : first === 'favoritos' && rest[0] === 'colecao' ? <CollectionPage id={rest[1]} /> : rest.length ? <EntryPage id={rest.join('/')} /> : Page ? <Page /> : <div className="fatal"><h1>Página não encontrada</h1><button className="btn" onClick={() => go('painel')}>Voltar ao painel</button></div>}
       </Guard></main>
     </div>
   )

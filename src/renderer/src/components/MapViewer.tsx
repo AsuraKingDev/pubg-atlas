@@ -12,21 +12,24 @@ export const tileUrl = (slug: string) => `atlas://mapas/${slug}`
 
 export interface Mark { id: string; x: number; y: number; kind: SpotsData['kind'] | 'alvo' | 'sair' | 'aviao' | 'momento-atual' | 'momento-boa' | 'momento-ruim' | 'momento-duvida'; label: string; title: string; sideM?: number; level?: 2 | 3 }
 type P = { x: number; y: number }
+/** Rotas de partidas reais. `w` é a grossura da linha. */
+export interface Track { id: string; a: P; b: P; w: number; both: boolean; dim: boolean; title: string }
 interface Props {
   map: Entry<MapData>; focus: { x: number; y: number; n: number } | null
   marks?: Mark[]; line?: [P, P] | null; link?: [P, P] | null; ring?: (P & { radiusM: [number, number] }) | null
   /** Círculos da zona, com raio em metros. `fit` enquadra um deles quando `n` muda. */
   circles?: (P & { r: number; kind: 'azul' | 'branca' })[]; fit?: (P & { r: number; n: number }) | null
+  tracks?: Track[]; onTrack?: (id: string) => void
   onPick?: (p: P) => void; onMark?: (m: Mark) => void; children?: ReactNode
   /** Marcas e rotas do jogador. `busy`: uma ferramenta está ligada e as rotas não capturam o clique. */
   own?: { marks: MapMark[]; routes: MapRoute[]; sel: string | null; busy: boolean }
   onOwnMark?: (id: string) => void; onOwnRoute?: (id: string) => void; onMove?: (m: MapMark, p: P) => void; panel?: ReactNode
 }
-export function MapViewer({ map, focus, marks, line, link, ring, circles, fit: frame, onPick, onMark, children, own, onOwnMark, onOwnRoute, onMove, panel }: Props) {
+export function MapViewer({ map, focus, marks, line, link, ring, circles, fit: frame, tracks, onTrack, onPick, onMark, children, own, onOwnMark, onOwnRoute, onMove, panel }: Props) {
   const box = useRef<HTMLDivElement>(null), wrap = useRef<HTMLDivElement>(null)
   const m = useRef<L.Map>(null), grid = useRef<L.LayerGroup>(null), mark = useRef<L.CircleMarker>(null)
   const [showGrid, setGrid] = useState(false), [pos, setPos] = useState<string | null>(null), [failed, setFailed] = useState(false)
-  const extra = useRef<L.LayerGroup>(null), mineLayer = useRef<L.LayerGroup>(null), cb = useRef({ onPick, onMark, onOwnMark, onOwnRoute, onMove }); cb.current = { onPick, onMark, onOwnMark, onOwnRoute, onMove }
+  const extra = useRef<L.LayerGroup>(null), mineLayer = useRef<L.LayerGroup>(null), trackLayer = useRef<L.LayerGroup>(null), cb = useRef({ onPick, onMark, onOwnMark, onOwnRoute, onMove, onTrack }); cb.current = { onPick, onMark, onOwnMark, onOwnRoute, onMove, onTrack }
   const kms = map.data.extentCm / 100000
   const calm = () => document.documentElement.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -60,7 +63,7 @@ export function MapViewer({ map, focus, marks, line, link, ring, circles, fit: f
       k.invalidateSize({ animate: false }); if (wasFit) fit(false)
     })
     ro.observe(box.current!)
-    return () => { ro.disconnect(); k.remove(); m.current = null; mark.current = null; grid.current = null; extra.current = null; mineLayer.current = null }
+    return () => { ro.disconnect(); k.remove(); m.current = null; mark.current = null; grid.current = null; extra.current = null; mineLayer.current = null; trackLayer.current = null }
   }, [map.id])
   useEffect(() => {
     const k = m.current; if (!k) return
@@ -110,6 +113,20 @@ export function MapViewer({ map, focus, marks, line, link, ring, circles, fit: f
     }
     mineLayer.current?.remove(); mineLayer.current = g.addTo(k)
   }, [own?.marks, own?.routes, own?.sel, own?.busy, map.id])
+  useEffect(() => {
+    const k = m.current; if (!k) return
+    const g = L.layerGroup(), at = (p: P): L.LatLngTuple => [p.y * TILE, p.x * TILE], css = getComputedStyle(document.documentElement), cor = (v: string) => css.getPropertyValue(v).trim()
+    // A mais repetida é desenhada por último e fica por cima.
+    for (const t of [...tracks ?? []].reverse()) {
+      const dx = t.b.x - t.a.x, dy = t.b.y - t.a.y, color = cor('--caixa'), a = Math.atan2(dy, dx) * 180 / Math.PI
+      L.polyline([t.a, t.b].map(at), { color: '#0a171e', weight: t.w + 2.5, opacity: t.dim ? .2 : .55, interactive: false }).addTo(g)
+      L.polyline([t.a, t.b].map(at), { color, weight: t.w, opacity: t.dim ? .35 : 1, interactive: false }).addTo(g)
+      // A linha é fina; uma faixa invisível em volta deixa fácil acertar o clique.
+      L.polyline([t.a, t.b].map(at), { weight: 14, opacity: 0 }).bindTooltip(t.title, { sticky: true }).on('click', e => { L.DomEvent.stop(e); cb.current.onTrack?.(t.id) }).addTo(g)
+      for (const [f, turn] of t.both ? [[.16, 0], [.84, 180]] : [[.16, 0], [.84, 0]]) L.marker(at({ x: t.a.x + dx * f, y: t.a.y + dy * f }), { interactive: false, opacity: t.dim ? .35 : 1, icon: L.divIcon({ className: 'seta-rota', html: `<i style="transform:rotate(${a + turn}deg)"></i>`, iconSize: [18, 18] }) }).addTo(g)
+    }
+    trackLayer.current?.remove(); trackLayer.current = g.addTo(k)
+  }, [tracks, map.id])
   useEffect(() => {
     const k = m.current; if (!k || !focus) return
     const at: L.LatLngTuple = [focus.y * TILE, focus.x * TILE]
